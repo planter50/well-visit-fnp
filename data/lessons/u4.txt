@@ -1,0 +1,246 @@
+# rash | Skin infections and bites
+> Name the lesion, name the pattern, then name the germ.
+## Describe what you see
+[widget:lesion]
+## Bacteria
+[sort] Which infection?
+Impetigo: Honey-colored crust around a child's mouth
+Erysipelas: Bright red, raised, sharp border on the face
+Cellulitis: Warm, tender, spreading, blurred border
+Abscess: Soft center that moves under your fingers
+
+- **Impetigo:** **mupirocin** for a few spots. Cephalexin if there are many.
+- **Cellulitis with no pus** is usually strep: **cephalexin**, 5 days. Mark the border with a pen.
+- **Abscess:** **cut and drain.** Add TMP-SMX or doxycycline for MRSA if it is over 2 cm, there is fever or many lesions.
+!! **Necrotizing fasciitis:** pain far **worse than it looks**, gray skin, crackling, sick patient. Surgery now.
+## Bites
+**Amoxicillin-clavulanate** for cat, human, and deep or hand dog bites. Clean, check **tetanus** and ask about **rabies**. Cat bites get infected most often (*Pasteurella*). A cut over the knuckle after a fight is a human bite.
+## Viruses
+| | Clue | Treat |
+| **Shingles** | Burning pain, then blisters in **one dermatome** | Valacyclovir within **72 hours** |
+| **Chickenpox** | Crops at **different stages** | Usually support. Acyclovir for teens, adults and high risk |
+| **Herpes simplex** | Grouped blisters on a red base, same place each time | Valacyclovir |
+| **Molluscum** | Firm, pearly, **dimpled** bumps | Goes away alone |
+| **Warts** | Rough, black dots | Salicylic acid or freezing |
+!! Blisters on the **tip of the nose (Hutchinson sign)** mean the eye is at risk. See an eye doctor today.
+## Fungi and mites
+[cards]
+Tinea corporis, cruris, pedis :: Ring with a **scaly edge** and clear center. Topical **terbinafine or clotrimazole**. KOH shows hyphae.
+Tinea capitis :: Scaly bald patch with black dots. **Oral** griseofulvin or terbinafine. Creams do not reach the hair.
+Tinea versicolor :: Pale or dark patches on the trunk that do not tan. "Spaghetti and meatballs" on KOH. Selenium sulfide.
+Candida :: Beefy red skin fold with **satellite** spots. Nystatin or clotrimazole.
+Scabies :: Severe itch at **night**, burrows in finger webs and at the wrists. **Permethrin 5%** neck to toe, repeat in 1 week. Treat the whole household. Itch can last weeks.
+Head lice :: Nits stuck to hair near the scalp. Permethrin 1%. No need to stay home from school.
+## Ticks
+- **Lyme disease:** expanding red ring, often with a clear center (**erythema migrans**). Treat on sight with **doxycycline for 10 days**. Early blood tests are often negative. One 200 mg dose within 72 hours can prevent it after a high-risk deer tick bite.
+- **Rocky Mountain spotted fever:** fever, headache, rash from **wrists and ankles** inward. **Doxycycline at any age, now.** Do not wait for tests.
+!! **Fever with a purple rash that does not fade** when pressed: think **meningococcemia**. Call 911.
+?q A 5-year-old from North Carolina has fever, headache and spots on the wrists and ankles, four days after a tick was removed. What do you give?
+= Doxycycline today
+* Amoxicillin for 14 days
+* No drug until the titer is back
+* Azithromycin, because doxycycline is banned under 8
+: Rocky Mountain spotted fever can kill within days. A short doxycycline course is safe for young children's teeth.
+
+# derm | Acne, eczema, psoriasis and more
+> Long-term rashes are treated in steps. Know the step and the warning.
+## Acne
+[order] Step up acne treatment
+Topical retinoid or benzoyl peroxide
+Add a topical antibiotic, always with benzoyl peroxide
+Oral doxycycline for up to 3 to 4 months, with topicals
+Oral isotretinoin for severe, scarring or stubborn acne
+: Combined birth control pills or spironolactone are other choices for women. Benzoyl peroxide prevents antibiotic resistance.
+!! **Isotretinoin** causes severe birth defects. It needs the **iPLEDGE** program: pregnancy tests and **two forms of birth control** or abstinence. Check lipids and liver tests, ask about mood, and do not combine it with tetracyclines (raised pressure in the head).
+**Rosacea:** adult, flushing and pimples on the central face, **no blackheads**. Topical metronidazole or ivermectin. Avoid triggers.
+## Eczema and dermatitis
+[sort] Where is it?
+Eczema in a baby: Cheeks and outer arms and legs
+Eczema in an older child: Inside the elbows and behind the knees
+Psoriasis: Outer elbows, knees and scalp
+Seborrheic dermatitis: Greasy scale at the eyebrows, nose folds and scalp
+
+- **Atopic dermatitis:** thick **emollients** every day, short lukewarm baths, and a **topical steroid** for flares. Calcineurin inhibitors (tacrolimus) for the face and folds. Linked to asthma and hay fever.
+- **Contact dermatitis:** sharp edges or **straight lines** (poison ivy). Topical steroid. For the face or over 20% of the body, oral prednisone for **2 to 3 weeks**, because short courses rebound.
+## Topical steroid strength
+| Strength | Example | Where |
+| **Low** | Hydrocortisone 1 to 2.5% | Face, folds, diaper area, babies |
+| **Medium** | Triamcinolone 0.1% | Body, arms, legs |
+| **High** | Clobetasol 0.05% | Palms, soles, thick plaques. Up to 2 weeks |
+Side effects: **thin skin**, stretch marks, spider veins, lighter skin. An **ointment** is stronger than a cream.
+## Psoriasis
+Thick plaques with **silvery scale**. **Auspitz sign** (pinpoint bleeding when scale is lifted), **Koebner** (new spots at an injury), nail **pits**. Small drop-like spots after **strep** are guttate psoriasis. Use topical steroids with **vitamin D** creams. Refer for light or biologic drugs. Ask about **joint pain**. Oral steroids can cause a severe flare when stopped.
+## Also know
+[cards]
+Pityriasis rosea :: One **herald patch**, then a "Christmas tree" on the back. Gone in 6 to 8 weeks. Test for **syphilis** if at risk.
+Hives (urticaria) :: Itchy welts that each fade **within 24 hours**. Second-generation antihistamine. Look for trouble breathing.
+Erythema multiforme :: **Target** lesions on the hands. Often after herpes simplex.
+Stevens-Johnson syndrome :: Fever, sore mouth and eyes, blisters, skin that peels. Drug reaction. Emergency.
+Erythema nodosum :: Tender red lumps on the shins. Strep, sarcoidosis, inflammatory bowel disease, pills.
+Lichen planus :: **P**urple, **p**olygonal, **p**ruritic **p**apules at the wrists, lacy white lines in the mouth.
+Vitiligo :: White patches with no pigment. Check thyroid.
+?q A teen with moderate acne has used clindamycin gel alone for 2 months. What should you change?
+= Add benzoyl peroxide and a topical retinoid
+* Raise clindamycin to four times a day
+* Start isotretinoin today
+* Switch to an oral steroid
+: A topical antibiotic alone breeds resistance. Benzoyl peroxide prevents this, and a retinoid is the base of treatment.
+
+# lesions | Skin cancer, wounds and procedures
+> Which spot worries you, which biopsy to choose, and when the stitches come out.
+## Is it cancer?
+[widget:spots]
+**ABCDE:** **A**symmetry, **B**order, **C**olor, **D**iameter over 6 mm, **E**volving. **Evolving** matters most. Look for an **"ugly duckling."**
+- On dark skin, melanoma is often on **palms, soles or under a nail** (acral).
+- **Actinic keratosis** is rough like sandpaper on sun-damaged skin. It can become **squamous cell carcinoma**.
+- **Seborrheic keratosis** looks waxy and stuck on. It is harmless.
+## Choose the biopsy
+| Type | Use it for |
+| **Excisional**, narrow margin | **Suspected melanoma** |
+| **Punch** | Rashes, and lesions deeper than the surface |
+| **Shave** | Raised lesions such as suspected basal cell |
+| **Cryotherapy** | Actinic keratosis, warts. Never on a pigmented spot you have not identified |
+!! Melanoma outcome depends on **depth (Breslow)**. Never freeze or shave off part of a suspicious mole.
+## Close a wound
+[order] Laceration repair
+Check nerves, tendons and blood flow **before** numbing
+Numb with lidocaine
+Irrigate with plenty of tap water or saline
+Look for foreign bodies
+Close the wound
+Check tetanus and give wound care teaching
+: The largest lidocaine dose is about **4.5 mg/kg plain** and **7 mg/kg with epinephrine**.
+[widget:sutures]
+**Do not close:** most cat and human bites, puncture wounds, and dirty or old wounds. The face can often be closed up to 24 hours later.
+**Send to a specialist:** tendon, nerve, joint or eyelid edge. **Line up the lip border** first when closing a lip.
+## Tetanus
+| Past doses | Clean, small wound | Any other wound |
+| **Fewer than 3, or unknown** | Vaccine | Vaccine **and immune globulin** |
+| **3 or more** | Vaccine if last was **10 years** or more | Vaccine if last was **5 years** or more |
+## Burns
+Cool running water for 10 to 20 minutes. No ice or butter. **Partial thickness** has blisters and hurts. **Full thickness** is dry, white or charred, and does not hurt. Refer burns of the **face, hands, feet, genitals or joints**, burns all the way around a limb, electrical or chemical burns, and any that suggest **abuse**.
+?q A 50-year-old has a 9 mm black spot with an uneven border that has grown this year. What do you do?
+= Refer for excisional biopsy with narrow margins
+* Freeze it with liquid nitrogen
+* Take a photo and recheck in 1 year
+* Take a thin shave of the darkest part
+: It meets most of the ABCDE rules. The whole depth is needed to stage a melanoma.
+
+# gerd | Stomach and bowel
+> Alarm signs send people to endoscopy. Everyone else gets a plan and a time limit.
+## Reflux
+Heartburn after meals, sour taste, worse lying down. Also **chronic cough, hoarse voice, worse asthma**. Treat with weight loss, no meals within 3 hours of bed, a raised head of the bed, and a **PPI once a day, 30 to 60 minutes before breakfast, for 8 weeks**. Then use the lowest dose that works.
+!! **Alarm signs:** trouble or pain swallowing, bleeding, anemia, weight loss, repeated vomiting. Or new dyspepsia at **60 or older**. Refer for **upper endoscopy**.
+**Barrett esophagus** can lead to adenocarcinoma. Long-term PPI use is linked to low **B12** and **magnesium**, fractures and *C. difficile*.
+## Ulcers and H. pylori
+[sort] Gastric or duodenal ulcer?
+Duodenal: Better with food | Pain at night or 2 to 3 hours after a meal
+Gastric: Worse with food | Weight loss
+: The two main causes are **H. pylori** and **NSAIDs**.
+- Test with a **stool antigen or urea breath test**. Stop PPIs for **2 weeks** and antibiotics or bismuth for **4 weeks** first. Blood antibodies cannot show active infection.
+- First-line treatment (ACG 2024): **bismuth quadruple therapy for 14 days**: PPI, bismuth, **tetracycline** and **metronidazole**. Clarithromycin only if the strain is known to be sensitive.
+- **Test for cure** at least **4 weeks** after treatment, in everyone.
+## Bowel conditions
+| | Clue | Key test |
+| **Irritable bowel** | Pain tied to bowel movements, 1 day a week or more, no alarm signs | Rome IV criteria |
+| **Celiac disease** | Diarrhea, bloating, **iron deficiency**, itchy blisters on elbows | **tTG-IgA** with total IgA, **while still eating gluten** |
+| **Crohn disease** | Mouth to anus, **skip** lesions, fistulas | Colonoscopy |
+| **Ulcerative colitis** | Bloody diarrhea, **rectum up**, continuous | Colonoscopy |
+| **Lactose intolerance** | Gas and loose stool after milk | Trial without milk |
+**Fecal calprotectin** helps tell inflammatory from irritable bowel. **Nighttime diarrhea, blood, weight loss or fever** is not irritable bowel.
+## Diarrhea
+Most is viral and needs **fluids**. Test the stool for blood, high fever, more than 7 days, recent antibiotics or hospital stay, or immune suppression.
+[cards]
+C. difficile :: After antibiotics. **Fidaxomicin**, or oral vancomycin, for 10 days. Wash with **soap and water**, not gel.
+Bloody diarrhea after undercooked beef :: E. coli O157. **No antibiotics and no loperamide**: risk of kidney failure (HUS).
+Giardia :: Camping, foul greasy stool, gas. Tinidazole or metronidazole.
+Traveler's diarrhea :: Loperamide for mild. Azithromycin for bloody or severe.
+## Constipation
+Fiber, fluid and activity, then **polyethylene glycol**. New constipation after 50, or with blood or weight loss, needs a colonoscopy. Check calcium, TSH and medicines (opioids, iron, calcium channel blockers).
+?q A 34-year-old finished treatment for H. pylori 5 weeks ago and has taken no PPI for 3 weeks. What is due now?
+= A stool antigen or breath test for cure
+* A blood antibody test
+* Nothing if symptoms are gone
+* A second course of antibiotics
+: Everyone needs proof of cure at 4 weeks or later. Antibodies can stay positive for years.
+
+# abdomen | Abdominal pain
+> Where is it, how did it start, and does this person need a surgeon today?
+## By location
+[widget:abdomen]
+!! **Pregnancy test first** in anyone who could be pregnant. An **ectopic pregnancy** kills.
+## Need a surgeon
+| | Story | Test |
+| **Appendicitis** | Navel pain that moves to the **right lower side**, no appetite, then vomiting | CT in adults, **ultrasound** in children and pregnancy |
+| **Acute cholecystitis** | Right upper pain over 6 hours, fever, **Murphy sign** | **Ultrasound** |
+| **Cholangitis** | Fever, jaundice and right upper pain | Emergency |
+| **Bowel obstruction** | Cramps, vomiting, swelling, no gas passed, past surgery | X-ray or CT |
+| **Perforation** | Sudden, stiff belly, lies still | Free air on upright film |
+| **Ischemic bowel** | **Pain out of proportion**, atrial fibrillation | CT angiography |
+| **Ruptured aneurysm** | Back pain, low pressure, pulsing mass | Call 911 |
+[sort] Gallstone pain or gallbladder infection?
+Biliary colic: Ends within 6 hours | Comes after fatty food, no fever
+Acute cholecystitis: Lasts longer than 6 hours | Fever and a high white count
+: Risk rises with being female, 40 or older, pregnancy, obesity, and fast weight loss.
+## Pancreatitis
+Steady upper pain that goes **to the back**, better leaning forward. **Lipase** three times normal or more. Causes: **gallstones and alcohol**, then triglycerides over 1,000. Send to the hospital.
+## Diverticulitis
+**Left lower** pain, fever, over 50. CT confirms. Mild cases in healthy people can be treated **without antibiotics**. If you treat, use **amoxicillin-clavulanate**, or ciprofloxacin with metronidazole. Colonoscopy **6 to 8 weeks later** if not done recently. Seeds and nuts are fine.
+## Rectal bleeding
+[cards]
+Internal hemorrhoid :: Bright red blood, **no pain**. Fiber.
+Thrombosed external hemorrhoid :: Sudden painful blue lump. Can be cut out within 72 hours.
+Anal fissure :: Tearing pain with stool. Sitz baths, fiber, topical nitroglycerin or diltiazem.
+Black, tarry stool :: Upper bleeding. Iron and bismuth also turn stool dark.
+Iron deficiency in a man or after menopause :: Colon cancer until shown otherwise.
+## Hernias
+A hernia that **cannot be pushed back, hurts and is red** may be strangled. **Femoral** hernias are more common in women and more likely to strangulate.
+?q A 22-year-old woman has 12 hours of pain that began at the navel and is now in the right lower side, with nausea. What is the first test?
+= Urine pregnancy test
+* CT of the abdomen
+* Stool antigen test
+* Barium enema
+: Ectopic pregnancy must be excluded first, and the result also decides which scan is safe.
+
+# liver | Liver and hepatitis
+> Read a liver panel, read hepatitis B blood tests, and find silent scarring.
+## Liver panel
+| Pattern | High | Think of |
+| **Hepatocellular** | **ALT and AST** | Viral, fatty liver, drugs |
+| **Cholestatic** | **Alkaline phosphatase, GGT**, bilirubin | Stones, bile duct, drugs |
+| **Alcohol** | **AST to ALT ratio of 2 or more**, high GGT | Alcohol |
+| **High indirect bilirubin only** | | **Gilbert syndrome**, hemolysis |
+[widget:lft]
+**ALT in the thousands** means acute viral hepatitis, **acetaminophen** or shock liver. High alkaline phosphatase with a **normal GGT** comes from **bone**, or from growth in a teen.
+**True liver function:** **INR, albumin, bilirubin.**
+## Hepatitis
+| | Spread | Long-lasting? | Vaccine |
+| **A** | Food and water, stool | No | **Yes** |
+| **B** | Blood, sex, birth | 5% of adults, **90% of newborns** | **Yes** |
+| **C** | Blood | **Most** | No, but **curable** |
+| **D** | Only with B | Yes | Hepatitis B vaccine |
+| **E** | Water | No | Not in the US. Dangerous in **pregnancy** |
+## Hepatitis B serology
+[widget:hepb]
+[sort] What does the marker mean?
+Infected now: HBsAg
+Immune: Anti-HBs
+Past or present natural infection: Total anti-HBc
+Recent infection: IgM anti-HBc
+High risk of spreading: HBeAg
+: The vaccine contains only surface antigen, so vaccinated people never have core antibody.
+**Baby of a mother with hepatitis B:** vaccine **and** immune globulin within **12 hours** of birth.
+**Hepatitis C:** antibody first, then **RNA** to prove active infection. Pills for **8 to 12 weeks** cure over 95%. Test for hepatitis B first, because it can flare.
+## Fatty liver (MASLD)
+The most common liver disease in the US. Linked to obesity, diabetes and triglycerides. Calculate **FIB-4** from **age, AST, ALT and platelets**.
+- **Under 1.3:** low risk. Repeat in 1 to 3 years. Use under **2.0** after 65.
+- **1.3 or more:** get **elastography** or another test for scarring.
+- Lose **7 to 10%** of body weight. **Resmetirom** and **semaglutide** are approved for MASH with moderate to advanced scarring.
+## Cirrhosis
+Spider veins, red palms, breast enlargement in men, big spleen, **low platelets**, fluid in the belly. Ultrasound every **6 months** for liver cancer, and endoscopy for varices when indicated. Confusion and flapping hands mean **encephalopathy**: **lactulose**. Limit acetaminophen to **2 g a day**, avoid **NSAIDs**, and no alcohol.
+?q A new employee has these results: HBsAg negative, anti-HBs positive, total anti-HBc negative. What does this mean?
+= Immune from vaccination
+* Immune after a past infection
+* Chronic infection
+* Never exposed and not immune
+: Surface antibody alone comes from the vaccine. A past infection would also show core antibody.

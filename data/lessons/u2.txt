@@ -1,0 +1,250 @@
+# htn | Hypertension
+> The most common chronic disease in primary care. The 2025 AHA/ACC guideline is the one to know.
+## Classify it
+| Category | Systolic | Diastolic |
+| **Normal** | Under 120 | **and** under 80 |
+| **Elevated** | 120 to 129 | **and** under 80 |
+| **Stage 1** | 130 to 139 | **or** 80 to 89 |
+| **Stage 2** | 140 or more | **or** 90 or more |
+[widget:bpstage]
+Diagnose from the average of **2 or more readings on 2 or more occasions**. Confirm with **home or ambulatory** readings to rule out **white-coat** hypertension. **Masked** hypertension is the reverse: normal in the clinic and high at home.
+[checklist] Take a blood pressure correctly
+* No caffeine, exercise or smoking for 30 minutes, and an empty bladder
+* Seated, back supported, feet flat, quiet for 5 minutes
+* Arm bare and supported at heart level
+* Right cuff size (too small reads **high**)
+No talking during the reading
+Two readings at least 1 minute apart, both arms at the first visit
+## When to start medicine
+- **140/90 or higher:** start for everyone, with **two drugs** of different classes, ideally in one pill.
+- **130 to 139 / 80 to 89 with** cardiovascular disease, diabetes, kidney disease or a 10-year **PREVENT risk of 7.5% or more**: start now.
+- **130 to 139 / 80 to 89 at lower risk:** lifestyle first. Start medicine if it is still 130/80 or more after **3 to 6 months**.
+- **Goal:** below **130/80** for most adults.
+**Lifestyle:** DASH diet, sodium under 2,300 mg and ideally 1,500 mg a day, more potassium, weight loss, exercise, little or no alcohol.
+## Which drug?
+| Situation | Choose |
+| Most adults | **Thiazide-type diuretic, ACE inhibitor, ARB or long-acting dihydropyridine calcium channel blocker** |
+| Diabetes or CKD **with albumin in the urine** | **ACE inhibitor or ARB** |
+| Black adults without CKD or heart failure | Thiazide or calcium channel blocker. Most need two drugs |
+| Heart failure with low ejection fraction | ACE inhibitor, ARB or ARNI, plus a heart failure beta blocker |
+| After a heart attack | Beta blocker and ACE inhibitor |
+| Pregnancy | **Labetalol, nifedipine ER, methyldopa** |
+| Osteoporosis | Thiazide (keeps calcium) |
+[sort] Match the side effect to the drug
+ACE inhibitor: Dry cough | Angioedema
+Thiazide: Low potassium and sodium | Gout flare
+Amlodipine: Ankle swelling
+Spironolactone: High potassium | Breast enlargement in men
+: A cough is a nuisance and you can switch to an ARB. **Angioedema** means no ACE inhibitor ever again, and no ARNI.
+!! Never combine an **ACE inhibitor with an ARB**. Recheck **potassium and creatinine in 2 to 4 weeks**. A creatinine rise of up to **30%** is acceptable.
+## Secondary causes
+Look for them with onset **before 30**, sudden worsening, or pressure that stays high on **3 drugs including a diuretic**.
+[cards]
+Low potassium :: **Primary aldosteronism.** Check the aldosterone to renin ratio. The 2025 guideline widens screening to more people, including those with stage 2 hypertension.
+Abdominal bruit :: **Renal artery stenosis.** Creatinine jumps after an ACE inhibitor.
+Spells of headache, sweating and a racing heart :: **Pheochromocytoma.** Check plasma or urine metanephrines.
+Snoring and daytime sleepiness :: **Sleep apnea.**
+Arm pressure higher than leg pressure :: **Coarctation of the aorta.** Feel for weak femoral pulses in a child.
+## Very high pressure
+- Above **180/120 with organ damage** (chest pain, confusion, vision loss, neurologic signs): **emergency.** Call 911.
+- Above 180/120 **without** symptoms: severe hypertension. Restart or adjust **oral** medicines and follow up soon. Do not drop it fast in the office.
+?q A 45-year-old with no other risks averages 134/84 at home. PREVENT 10-year risk is 3%. What is the best plan?
+= Lifestyle changes, and medicine if still 130/80 or more in 3 to 6 months
+* Two medicines started today
+* No change, and check again in 2 years
+* A beta blocker started today
+: Stage 1 with low risk starts with lifestyle, but the 2025 guideline does not let it stay there forever.
+
+# lipid | Lipids
+> The March 2026 ACC/AHA guideline brought back LDL targets. Older review books do not have it.
+## What changed in 2026
+- The **PREVENT-ASCVD** calculator replaces the older pooled cohort equations.
+- **LDL goals are back**, along with percent lowering.
+- Measure **lipoprotein(a) once** in every adult.
+- **Coronary calcium** helps when the decision is unclear.
+[widget:lipidgoal]
+| Who | LDL goal | Non-HDL goal |
+| Under 10% 10-year risk, when treated | Under **100** | Under 130 |
+| **10% risk or more** | Under **70** | Under 100 |
+| Diabetes with risk factors | Under **70** | Under 100 |
+| Known cardiovascular disease | Under **70** | Under 100 |
+| Cardiovascular disease at **very high risk**, or with CKD | Under **55** | Under 85 |
+## Who gets a statin?
+- **Known cardiovascular disease:** high intensity
+- **LDL 190 or more:** the highest dose tolerated. No risk score needed
+- **Diabetes, age 40 to 75:** at least moderate intensity
+- **Primary prevention:** by 10-year risk. High is 10% or more, intermediate is 5 to under 10%, borderline is 3 to under 5%
+| Intensity | Lowers LDL | Drugs |
+| **High** | 50% or more | **Atorvastatin 40 to 80, rosuvastatin 20 to 40** |
+| **Moderate** | 30 to 49% | Atorvastatin 10 to 20, rosuvastatin 5 to 10, simvastatin 20 to 40, pravastatin 40 to 80 |
+**Not at goal?** Check adherence first. Then add **ezetimibe**, then a **PCSK9 antibody** or **bempedoic acid**.
+**Coronary calcium of 0:** reasonable to wait and recheck in 3 to 7 years, unless the person smokes, has diabetes or has a strong family history.
+## Watching a statin
+- Baseline lipids and **ALT**. Repeat lipids in **4 to 12 weeks**, then every 3 to 12 months.
+- Check **creatine kinase** only for muscle symptoms.
+- Muscle pain with dark urine: **stop** and check creatine kinase, creatinine and urine. This may be rhabdomyolysis.
+- Avoid in active liver disease. In pregnancy, most people stop.
+- Simvastatin works best **in the evening**. Atorvastatin and rosuvastatin can be taken at any time.
+## Triglycerides
+- **150 to 499:** treat causes (alcohol, sugar, diabetes, **hypothyroidism**, estrogen, thiazides), and use a statin if risk calls for one.
+- **500 or more:** the danger is **pancreatitis**. Very low-fat diet, no alcohol, and a **fibrate or prescription omega-3**.
+!! **Gemfibrozil with a statin** raises the risk of muscle breakdown. Fenofibrate is safer.
+## Screening
+Children once at **9 to 11**, then adults every 5 years from **19**. Test from age 2 if there is early heart disease or very high cholesterol in the family.
+~ High LDL that came out of nowhere? Check the **TSH**. Treating hypothyroidism can fix the cholesterol.
+?q A 60-year-old had a heart attack last year. On atorvastatin 80 mg he takes every day, LDL is 88. What is best?
+= Add ezetimibe
+* Switch to pravastatin 80 mg
+* Add gemfibrozil
+* No change, because LDL is under 100
+: He needs an LDL under 70, and under 55 if he is at very high risk. Ezetimibe is the usual first add-on.
+
+# cad | Chest pain, rhythm and clots
+> Decide fast: is this the heart, and does the person need 911?
+## Chest pain
+| Cause | Clues |
+| **Stable angina** | Pressure with effort, gone in minutes with rest or nitroglycerin |
+| **Acute coronary syndrome** | At rest, new or worse, over 20 minutes, sweating, nausea |
+| **Pericarditis** | Sharp, better **leaning forward**, friction rub, ST up in **most leads** |
+| **Aortic dissection** | Sudden, **tearing**, to the back, unequal arm pressures |
+| **Pulmonary embolism** | Sudden breathlessness, pleuritic pain, fast heart rate |
+| **Costochondritis** | Reproduced by pressing |
+| **Reflux** | Burning after meals, lying down |
+Women, older adults and people with diabetes may have **fatigue, breathlessness, nausea or jaw pain** and no chest pain.
+[order] Suspected acute coronary syndrome in the office
+Call 911
+Give aspirin 162 to 325 mg to chew
+12-lead ECG within 10 minutes
+Give nitroglycerin if pressure allows and no recent sildenafil
+Stay with the patient until EMS takes over
+: Do not send the patient for an outpatient stress test, and do not wait for a troponin result.
+**Stable coronary disease:** aspirin, high-intensity statin, blood pressure control, a beta blocker or calcium channel blocker for angina, and **sublingual nitroglycerin**. Call 911 if one dose has not helped in 5 minutes.
+## Rhythm strips
+[widget:ecg]
+## Atrial fibrillation
+**Irregularly irregular** with no P waves. Ask two questions: control the **rate**, and prevent a **stroke**.
+[widget:chads]
+- Anticoagulate men with a CHA2DS2-VASc of **2 or more** and women with **3 or more**.
+- **Direct oral anticoagulants** (apixaban, rivaroxaban, dabigatran, edoxaban) are preferred over warfarin.
+- **Warfarin** is still used for **mechanical valves** and moderate to severe **mitral stenosis**. INR goal is 2 to 3 for most.
+- Rate control: **beta blocker or diltiazem**. No diltiazem in heart failure with a low ejection fraction.
+- Look for a cause: **TSH**, alcohol, sleep apnea, valve disease.
+[sort] Warfarin: raises or lowers the INR?
+Raises INR (bleeding): TMP-SMX | Metronidazole | Amiodarone | Alcohol binge
+Lowers INR (clots): Leafy green vegetables | Rifampin | Missed doses
+: Vitamin K in greens works against warfarin. Tell patients to keep intake **steady**, not to stop eating them.
+## Fainting
+Most is **vasovagal**: a trigger, warmth, nausea, quick recovery. Red flags are fainting **during exercise**, while lying down, with palpitations, or a family history of sudden death.
+?q A 34-year-old has sharp chest pain that eases when he leans forward, a week after a cold. The ECG shows ST elevation in nearly every lead. What is the first-line treatment?
+= Ibuprofen plus colchicine
+* Thrombolysis
+* Nitroglycerin and heparin
+* Prednisone alone
+: This is acute pericarditis. Anti-inflammatory drugs with colchicine lower pain and recurrence. Steroids as a first choice raise the risk that it comes back.
+
+# hf | Heart failure
+> Know the four drug pillars, and how to spot fluid building up.
+## Two main types
+| Type | Ejection fraction | Problem |
+| **HFrEF** | 40% or less | Weak squeeze. After a heart attack, alcohol, viral |
+| **HFpEF** | 50% or more | Stiff ventricle. Older, hypertension, obesity, atrial fibrillation |
+[sort] Left or right side?
+Left (lungs): Orthopnea | Crackles | Waking up breathless
+Right (body): Ankle edema | Neck vein distention | Enlarged liver
+: The most common cause of right heart failure is **left** heart failure.
+**S3** in an adult over 40 suggests heart failure. **BNP** helps: a low value makes it unlikely. Obesity lowers BNP, while age, kidney disease and atrial fibrillation raise it. **Echocardiogram** is the key test.
+## NYHA class
+- **I** no symptoms. **II** with ordinary activity. **III** with less than ordinary activity. **IV** at rest.
+## The four pillars for HFrEF
+[widget:hfmeds]
+[cards]
+1. ARNI, ACE inhibitor or ARB :: **Sacubitril-valsartan** is preferred. Wait **36 hours** after an ACE inhibitor. Watch potassium, creatinine and pressure.
+2. Beta blocker :: Only **carvedilol, metoprolol succinate or bisoprolol.** Start when the patient is not fluid overloaded.
+3. Mineralocorticoid antagonist :: Spironolactone or eplerenone. Watch **potassium**.
+4. SGLT2 inhibitor :: Dapagliflozin or empagliflozin, **with or without diabetes**. Also first choice in HFpEF.
+Start all four at low doses, soon, and raise them. **Loop diuretics** ease symptoms but do not lengthen life. Self-identified Black patients who still have symptoms benefit from adding **hydralazine with isosorbide dinitrate**.
+**In HFpEF:** SGLT2 inhibitor, diuretic as needed, treat pressure and atrial fibrillation. A GLP-1 based drug helps with obesity, and finerenone is another option.
+!! Avoid in HFrEF: **NSAIDs, diltiazem, verapamil, pioglitazone, saxagliptin.**
+## Teach the patient
+- Weigh **every morning** after using the toilet and before breakfast.
+- Call for a gain of **2 to 3 lb in a day or 5 lb in a week**.
+- Limit sodium. Take medicines daily. Get flu, pneumococcal, COVID-19 and RSV vaccines when due.
+?q A patient with HFrEF switches from lisinopril to sacubitril-valsartan. What must you teach?
+= Stop lisinopril and wait 36 hours before the first dose
+* Take both for a week and then stop lisinopril
+* Take the new drug only when the ankles swell
+* Stop the beta blocker on the same day
+: An ACE inhibitor with sacubitril raises bradykinin and the risk of angioedema.
+
+# murmur | Murmurs and valves
+> Timing first, then place, then where it travels. Listen here until you know them.
+## Hear them
+[widget:heartsounds]
+~ The sounds are made by your device to teach timing and pitch. Practice on real recordings and people too. Headphones help.
+## Systolic or diastolic?
+**Systolic:** mitral regurgitation, physiologic, aortic stenosis, and mitral valve prolapse. **Diastolic:** aortic regurgitation and mitral stenosis.
+!! A **diastolic** murmur is **always** abnormal. Get an echocardiogram.
+| Murmur | Timing | Best heard | Clue |
+| **Aortic stenosis** | Systolic, crescendo-decrescendo | Right 2nd space | To the **neck**. Fainting, angina, breathlessness |
+| **Mitral regurgitation** | Systolic, whole of it | Apex | To the **armpit** |
+| **Mitral valve prolapse** | Mid-systolic **click**, then late murmur | Apex | Earlier when standing |
+| **Aortic regurgitation** | Early diastolic, blowing | Left sternal border, leaning forward | Wide pulse pressure |
+| **Mitral stenosis** | Diastolic **rumble**, opening snap | Apex, bell, left side | Rheumatic fever, atrial fibrillation |
+| **Hypertrophic cardiomyopathy** | Systolic | Left lower sternal border | **Louder with Valsalva and standing** |
+[sort] Louder or softer when the patient stands or strains?
+Louder: Hypertrophic cardiomyopathy
+Softer: Aortic stenosis | Mitral regurgitation | Innocent flow murmur
+: Less blood in the ventricle makes the outflow obstruction in hypertrophic cardiomyopathy worse. Almost every other murmur fades.
+## Grades
+**1** barely heard. **2** soft. **3** moderate. **4** loud with a **thrill**. **5** heard with the edge of the stethoscope. **6** heard with it off the chest.
+## Children
+**Innocent murmurs** are **S**oft, **S**ystolic, **S**hort, at the left **S**ternal border, with **S**ingle clear heart sounds and no **S**ymptoms. They change with position. The Still murmur sounds musical.
+- **Refer** if diastolic, grade 3 or more, holosystolic, with a click, poor growth, blue color, or weak femoral pulses.
+- **Ventricular septal defect:** harsh, holosystolic, left lower sternal border.
+- **Atrial septal defect:** **fixed split S2**.
+- **Patent ductus arteriosus:** continuous, "machinery."
+## Extra sounds
+**S3** (Ken-TUC-ky): volume. Normal in children and pregnancy. **S4** (TEN-nes-see): a stiff ventricle.
+## Endocarditis prevention
+Antibiotics before **dental work** only for the highest risk: **prosthetic valve, past endocarditis, some congenital heart disease, and transplant with valve disease.** Give **amoxicillin 2 g** 30 to 60 minutes before. Not for mitral valve prolapse. Clindamycin is no longer advised.
+?q A 17-year-old athlete has a systolic murmur that gets louder when he stands. His uncle died suddenly at 29. What do you do?
+= Stop sports and get an echocardiogram
+* Clear him, because the murmur is innocent
+* Recheck the murmur in 1 year
+* Start an albuterol inhaler before sports
+: This is hypertrophic cardiomyopathy until shown otherwise. It is a leading cause of sudden death in young athletes.
+
+# vasc | Vascular disease
+> Arteries hurt with walking. Veins ache with standing. Clots need a score.
+## Artery or vein?
+[sort] Artery or vein?
+Arterial: Pain with walking, better with rest | Cool, hairless, shiny skin | Punched-out ulcer on the toes
+Venous: Ache with standing, better raised | Brown skin above the ankle | Shallow wet ulcer near the inner ankle
+: Raise legs for veins. **Never compress** a leg until you know that the arteries are open.
+## Peripheral artery disease
+Test with the **ankle-brachial index (ABI)**.
+[widget:abi]
+Treat with **smoking cessation, supervised walking**, a high-intensity statin, an antiplatelet drug and pressure control. **Cilostazol** helps walking, but **never in heart failure**.
+!! The six Ps: **pain, pallor, pulseless, paresthesia, paralysis, poikilothermia (cold).** Acute limb ischemia needs the emergency department now.
+## Deep vein thrombosis
+[widget:wellsdvt]
+- **Low score:** D-dimer. If negative, you are done.
+- **High score:** go straight to **compression ultrasound**.
+- Treat with a **direct oral anticoagulant** for at least **3 months**. Longer if there was no clear trigger.
+- D-dimer rises with **age, pregnancy, cancer and surgery**, so a positive one proves little.
+## Pulmonary embolism
+Sudden breathlessness, pleuritic pain, fast heart rate, sometimes blood in the sputum. If you suspect it, send the patient to the **emergency department**. CT angiography is the usual test, and a ventilation-perfusion scan is used when contrast is unsafe.
+## Aneurysm
+A pulsing mass in the abdomen. Refer an aortic aneurysm of **5.5 cm in men or 5.0 cm in women**, or one that grows quickly. Severe back pain with low pressure means rupture: call 911.
+## Other vessels
+[cards]
+Raynaud phenomenon :: Fingers go **white, blue, then red** with cold. Keep warm, stop smoking, and use **nifedipine or amlodipine**. Starting after 30 or with ulcers, look for scleroderma.
+Superficial thrombophlebitis :: A tender cord along a vein. Warm compress and NSAIDs. Ultrasound if it is long or near the groin.
+Giant cell arteritis :: Over 50 with new headache, scalp tenderness, **jaw pain on chewing**, vision loss. **High-dose steroids now**, before the biopsy.
+Kawasaki disease :: A child with fever for 5 days or more, red eyes, cracked lips, rash, swollen hands, a large neck node. Risk is **coronary aneurysm**. Hospital for IVIG and aspirin.
+?q A 66-year-old smoker has calf pain after two blocks that stops when he rests. The ABI is 0.72. What does this show?
+= Peripheral artery disease
+* A normal result
+* Stiff, calcified vessels that cannot be read
+* Venous insufficiency
+: 0.90 or less is abnormal. Above 1.40 means stiff vessels, often in diabetes, and a toe-brachial index is needed.

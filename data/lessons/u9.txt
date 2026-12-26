@@ -1,0 +1,291 @@
+# infant | Newborns and infants
+> What is normal, what is an emergency, and what parents need to hear.
+## The first days
+[widget:apgar]
+| Weight | |
+| **First days** | Loses up to **7 to 10%** |
+| **By 2 weeks** | Back to birth weight |
+| **First 3 months** | Gains about **1 ounce a day** |
+| **5 to 6 months** | **Doubles** birth weight |
+| **12 months** | **Triples** birth weight |
+**Visits:** 3 to 5 days, then 1, 2, 4, 6, 9, 12, 15, 18, 24 and 30 months, then yearly.
+**Soft spots:** the back one closes by **2 to 3 months**, the front by **12 to 18 months**. Sunken means dry. **Bulging** when calm means pressure.
+## Reflexes
+[sort] When does it go away?
+By 4 to 6 months: Moro | Palmar grasp | Rooting
+By 1 to 2 years: Babinski
+Stays for life: Parachute
+: A reflex that is missing, uneven or lasts too long needs a closer look. An uneven Moro suggests a broken clavicle or nerve injury.
+## Normal or not?
+[sort] Newborn skin and head
+Normal: Mongolian spots (slate gray patches) | Milia | Erythema toxicum | Caput succedaneum
+Look further: Jaundice in the first 24 hours | Tuft of hair over the spine | Six or more cafe-au-lait spots
+: Document slate gray patches so that they are not taken for bruises.
+**Caput** crosses suture lines and is there at birth. **Cephalohematoma** does not cross them, and can worsen jaundice.
+**Jaundice:** always abnormal in the **first 24 hours**. Peaks at day 3 to 5. After 2 weeks, check **direct bilirubin**, because **pale stools** mean biliary atresia.
+**Hips:** **Ortolani** clunks in, **Barlow** pushes out. Ultrasound at **6 weeks** for breech girls and others at risk. After 3 months, look for limited abduction.
+## Feeding
+- **Breast milk or formula only** for about 6 months. **Vitamin D 400 IU** a day from birth if breastfed. Iron from 4 months if mostly breastfed.
+- Solids at about **6 months** when the baby sits and shows interest. Early **peanut** at 4 to 6 months lowers allergy, with testing first in severe eczema or egg allergy.
+- **No honey** and **no cow's milk** to drink before **12 months**. No water needed before 6.
+## Safe sleep
+On the **back**, alone, firm flat surface, same room but own bed. No pillows, bumpers or inclined sleepers. A pacifier helps.
+## Emergencies
+!! **Fever of 38 C (100.4 F) or more under 60 days** needs same-day hospital-level evaluation. Under **28 days**, that means full testing and admission.
+[cards]
+Pyloric stenosis :: 3 to 6 weeks, **projectile** milky vomiting, always hungry, **olive** in the belly. Ultrasound.
+Intussusception :: 6 to 36 months, waves of crying with knees up, **currant jelly** stool. Ultrasound, air enema.
+Malrotation with volvulus :: **Green vomit** in a newborn. Surgery now.
+Hirschsprung disease :: No stool in the first 48 hours, swollen belly.
+Necrotizing enterocolitis :: Preterm, bloody stool, swollen belly.
+Abusive head trauma :: Vomiting, sleepiness, bulging soft spot, **retinal hemorrhages**, a story that does not fit.
+**Colic:** 3 hours a day, 3 days a week, peaks at 6 weeks, gone by 3 to 4 months. Tell parents that it is safe to put the baby down and take a break. **Never shake a baby.**
+?q A 4-week-old boy vomits forcefully after every feed and is hungry again at once. The vomit is milky. What is the best test?
+= Abdominal ultrasound
+* Change the formula and recheck in 2 weeks
+* Chest X-ray
+* Stool culture
+: Projectile, non-green vomiting in a hungry baby at this age suggests pyloric stenosis.
+
+# growth | Growth and milestones
+> Follow the curve over time. One point tells you little.
+## Growth charts
+[widget:growthchart]
+- **WHO** charts under **2 years**, **CDC** charts from **2 to 19**.
+- Measure **head size** until 2 or 3 years. **BMI** from 2.
+- **Crossing two major percentile lines** down, or weight under the 2nd percentile, is faltering growth. Weight falls first, then height, then head.
+[sort] Short child: which cause?
+Familial: Short parents, steady curve, bone age normal
+Constitutional delay: Late puberty in a parent, **bone age behind**
+Look for disease: Height curve falling, bone age behind, tired
+
+## Milestones
+[widget:milestones]
+| Age | Remember |
+| **2 months** | Social smile, lifts head |
+| **4 months** | Laughs, holds head steady, reaches |
+| **6 months** | Rolls, sits with hands down, babbles |
+| **9 months** | Sits alone, stranger anxiety, passes a toy |
+| **12 months** | Pulls to stand, **pincer grasp**, "mama" |
+| **15 months** | First steps alone, 1 to 2 other words |
+| **18 months** | Walks well, 3 or more words, points to show you |
+| **2 years** | Runs, kicks, **two-word phrases** |
+| **3 years** | Copies a **circle**, strangers understand most speech |
+| **4 years** | Copies a **cross**, tells a story |
+| **5 years** | Hops, prints letters, counts to 10. Copies a **square** near 4 to 5 |
+!! **Losing a skill at any age** needs a full evaluation now.
+## Screening calendar
+[cards]
+Development :: Standard tool (ASQ) at **9, 18 and 30 months**.
+Autism :: M-CHAT-R/F at **18 and 24 months**.
+Lead :: **12 and 24 months** if on Medicaid or at risk. Know your state.
+Anemia :: **12 months**.
+Blood pressure :: Every year from **3**. From 13, use adult cutoffs (130/80).
+Vision and hearing :: Vision from 3. Hearing at birth, then 4.
+Lipids :: Once at **9 to 11** and once at **17 to 21**.
+Depression :: Yearly from **12**.
+Mothers :: Postpartum depression at 1, 2, 4 and 6 months.
+## Guidance by age
+- **Dental:** first visit by **12 months**. **Fluoride varnish** from the first tooth to 5. A smear of fluoride toothpaste, then a pea size at 3.
+- **Car:** **rear-facing** as long as the seat allows. Booster until 4 feet 9 inches. Back seat until **13**.
+- **Toilet training:** readiness at 2 to 3. **Bedwetting** is normal until 5. Then an **alarm** works best, or desmopressin for the short term.
+- **Milk:** whole milk from 12 to 24 months, up to 24 ounces a day.
+- **Screens:** very little under 18 months, except video calls.
+[sort] How do they play?
+Infant: Alone (solitary)
+Toddler: Side by side (parallel)
+Preschooler: Together, make-believe (associative)
+School-age: Rules and teams (cooperative)
+
+?q A 24-month-old says 6 single words and does not join two together. She hears well. What is best?
+= Refer to early intervention now
+* Wait until age 3
+* Reassure the family that girls talk late
+* Start speech drills at home and recheck in 1 year
+: Two-word phrases are expected by 2 years. Early help works best, and no diagnosis is needed first.
+
+# pedill | Childhood illness
+> How the child looks matters more than the number on the thermometer.
+## Fever and drug doses
+Acetaminophen **10 to 15 mg/kg** every 4 to 6 hours (up to 75 mg/kg a day). Ibuprofen **5 to 10 mg/kg** every 6 to 8 hours, only from **6 months**. No aspirin.
+[widget:peddose]
+Worry about a child who is limp, hard to wake, gray, breathing hard, or has a **stiff neck or a rash that does not fade**.
+## Breathing
+[sort] Which one?
+Croup: Barking cough, stridor, 6 months to 3 years
+Bronchiolitis: Wheeze and runny nose under 2, winter, RSV
+Epiglottitis: Drooling, leans forward, toxic, no cough
+Foreign body: Sudden choking, wheeze on one side
+
+- **Croup:** one dose of **dexamethasone 0.6 mg/kg**. Add nebulized **epinephrine** for stridor at rest, then watch 2 to 4 hours.
+- **Bronchiolitis:** suction, fluids, oxygen under 90%. **No** albuterol, steroids or antibiotics as routine.
+## Rashes
+[widget:exanthem]
+[cards]
+Measles :: Cough, runny nose, red eyes, **Koplik spots**, rash from the **face down**. Airborne isolation, **report at once**. Vitamin A.
+Roseola :: High fever for 3 days, then a rash **as the fever ends**.
+Fifth disease :: **Slapped cheeks**, lacy rash. Risk to a fetus and in sickle cell disease.
+Hand, foot and mouth disease :: Coxsackievirus. Mouth ulcers, blisters on palms and soles.
+Rubella :: Three days, nodes behind the ears. Severe harm to a fetus.
+Varicella :: Itchy crops at different stages. Contagious until **all are crusted**.
+Kawasaki disease :: Fever **5 days** plus eyes, lips, hands, rash, node. Hospital.
+IgA vasculitis :: Raised purple spots on the **buttocks and legs**, belly pain, joint pain. Follow the **urine**.
+## Stomach
+**Dehydration:** dry mouth, no tears, sunken eyes, slow capillary refill, few wet diapers. Mild to moderate: **oral rehydration solution**, small sips often. Ondansetron once can help. No juice, soda or loperamide.
+**Pinworms:** itch at night around the anus. Tape test in the **morning**. Albendazole or pyrantel, repeat in **2 weeks**, whole household.
+## Heart and blood pressure
+Femoral pulses at every infant visit. Weak ones mean **coarctation**. Blue spells and squatting: **tetralogy of Fallot**.
+## Is this child safe?
+!! You must report **suspicion** of abuse. You do not need proof. Look for bruises on the **torso, ears or neck, in a baby who does not crawl**, burns with sharp edges, posterior rib fractures, a delay in seeking care, or a story that changes.
+?q A 14-month-old had 39.8 C for 3 days. Today the fever is gone and he has a pink rash on the trunk. He is playing. What is it?
+= Roseola
+* Measles
+* Scarlet fever
+* Fifth disease
+: The rash that comes when the fever goes is roseola, from human herpesvirus 6. No treatment is needed.
+
+# older | Older adults
+> Ask what matters most. Then look at medicines, mind and mobility.
+## The four Ms
+**What matters, Medication, Mentation, Mobility.** These are the base of age-friendly care.
+**Illness looks different.** Pneumonia may show as confusion or a fall, with no fever. A heart attack may show as fatigue.
+## Medicines
+Five or more drugs is **polypharmacy**. Do a full "brown bag" review. Beware the **prescribing cascade**, where a new drug treats the side effect of another.
+[sort] Beers Criteria: avoid or usually fine?
+Avoid in most: Diphenhydramine | Lorazepam | Glyburide | Amitriptyline | Meperidine
+Usually fine: Acetaminophen | Loratadine | Sertraline with sodium checks
+: Also avoid long-term NSAIDs, sliding-scale insulin alone, muscle relaxants such as cyclobenzaprine, and zolpidem.
+Creatinine looks normal with little muscle. Use **creatinine clearance** for drug doses.
+[widget:crcl]
+## Falls
+Ask every year. **Timed Up and Go** of **12 seconds or more** means risk.
+[checklist] After a fall
+* Orthostatic pressure (a drop of **20 systolic or 10 diastolic** within 3 minutes)
+* Medicine review
+* Gait, balance and strength
+* Vision and feet
+Home safety: rugs, lights, grab bars
+**Exercise** such as tai chi or physical therapy
+Bone density and vitamin D if low
+## Skin
+| Pressure injury | Look |
+| **Stage 1** | Red, does **not** blanch, skin intact |
+| **Stage 2** | Open or blistered, partial thickness |
+| **Stage 3** | Fat visible |
+| **Stage 4** | Muscle, tendon or bone visible |
+| **Unstageable** | Covered by slough or black eschar |
+Turn often, relieve pressure, protein, keep dry. Leave **dry, stable black heels** alone.
+## Frailty and weight loss
+**Frailty** is three of five: weight loss, exhaustion, weak grip, slow walk, low activity. Losing **5% in 6 to 12 months** without trying needs a workup: cancer, depression, teeth, swallowing, drugs, money.
+## Abuse and neglect
+Bruises, fear of the caregiver, poor hygiene, missing money, missed medicines. **See the patient alone.** Report to **Adult Protective Services** in most states. Self-neglect counts.
+## Planning ahead
+[sort] Which document?
+Living will: Lists the care a person wants if they cannot speak
+Health care proxy: Names who decides
+POLST: Medical **orders** for someone who is seriously ill
+: An advance directive takes effect only when the person **loses capacity**.
+**Palliative care** at any stage of serious illness, with other treatment. **Hospice** when life expectancy is about **6 months or less**.
+?q A 79-year-old takes amlodipine and then furosemide was added for ankle swelling. Now she is dizzy. What is the best first step?
+= Stop or lower amlodipine, and stop furosemide
+* Add midodrine for the dizziness
+* Add potassium
+* Order compression stockings and keep all the drugs
+: The swelling was a side effect of amlodipine. This is a prescribing cascade.
+
+# legal | Law and ethics
+> Capacity, consent, confidentiality and what you must report.
+## Principles
+[cards]
+Autonomy :: The right to choose, even when you disagree.
+Beneficence :: Do good.
+Nonmaleficence :: Do no harm.
+Justice :: Fair share for all.
+Fidelity :: Keep your promises.
+Veracity :: Tell the truth.
+[sort] Which principle?
+Autonomy: Patient refuses a transfusion after a full talk
+Nonmaleficence: You stop a drug that is causing falls
+Justice: A free clinic night for people without insurance
+Veracity: You tell a patient about your own dosing error
+
+## Consent and capacity
+**Informed consent** covers the diagnosis, the treatment, risks and benefits, other options and doing nothing.
+**Capacity** is decided by a **clinician** for one decision at a time: the person can **understand, appreciate, reason and express a choice**. **Competence** is decided by a **court**, which may appoint a **guardian**.
+**Minors:** a parent consents, except in emergencies, for certain services by state law, and for **emancipated** minors (married, military, or by court).
+## Privacy
+**HIPAA** allows sharing without permission for **treatment, payment and operations**. Otherwise share the **minimum necessary**. Patients may see and copy their records, usually within **30 days**.
+You may also share for: public health reports, abuse, court orders, and a **serious and imminent threat**. Mental health and substance use notes have extra rules. The **21st Century Cures Act** gives patients quick online access to notes and results.
+[sort] Allowed without written permission?
+Yes: Sending records to a consulting cardiologist | Reporting measles to the health department
+No: Telling an employer about a diagnosis | Looking up a neighbor's chart
+
+## You must report
+- **Child abuse or neglect**, on suspicion, in every state
+- **Elder or dependent adult abuse**, in most states
+- **Diseases:** tuberculosis, measles, pertussis, syphilis, gonorrhea, chlamydia, HIV, hepatitis A, B and C, Salmonella, Lyme disease and others by state
+- **Gunshot and many stab wounds**, in most states
+- Some states: drivers with seizures or dementia
+**Partner violence** in a competent adult: follow state law. Most do not require a report. Offer support, safety planning and a hotline.
+## Malpractice
+All four must be proved: **duty, breach of duty, causation, damages.**
+| Insurance | Covers |
+| **Occurrence** | Events during the policy, whenever the claim comes |
+| **Claims-made** | Only claims filed while covered. Buy **tail** coverage when you leave |
+## Technology
+- **Telehealth:** you must be licensed where the **patient** is. In late 2026 the DEA finished a permanent rule for prescribing controlled drugs by telehealth, with older flexibilities running into August 2027. Check the current rule.
+- **AI and voice tools:** you are responsible for every word you sign. Read and correct the note. Do not put patient data into tools your organization has not approved.
+- **Correct a record** with a dated addendum. Never delete.
+?q A woman of sound mind refuses surgery that you believe would save her life. She explains the risks back to you correctly. What do you do?
+= Respect her decision and document it
+* Ask her husband to consent for her
+* Ask a court for a guardian
+* Discharge her from the practice
+: She has capacity. A choice you disagree with is not proof that she lacks it.
+
+# practice | The NP role and communication
+> Scope, standards, billing and how you talk with people. These points are quick once you know the words.
+## Who sets the rules?
+[sort] Who does it?
+State: Licenses you and defines your **scope of practice**
+ANCC or AANPCB: **Certifies** you
+Employer: **Credentials** and grants privileges
+DEA: Registers you for controlled drugs
+CMS: Pays through Medicare
+
+The **APRN Consensus Model** is **LACE**: licensure, accreditation, certification, education. It names four roles (nurse practitioner, clinical nurse specialist, nurse anesthetist, nurse midwife) and six population foci.
+
+**Full practice authority:** you evaluate, diagnose, order tests, treat and prescribe under the **board of nursing** alone. More than half of the states have it. Others are **reduced** or **restricted**.
+**Scope** says what you may do. **Standards** say how well you must do it.
+## Getting paid
+- **ICD-10** says **why**. **CPT** says **what**.
+- Office visit level is chosen by **medical decision making or total time** that day.
+- Medicare pays NPs **85%** of the physician rate. **"Incident to"** billing pays 100%, but needs a physician who started the plan and is available right away. Since 2026, live video counts for most services.
+- **Medicare A** hospital, **B** outpatient, **C** Advantage, **D** drugs. **Medicaid** is state and federal, by income.
+## Talk so people are heard
+**Motivational interviewing** uses **OARS**: open questions, affirm, reflect, summarize. Let the patient make the case for change.
+[widget:mi]
+[order] Shared decision making (SHARE)
+Seek the patient's participation
+Help compare the options
+Assess values and preferences
+Reach a decision together
+Evaluate the decision
+
+**Teach-back:** "Tell me in your own words how you will take this." It checks **your teaching**, not the patient. Write at a **5th to 6th grade** level.
+**Bad news, SPIKES:** setting, perception, invitation, knowledge, emotions, strategy.
+[widget:models]
+## Lead and improve
+[sort] What kind of work?
+Quality improvement: Fewer missed A1C tests in **your** clinic, in quick cycles
+Research: New knowledge for **others**, with review board approval
+Evidence-based practice: Bringing known evidence into care
+
+**Root cause analysis** asks why the **system** let an error happen. **Just culture** separates honest mistakes from reckless acts. **Handoff:** SBAR (situation, background, assessment, recommendation).
+**CLIA-waived** tests, such as rapid strep and urine dipstick, still need a certificate of waiver.
+?q A patient says, "I know I should walk, but I'm just so tired after work." What is the best reply?
+= "You see the value of walking, and evenings are hard. What might fit?"
+* "If you do not walk, you will have a heart attack."
+* "Just get up an hour earlier each day."
+* "Then let's talk about your medicines."
+: A reflection plus an open question lets the patient find the answer. Warnings and advice raise resistance.

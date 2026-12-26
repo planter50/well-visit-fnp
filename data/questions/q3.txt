@@ -1,0 +1,483 @@
+@asthma
+im2 A 19-year-old uses albuterol 3 days a week and has no controller. What is the preferred change?
+= As-needed budesonide-formoterol
+- Albuterol before each meal
+- Salmeterol twice a day
+- Montelukast with albuterol
+: Every person with asthma needs an inhaled steroid in some form. One inhaler can be both reliever and treatment.
+
+ev2 Asthma has been poorly controlled for 2 months on a daily inhaled steroid. What do you check before you step up?
+= Inhaler technique and adherence
+- Total IgE and a chest CT
+- Serum potassium
+- A sweat chloride test
+: Most "failed" treatment is poor technique, missed doses or an ongoing trigger.
+
+dx3 A 9-year-old in the office with asthma was wheezing loudly. Now the chest is quiet, and she is drowsy. What does this mean?
+= She is close to respiratory failure
+- The attack has ended
+- The albuterol has worked well
+- She has a pneumothorax and nothing else to explain it
+: No air is moving. Call 911, give oxygen and continue bronchodilators.
+
+im2 Which drug is given early in a moderate or severe asthma flare to prevent relapse?
+= An oral steroid
+- An antibiotic
+- An antihistamine
+- Theophylline
+: It takes hours to work, so do not wait to see if the inhaler is enough.
+
+pl2 Which test best confirms asthma in a 12-year-old?
+= Spirometry before and after a bronchodilator
+- A chest X-ray in two views while she has symptoms
+- A complete blood count
+- Peak flow on one visit
+: Look for a low ratio that improves.
+
+im1 Which teaching prevents thrush from an inhaled steroid?
+= Rinse the mouth and spit after each use
+- Use the inhaler only at night, right before sleep
+- Take it with yogurt
+- Skip the weekend doses
+: A spacer also leaves less drug in the mouth.
+
+im3 A patient wants to use only salmeterol for asthma because it lasts 12 hours. Why is this unsafe?
+= Used alone, it raises the risk of death from asthma
+- It damages the kidneys over time
+- It causes bone loss within weeks
+- It loses its effect completely after the first few doses
+: A long-acting beta agonist must always be paired with an inhaled steroid.
+
+ev2 A child has run 2 months on montelukast. His mother says that he has nightmares and is angry. What do you do?
+= Stop montelukast and choose another treatment
+- Reassure her that nightmares are normal at his age
+- Give it in the morning
+- Add a sleep aid
+: It has a boxed warning for mood and behavior changes.
+
+as2 Choose the TWO signs that asthma is not well controlled.
+= Waking at night with a cough
+= Reliever use on 4 days a week
+- Cough once a month with a cold
+- No limits in sports
+- One flare 3 years ago
+: More than 2 days a week of symptoms or reliever use, or any night waking, means poor control in adults and teens.
+
+pl2 A 7-year-old with asthma visits. What should every school file contain?
+= A written asthma action plan
+- A signed ban on all sports
+- A copy of the spirometry
+- A list of past antibiotics
+: It tells staff what to do in the green, yellow and red zones.
+
+im2 Put the steps for a metered-dose inhaler with a spacer in order.
++ Shake the inhaler and attach the spacer
++ Breathe out fully
++ Seal the lips and press once
++ Breathe in slowly and deeply
++ Hold for 10 seconds
+: Wait 30 to 60 seconds before a second puff.
+
+@copd
+dx2 Which result confirms COPD?
+= FEV1/FVC of 0.62 after a bronchodilator
+- FEV1 of 75% before a bronchodilator
+- Oxygen saturation of 90% on climbing stairs
+- A flat diaphragm on chest X-ray
+: The ratio must stay under 0.70 after a bronchodilator.
+
+pl2 A 58-year-old with COPD had one flare that needed antibiotics and prednisone last year. Eosinophils are 380. What should you start?
+= LABA, LAMA and an inhaled steroid
+- LAMA only
+- Inhaled steroid only
+- Oral theophylline
+: One moderate flare is group E, and eosinophils of 300 or more favor adding the steroid.
+
+im2 Which treatment lengthens life in a patient with COPD whose resting saturation is 86%?
+= Oxygen for at least 15 hours a day
+- A long-acting bronchodilator
+- An inhaled steroid
+- A daily mucolytic
+: Start at a resting saturation of 88% or less, or a PaO2 of 55 or less.
+
+im2 A patient with COPD has more breathlessness and thick green sputum. He is stable. What do you give?
+= Prednisone 40 mg for 5 days and an antibiotic
+- Prednisone taper over 3 weeks
+- An antibiotic for 14 days, with no steroid at all
+- A long-acting opioid
+: Purulent sputum is the main reason for an antibiotic. Five days is enough for both.
+
+im3 A patient with COPD arrives with a saturation of 82%. What oxygen target is right?
+= 88 to 92%
+- 80 to 85%
+- 94 to 98%
+- 100%
+: Too much oxygen can raise CO2 in COPD. Too little is also harmful.
+
+pl2 A 44-year-old who never smoked has emphysema at the lung bases. Which test do you order?
+= Alpha-1 antitrypsin level
+- Sweat chloride
+- Tuberculosis skin test
+- ACE level
+: Everyone with COPD should have this once.
+
+im2 A patient plans to quit smoking on June 15. When should varenicline start?
+= June 8
+- June 15
+- May 1
+- The day after the first cigarette-free week
+: Start 1 week before. It can also be used while cutting down.
+
+im3 Which smoking cessation drug is unsafe for a person with a seizure disorder?
+= Bupropion
+- Varenicline
+- Nicotine patch
+- Nicotine gum
+: Bupropion lowers the seizure threshold.
+
+as1 "I might quit some day, but not now." Which of the five As comes next after you hear this?
+= Assist with motivation, using the five Rs
+- Arrange a quit date for tomorrow and call him daily
+- Prescribe three drugs at once
+- End the conversation
+: Relevance, risks, rewards, roadblocks and repetition fit a person who is not ready.
+
+ev2 A patient on a high-dose inhaled steroid for COPD has had pneumonia twice this year. Eosinophils are 80. What is best?
+= Stop the inhaled steroid and keep the bronchodilators
+- Double the inhaled steroid and add an antibiotic each month
+- Add daily prednisone
+- Stop all inhalers
+: Low eosinophils mean little benefit, and the steroid raises pneumonia risk.
+
+im2 Choose the TWO vaccines that are due for a 62-year-old with COPD who has had only childhood vaccines and a yearly flu shot.
+= Pneumococcal
+= RSV
+- MMR
+- Rotavirus
+- Yellow fever
+: Pneumococcal from 50. RSV from 50 to 74 with lung disease. Check zoster, Tdap and COVID-19 as well.
+
+@pneum
+im2 A healthy 30-year-old has a cough for 9 days with green sputum. Vital signs and lungs are normal. What do you prescribe?
+= Rest, fluids and honey for the cough
+- Azithromycin for 5 days, to prevent pneumonia
+- Amoxicillin for 7 days
+- Prednisone for 5 days
+: Acute bronchitis is viral. Sputum color does not tell you otherwise.
+
+im2 A healthy 40-year-old has pneumonia on X-ray and is stable. Which drug is first choice?
+= Amoxicillin 1 g three times a day
+- Levofloxacin 750 mg a day
+- Azithromycin alone
+- Ciprofloxacin 500 mg twice a day
+: Amoxicillin or doxycycline for people without other illness. Ciprofloxacin is weak against pneumococcus.
+
+im3 A 66-year-old with diabetes and heart failure has mild pneumonia. Which plan fits?
+= Amoxicillin-clavulanate plus azithromycin
+- Amoxicillin alone
+- Azithromycin alone for 5 days, by mouth
+- Clindamycin alone
+: Other illness calls for a beta-lactam plus a macrolide or doxycycline, or a respiratory quinolone alone.
+
+dx2 A 20-year-old college student has a dry cough for 2 weeks, headache and patchy infiltrates, but he looks well. What is the likely germ?
+= Mycoplasma pneumoniae
+- Klebsiella pneumoniae
+- Staphylococcus aureus
+- Pneumocystis jirovecii
+: "Walking pneumonia" in a young adult. Doxycycline or azithromycin.
+
+dx3 Three guests from one hotel have pneumonia with diarrhea and confusion. Sodium is 127. Which test do you add?
+= Legionella urine antigen
+- Stool ova and parasites
+- Cold agglutinins
+- Heterophile antibody
+: Water systems spread Legionella. Report it.
+
+ev2 Two days after starting antibiotics for pneumonia, a patient still coughs, but the fever has gone. What do you tell him?
+= This is expected, since cough can last weeks
+- The antibiotic has failed, so change it today
+- He needs a CT scan today
+- He should double the dose
+: Fever and breathing improve first. Cough and fatigue can last a month.
+
+im2 A baby of 2 months has fits of coughing and turned blue once. An older brother has had a cough for 3 weeks. What do you do?
+= Send her to the hospital and test for pertussis
+- Prescribe a cough suppressant
+- Give albuterol by nebulizer and recheck in a week
+- Give her a Tdap vaccine today
+: Young infants with pertussis can stop breathing. Treat the household with azithromycin.
+
+pl2 Who needs treatment after contact with a person who has pertussis?
+= All household members, vaccinated or not
+- Only people with a cough
+- Only children under 1 year
+- No one, if vaccines are up to date
+: Protection fades. Give azithromycin to close contacts within 21 days.
+
+dx2 A person born abroad had the BCG vaccine as a baby. Which TB test is best?
+= A blood test (IGRA)
+- A skin test read at 24 hours
+- A sputum culture
+- No test, because of the vaccine
+: BCG can cause a false positive skin test. It does not affect the blood test.
+
+im2 What should you add when you prescribe isoniazid to a person with diabetes?
+= Vitamin B6
+- Vitamin C
+- Iron
+- Vitamin D
+: Pyridoxine prevents nerve damage.
+
+im2 A 70-year-old with heart disease tested positive for COVID-19 two days ago. He takes simvastatin. What do you do?
+= Give nirmatrelvir-ritonavir and hold simvastatin
+- Give it, and keep every other medicine the same as before
+- Give azithromycin
+- Wait to see if he gets worse
+: Ritonavir blocks CYP3A4. Check all drugs and the kidneys first.
+
+@eyes
+as1 A patient has a red, painful eye. What do you check first?
+= Visual acuity
+- Eye pressure
+- Fluorescein staining
+- Eyelid culture
+: It is the vital sign of the eye. The exception is a chemical splash, which you rinse at once.
+
+im2 Bleach splashes into a worker's eye. What is the first step?
+= Rinse with water for at least 15 to 30 minutes
+- Check visual acuity
+- Put on an eye patch
+- Give antibiotic drops and cover the eye with a pad
+: Every second counts. Test vision and pH afterward.
+
+im2 A contact lens wearer has a painful red eye and a white spot on the cornea. What do you do?
+= Send to an eye doctor today
+- Patch the eye overnight
+- Prescribe steroid drops
+- Advise a new pair of lenses
+: This is a corneal ulcer until shown otherwise, often from Pseudomonas. It can destroy sight in a day or two.
+
+dx3 Under blue light, a red eye shows a branching ulcer. Which treatment would be harmful?
+= Prednisolone drops
+- Oral acyclovir
+- Trifluridine drops
+- Artificial tears
+: Steroids let herpes spread through the cornea.
+
+dx2 A 66-year-old sees flashes, a shower of new floaters and a dark curtain at the side. There is no pain. What is this?
+= Retinal detachment
+- Acute glaucoma
+- Cataract
+- Migraine
+: Same-day eye surgery referral.
+
+dx2 Loss of side vision with a cup-to-disc ratio of 0.8 suggests which disease?
+= Open-angle glaucoma
+- Macular degeneration
+- Cataract
+- Diabetic retinopathy
+: It is painless and slow, so people do not notice until late.
+
+im3 A patient with severe asthma needs treatment for open-angle glaucoma. Which drop should you avoid?
+= Timolol
+- Latanoprost
+- Brinzolamide
+- Netarsudil
+: Beta blocker drops are absorbed and can cause bronchospasm.
+
+as2 A 72-year-old says that door frames look wavy. Which test fits?
+= Amsler grid
+- Confrontation fields
+- Cover-uncover test
+- Color plates
+: Wavy lines point to macular degeneration. New distortion needs an eye doctor within days.
+
+dx2 A child has a swollen, red eyelid. Which sign means orbital cellulitis?
+= Pain when moving the eye
+- Swelling of both lids
+- A recent insect bite
+- A mild fever
+: Pain with movement, bulging or double vision means the infection is behind the septum. Hospital and CT.
+
+im2 A tender, red lump sits on the edge of the lid. What is first-line care?
+= Warm compresses several times a day
+- Oral cephalexin
+- Cutting it open in the office on the first day
+- Steroid drops
+: A stye usually drains within a week or two.
+
+pl2 At which ages does USPSTF recommend at least one vision screening for children?
+= 3 to 5 years
+- 6 to 12 months
+- 8 to 10 years
+- 11 to 12 years
+: Finding amblyopia before school age gives the best chance to treat it.
+
+im2 Match each patient with the right action.
+[Eye doctor today] Vision loss like a curtain | Deep pain with a small pupil
+[Treat here] Itchy, watery eyes each spring | Painless red patch after a cough
+: Vision loss and deep pain are emergencies.
+
+@ears
+dx2 Which finding best separates acute otitis media from fluid without infection?
+= A bulging eardrum
+- A dull eardrum
+- Fluid behind the eardrum
+- A pink eardrum in a crying child
+: Bulging is the most specific sign. Crying alone makes a drum pink.
+
+im2 A 3-year-old has mild ear pain since this morning, 38.1 C and one bulging drum. Her parents would like to avoid antibiotics. What is reasonable?
+= Pain relief and a recheck in 48 to 72 hours
+- Amoxicillin for 10 days, because there is no choice
+- Ear drops with an antibiotic
+- Referral for tubes
+: At 2 or older with mild illness, watching is safe if follow-up is sure.
+
+im2 An 11-month-old has two bulging drums and mild fever. What do you do?
+= Start high-dose amoxicillin
+- Watch for 72 hours
+- Give azithromycin
+- Give an antihistamine
+: Under 2 with both ears infected needs an antibiotic.
+
+ev2 A child on amoxicillin for ear infection still has fever and a bulging drum after 72 hours. What next?
+= Change to amoxicillin-clavulanate
+- Continue for 7 more days
+- Change to azithromycin
+- Stop all antibiotics
+: Think of resistant germs. Ceftriaxone is the next step after that.
+
+ev2 A 4-year-old still has fluid behind both drums 3 months after an ear infection. What is best?
+= A hearing test
+- Another course of amoxicillin
+- Oral steroids
+- A decongestant for 1 month
+: Fluid can last. If hearing is reduced, refer for tubes.
+
+im2 A swimmer has ear pain when you pull the outer ear. The canal is swollen, and you cannot see the drum. Which drops are safe?
+= Ofloxacin
+- Neomycin, polymyxin and hydrocortisone
+- Gentamicin
+- Acetic acid with alcohol
+: If the drum may be open, avoid drops that harm the inner ear. Quinolone drops are safe.
+
+dx3 A 78-year-old with diabetes has had deep ear pain and drainage for 3 weeks. There is soft tissue growing in the canal. What do you suspect?
+= Malignant otitis externa
+- Simple swimmer's ear
+- Earwax blockage
+- Shingles of the ear
+: Pseudomonas has spread to the bone. Refer today.
+
+dx3 A 50-year-old wakes with sudden hearing loss in one ear. The canal and drum look normal. What do you do?
+= Refer for urgent audiometry and steroids
+- Rinse the ear with warm water
+- Prescribe a decongestant and recheck in 2 weeks
+- Recheck in a month
+: Sudden sensorineural loss is an emergency. Treatment works best within 2 weeks.
+
+im2 A 64-year-old gets 20 seconds of spinning when she looks up or rolls over. What is the treatment?
+= The Epley maneuver
+- Meclizine every day
+- A low-salt diet
+- A brain MRI
+: Benign positional vertigo comes from loose crystals. Drugs do not fix it.
+
+dx3 Which finding in a dizzy patient suggests a stroke and not an inner ear problem?
+= Vertical nystagmus
+- Nausea and vomiting
+- Spinning for 30 seconds
+- Ringing in one ear
+: Vertical nystagmus, double vision or inability to walk point to the brain.
+
+ev1 A patient has new hearing aids and hears whistling. What is the most likely reason?
+= A poor fit or earwax in the canal
+- A ruptured eardrum
+- Rapid loss of the rest of the hearing in that ear
+- An ear infection
+: Feedback happens when sound leaks out. Look in the canal and check the fit.
+
+@throat
+im2 A 7-year-old has a positive rapid strep test and no allergies. What do you give?
+= Amoxicillin for 10 days
+- Azithromycin for 5 days
+- Amoxicillin for 3 days
+- Doxycycline for 10 days
+: Ten days clears the germ and prevents rheumatic fever.
+
+im1 When can a child with strep throat go back to school?
+= After 12 to 24 hours of antibiotic, without fever
+- After the full 10 days
+- After a negative repeat culture
+- As soon as the first dose of antibiotic has been taken
+: A test of cure is not needed if symptoms clear.
+
+dx2 A 17-year-old has 2 weeks of fatigue, sore throat, swollen posterior neck nodes and a rash that began after amoxicillin. What is this?
+= Infectious mononucleosis
+- Penicillin allergy
+- Scarlet fever
+- Measles
+: Most people with mono who take amoxicillin get a rash. It is not a true allergy.
+
+im2 What is the key safety advice for a teen with mononucleosis?
+= No contact sports for at least 3 to 4 weeks
+- Strict bed rest at home for the next 2 months
+- Take prednisone daily
+- Avoid dairy foods
+: The spleen can rupture, even without a hard hit.
+
+dx3 A patient with a sore throat has a muffled voice, cannot open his mouth fully, and the uvula is pushed to the left. What is this?
+= Right peritonsillar abscess
+- Left peritonsillar abscess
+- Epiglottitis
+- Viral pharyngitis
+: The uvula points away from the abscess. Send him for drainage.
+
+im3 A 4-year-old leans forward, drools and has a high fever and a soft stridor. What must you NOT do?
+= Look at the throat with a tongue blade
+- Call 911
+- Let him sit on a parent's lap
+- Give blow-by oxygen if he accepts it
+: In epiglottitis, upsetting the child can close the airway.
+
+dx2 Which history best supports bacterial sinusitis?
+= Better for 2 days, and then worse with new fever
+- Green mucus for 3 days
+- Headache for 1 day
+- Sneezing with itchy, watery eyes that comes each spring
+: Double sickening, 10 days without improvement, or a severe start.
+
+im2 What is the best single drug for daily nasal allergy symptoms?
+= Fluticasone nasal spray
+- Oral diphenhydramine
+- Oxymetazoline nasal spray
+- Oral prednisone
+: Nasal steroids work best for congestion. Aim away from the septum.
+
+ev2 A man has used oxymetazoline spray for 3 weeks, and his nose is more blocked than ever. What do you advise?
+= Stop it and use a nasal steroid
+- Use the spray more often
+- Take an antibiotic
+- Have sinus surgery
+: This is rebound congestion. Limit such sprays to 3 days.
+
+im1 How should a person stop a nosebleed?
+= Lean forward and pinch the soft part for 10 minutes
+- Lean back and pinch the bridge of the nose for 2 minutes
+- Lie flat with ice on the neck
+- Pack the nose with dry tissue and blow
+: Leaning back sends blood into the stomach and airway.
+
+dx2 A 60-year-old who smokes has a white patch under the tongue that will not wipe off. What do you do?
+= Refer for a biopsy
+- Prescribe nystatin
+- Give acyclovir
+- Recheck in 1 year
+: Leukoplakia under the tongue has a high risk of cancer.
+
+as2 Choose the TWO features that make strep throat more likely.
+= Tender anterior neck nodes
+= Exudate on the tonsils
+- Runny nose
+- Cough
+- Hoarse voice
+: A cough, runny nose or hoarse voice suggests a virus.

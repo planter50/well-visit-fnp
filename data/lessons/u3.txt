@@ -1,0 +1,242 @@
+# asthma | Asthma
+> Nobody with asthma should have albuterol alone. That single idea answers many questions.
+## Diagnose it
+Wheeze, cough, tight chest and breathlessness that **come and go**, often worse at night, with exercise, cold air or allergens. Prove it with **spirometry**: a low FEV1/FVC that improves after a bronchodilator by **12% and 200 mL**, or by more than **10% of predicted** with the newer rule.
+[widget:spiro]
+[widget:lungsounds]
+## Severity and control
+| Before treatment | Days with symptoms | Night waking (12 and older) |
+| **Intermittent** | 2 a week or fewer | 2 a month or fewer |
+| **Mild persistent** | More than 2 a week, not daily | 3 to 4 a month |
+| **Moderate persistent** | Daily | More than 1 a week |
+| **Severe persistent** | All day | Often every night |
+Once treated, ask about **control** over the last 4 weeks: daytime symptoms more than twice a week, night waking, reliever more than twice a week, limits on activity.
+## Treatment steps
+GINA prefers **one inhaler with a low-dose inhaled steroid plus formoterol** for people 12 and older. As of 2026, GINA no longer lists a short-acting beta agonist alone for children 6 to 11 either.
+[widget:asthmasteps]
+!! Never use a **long-acting beta agonist without an inhaled steroid** in asthma. It raises the risk of death.
+**Before you step up**, check **technique, adherence and triggers**. After 3 months of good control, think about stepping down.
+[checklist] Use a metered-dose inhaler with a spacer
+Shake the inhaler and attach the spacer
+* Breathe out fully
+* Seal the lips, press once, and breathe in **slowly** and deeply
+* Hold the breath for 10 seconds
+Wait 30 to 60 seconds between puffs
+* Rinse and spit after a steroid inhaler, to prevent thrush
+## Flare-ups
+Peak flow zones, as a share of personal best: **green** 80 to 100%, **yellow** 50 to 79%, **red** under 50%.
+[order] Moderate flare in the office
+Check breathing effort, speech, pulse oximetry and peak flow
+Oxygen if low, and repeated inhaled bronchodilator
+Oral steroid early
+Reassess after each treatment
+Send by EMS if not improving
+: Prednisone 40 to 50 mg for 5 to 7 days in adults, or 1 to 2 mg/kg for 3 to 5 days in children (maximum 40 mg). No taper is needed for a short course.
+!! **A quiet chest is an emergency.** So is a **normal or rising CO2** in someone breathing hard. It means that they are tiring.
+~ Montelukast carries a boxed warning for serious mood and behavior changes. Ask about mood before and during use.
+?q A 24-year-old uses albuterol 4 days a week and wakes with a cough twice a month. She takes no other inhaler. What is preferred?
+= Low-dose budesonide-formoterol as needed
+* Albuterol on a daily schedule
+* Salmeterol alone, twice a day
+* Prednisone for 5 days
+: As-needed steroid plus formoterol cuts severe flares compared with albuterol alone. Salmeterol alone is dangerous in asthma.
+
+# copd | COPD and tobacco
+> Spirometry makes the diagnosis. Quitting smoking changes the course.
+## Diagnose it
+Over 40, smoke or dust exposure, long-standing breathlessness, cough or sputum. **FEV1/FVC below 0.70 after a bronchodilator** confirms it. Test everyone with COPD once for **alpha-1 antitrypsin deficiency**, above all if it starts young.
+[sort] Asthma or COPD?
+Asthma: Starts in childhood | Symptoms change day to day | Reverses with a bronchodilator | Allergies and eczema
+COPD: Starts after 40 | Slow, steady decline | Airflow never returns to normal
+
+| Grade | FEV1 (% of predicted) |
+| **GOLD 1** | 80 or more |
+| **GOLD 2** | 50 to 79 |
+| **GOLD 3** | 30 to 49 |
+| **GOLD 4** | Under 30 |
+## Choose the first inhaler
+[widget:gold]
+| Group | Who | Start |
+| **A** | Few symptoms, no flares | One long-acting bronchodilator. The GOLD 2027 report, out in November 2026, prefers a **LAMA** |
+| **B** | More symptoms, no flares | **LABA + LAMA** |
+| **E** | **One or more** moderate or severe flares in a year | **LABA + LAMA**, plus an inhaled steroid if eosinophils are **300 or more** |
+! GOLD 2026 lowered the bar for group E to **one** moderate flare. Older books say two.
+**An inhaled steroid alone has no place in COPD.** It raises the risk of **pneumonia**.
+## What lengthens life?
+- **Smoking cessation**
+- **Oxygen**, 15 or more hours a day, for a resting PaO2 of **55 or less or saturation of 88% or less**
+- **Pulmonary rehabilitation** after a flare
+- Vaccines: flu, pneumococcal, COVID-19, RSV, Tdap, zoster
+## Flares
+More breathlessness, more sputum, or sputum that turns **purulent**. Give a short-acting bronchodilator, **prednisone 40 mg for 5 days**, and an antibiotic when sputum is purulent (5 days is enough). Oxygen goal: **88 to 92%**.
+## Tobacco
+**Ask, advise, assess, assist, arrange.** For someone not ready, use the **five Rs**: relevance, risks, rewards, roadblocks, repetition.
+[cards]
+Varenicline :: Among the most effective. Nausea and vivid dreams. Start **1 week before** the quit date.
+Bupropion SR :: Start 1 to 2 weeks before. **Never with a seizure disorder or an eating disorder.** Helps limit weight gain.
+Nicotine replacement :: **Patch plus gum or lozenge** beats either alone. More than 10 cigarettes a day: start at 21 mg.
+Counseling :: Medicine plus counseling works better than either alone. 1-800-QUIT-NOW.
+E-cigarettes :: Not FDA approved for quitting.
+?q A 62-year-old with new COPD is breathless on level ground (mMRC 2). He had one flare treated with prednisone last year. Eosinophils are 150. What do you start?
+= A LABA and LAMA in one inhaler
+* An inhaled steroid alone
+* Albuterol as needed only
+* Long-term prednisone
+: One moderate flare puts him in group E. With low eosinophils, he would gain little from a steroid.
+
+# pneum | Lung infections
+> Sort the cough: viral, bacterial, pertussis, tuberculosis or something worse.
+## Acute bronchitis
+Cough for up to 3 weeks, often with sputum of any color, and clear lungs. It is viral. **No antibiotics.** Get an X-ray if the heart rate is over 100, the breathing rate over 24, the temperature is 38 C or more, or you hear focal signs.
+## Community-acquired pneumonia
+[sort] Which germ fits?
+Streptococcus pneumoniae: Sudden chills, rusty sputum, lobar infiltrate
+Mycoplasma: Young adult, dry cough, walks around, patchy X-ray
+Legionella: Hot tub, low sodium, diarrhea
+Klebsiella: Alcohol use disorder, thick red sputum
+
+[widget:curb]
+| Outpatient | First choice |
+| **Healthy adult** | **Amoxicillin 1 g three times a day**, or doxycycline 100 mg twice a day |
+| **Heart, lung, liver or kidney disease, diabetes, alcohol use disorder, cancer, no spleen** | **Amoxicillin-clavulanate or a cephalosporin, plus a macrolide or doxycycline.** Or levofloxacin or moxifloxacin alone |
+| **Child 3 months to 5 years** | **Amoxicillin 90 mg/kg/day** |
+| **Child 5 or older, atypical signs** | Azithromycin |
+**How long?** The 2025 ATS guideline suggests **fewer than 5 days** (at least 3) for outpatients who become stable quickly. Many older tests say at least 5. Macrolides alone only where pneumococcal resistance is under 25%.
+Improvement starts in **48 to 72 hours**. A repeat X-ray is not needed for everyone. Offer lung cancer screening to those who qualify.
+## Flu and COVID-19
+- **Oseltamivir** within **48 hours** for flu. Treat high-risk or very ill people at any time.
+- **Nirmatrelvir-ritonavir** within **5 days** for COVID-19 at high risk. **Ritonavir** clashes with many drugs: hold simvastatin, and check anticoagulants and antiarrhythmics. Adjust for kidney disease.
+## Pertussis
+A cold for 1 to 2 weeks, then **fits of coughing, a whoop, or vomiting after coughing** for weeks. Infants may simply **stop breathing**. Swab the nasopharynx for PCR. Treat with **azithromycin**, treat close contacts, and **report** it.
+## Tuberculosis
+Cough over 3 weeks, night sweats, weight loss, blood in sputum. **Isolate** and get a chest X-ray and sputum tests. Report to the health department.
+| Skin test positive at | Who |
+| **5 mm** | HIV, recent contact, old TB on X-ray, transplant, immune suppression |
+| **10 mm** | Recent arrival from a high-rate country, injection drug use, health workers, labs, young children |
+| **15 mm** | No risk factors |
+Use a **blood test (IGRA)** for people who had the **BCG vaccine** or may not return for the reading.
+**Latent TB** (positive test, no symptoms, normal X-ray): 3 months of weekly **isoniazid with rifapentine**, 4 months of daily **rifampin**, or 3 months of daily isoniazid with rifampin. Add **vitamin B6** with isoniazid.
+!! Think **lung cancer** with a cough that does not clear, blood in sputum, weight loss, or pneumonia that returns in the same place.
+?q A nurse's skin test measures 12 mm. She has no symptoms and a normal chest X-ray. What is next?
+= Offer treatment for latent tuberculosis
+* No action, because it is under 15 mm
+* Start four drugs for active disease
+* Repeat the skin test every 3 months
+: Health workers count as positive at 10 mm. No symptoms and a clear X-ray mean latent infection.
+
+# eyes | Eyes
+> Vision loss, severe pain or a hazy cornea goes to an eye doctor today.
+## The red eye
+| | Discharge | Pain | Vision | Clue |
+| **Viral** | Watery | Little | Normal | Cold, node in front of the ear |
+| **Bacterial** | Thick, lids stuck | Little | Normal | Often one eye first |
+| **Allergic** | Watery, stringy | **Itch** | Normal | Both eyes, seasonal |
+| **Corneal abrasion** | Tears | Sharp | May blur | Fluorescein lights up |
+| **Iritis** | None | Deep, **light hurts** | Blurred | Small pupil, red ring around the cornea |
+| **Acute glaucoma** | Tears | **Severe**, nausea | **Halos**, blurred | Fixed mid-size pupil, hazy cornea, hard eye |
+[sort] Treat here or refer today?
+Treat here: Allergic conjunctivitis | Bacterial conjunctivitis with normal vision | Stye
+Refer today: Acute angle-closure glaucoma | Iritis | Contact lens wearer with a white spot on the cornea
+: Vision, light sensitivity and corneal changes decide it.
+- **Check visual acuity first**, always. The exception is a **chemical splash: rinse at once**, then check.
+- **Contact lens wearers** need a fluoroquinolone drop for *Pseudomonas*. No lenses, and never patch.
+- **Never give steroid drops** for an unexplained red eye. A **branching (dendritic)** ulcer is herpes, and steroids can cost the eye.
+- **Newborns:** gonorrhea at 2 to 5 days is an emergency. Chlamydia at 5 to 14 days needs **oral** treatment.
+## Slow vision loss
+[cards]
+Open-angle glaucoma :: Loses **side vision** first, with no pain. Cup-to-disc ratio over 0.5. **Latanoprost** drops first for most. Timolol can worsen asthma and slow the heart.
+Cataract :: Cloudy lens, glare at night, faded colors, dull red reflex. Surgery when it affects life.
+Macular degeneration :: Loses **central** vision. Straight lines look wavy on the **Amsler grid**. Drusen. Smoking is a risk.
+Diabetic retinopathy :: Microaneurysms, dot hemorrhages, cotton-wool spots, new vessels.
+## Sudden vision loss
+- **Retinal detachment:** flashes, new floaters, then a **curtain**. No pain.
+- **Central retinal artery occlusion:** sudden, painless, one eye, cherry-red spot. This is a **stroke** of the eye.
+- **Giant cell arteritis:** over 50, headache, jaw pain. Steroids now.
+[widget:fundus]
+## Lids
+**Stye** is tender. **Chalazion** is not. Both get **warm compresses**. **Orbital cellulitis** has **pain with eye movement, a bulging eye or double vision**: hospital. Preseptal cellulitis does not.
+## Children
+Vision screening at least once from **3 to 5**. A **white pupil** may be retinoblastoma. A constant turned eye after 4 months needs referral, to prevent **amblyopia**.
+?q A 70-year-old has sudden severe eye pain, vomiting and halos around lights. The pupil is mid-size and does not react. What do you do?
+= Send to emergency eye care now
+* Dilate the pupil to look at the retina
+* Give antibiotic drops and recheck in 2 days
+* Treat for migraine with sumatriptan
+: This is acute angle-closure glaucoma. Dilating the pupil makes it worse, and sight can be lost in hours.
+
+# ears | Ears, hearing and balance
+> Look for bulging. Fluid alone is not an infection.
+## Otitis media
+[widget:eardrum]
+- **Acute otitis media:** **bulging** drum with ear pain or intense redness, and poor movement. Pneumococcus, *Haemophilus influenzae* and *Moraxella*.
+- **Effusion:** fluid with no signs of infection. **No antibiotics.** Watch for 3 months and check hearing.
+| Child with acute otitis media | Do |
+| Under 6 months | Antibiotic |
+| Severe (pain 48 hours, or 39 C or more), or draining ear | Antibiotic |
+| 6 to 23 months, **both** ears | Antibiotic |
+| 6 to 23 months, one ear, mild | Antibiotic **or** watch 48 to 72 hours |
+| 2 years or older, mild | Antibiotic **or** watch 48 to 72 hours |
+**Amoxicillin 80 to 90 mg/kg/day** in two doses: 10 days under age 2 or if severe, 7 days at 2 to 5, and 5 to 7 days at 6 or older. Use **amoxicillin-clavulanate** if amoxicillin was used in the past 30 days, with **pink eye** (*Haemophilus*), or if there is no change in 48 to 72 hours.
+**Tubes:** 3 infections in 6 months, or 4 in a year with 1 in the last 6 months, with fluid present. Or fluid for 3 months with hearing loss.
+## Outer ear
+**Otitis externa:** pain when you **pull the ear** or press the tragus. Swimmers, *Pseudomonas*. Use **drops** (ciprofloxacin with dexamethasone, or ofloxacin if the drum may be open). An older person with diabetes and deep pain may have **malignant** otitis externa: refer now.
+## Hearing tests
+[widget:weber]
+[sort] Conductive or sensorineural?
+Conductive: Earwax | Otitis media with effusion | Otosclerosis
+Sensorineural: Aging (presbycusis) | Noise damage | Gentamicin
+
+!! **Sudden hearing loss in one ear with a normal exam** is an emergency. Steroids work best in the first 2 weeks.
+## Dizziness
+| | How long | Hearing | Clue |
+| **BPPV** | **Seconds** | Normal | Rolling over in bed. **Dix-Hallpike** to find it, **Epley** to fix it |
+| **Vestibular neuritis** | **Days** | Normal | After a virus |
+| **Labyrinthitis** | Days | **Lost** | Neuritis plus hearing loss |
+| **Meniere disease** | **20 minutes to 12 hours** | Low tones lost | Ringing, fullness |
+**Red flags for a stroke:** vertical nystagmus, double vision, slurred speech, cannot walk, new severe headache.
+?q A 3-year-old finished amoxicillin 2 weeks ago. Today she has a bulging red drum and pus in both eyes. What do you prescribe?
+= Amoxicillin-clavulanate
+* Amoxicillin again at the same dose
+* Azithromycin
+* Watchful waiting for 3 months
+: Recent amoxicillin and pink eye both point to beta-lactamase-producing Haemophilus influenzae.
+
+# throat | Nose, sinuses and throat
+> Most sore throats and stuffy noses are viral. Prove strep before you treat it.
+## Sore throat
+[widget:centor]
+- **Rapid test** first. In children, back up a negative with a **culture**. Adults do not usually need it.
+- **Do not test** a person with a cough, runny nose, hoarse voice or mouth ulcers, or a child **under 3** unless there is close contact.
+- **Penicillin V or amoxicillin for 10 days.** Mild allergy: cephalexin. Severe allergy: clindamycin or azithromycin.
+- Treatment prevents **rheumatic fever**, but not kidney inflammation. Back to school after **12 to 24 hours** of antibiotic and no fever.
+**Scarlet fever** is strep with a **sandpaper rash** and strawberry tongue.
+## Mononucleosis
+Teen or young adult, **posterior** neck nodes, deep fatigue, large spleen. The heterophile (Monospot) test may be negative in the **first week**. Atypical lymphocytes. **Amoxicillin** often brings out a rash. **No contact sports for at least 3 to 4 weeks**, because the spleen can rupture.
+!! **Danger in the throat:** drooling, muffled "hot potato" voice, stiff neck, jaw that will not open. Think **peritonsillar abscess** (uvula pushed aside), retropharyngeal abscess or **epiglottitis**. Do not put a tongue blade into the mouth of a child you think has epiglottitis.
+## Sinusitis
+Bacterial if **any one** of these is true:
+- Symptoms for **10 days or more** with no improvement
+- **Severe** for 3 to 4 days: 39 C and purulent discharge or facial pain
+- **Double sickening**: better, then worse
+Treat with **amoxicillin with or without clavulanate** for 5 to 7 days in adults, or doxycycline if allergic. Saline and nasal steroids help. Color of the mucus does not tell you.
+## Runny nose
+[sort] Which nose is it?
+Allergic: Itching and sneezing, pale swollen turbinates, crease on the nose
+Rebound (rhinitis medicamentosa): Oxymetazoline spray for more than 3 days
+Foreign body: Foul discharge from one nostril in a toddler
+: Best single treatment for allergic rhinitis is an **intranasal steroid** such as fluticasone. Aim away from the septum. It takes days to weeks.
+- **Nosebleed:** sit up, **lean forward**, pinch the soft part for 10 to 15 minutes.
+- **Nasal polyps with asthma:** ask about **aspirin** sensitivity. Polyps in a child: test for **cystic fibrosis**.
+## Mouth
+[cards]
+Thrush :: White patches that **wipe off**. Nystatin. In a healthy adult, think of HIV, diabetes or a steroid inhaler.
+Leukoplakia :: White patch that **does not wipe off**. Biopsy, because it may turn into cancer.
+Aphthous ulcer :: Shallow, painful, gray base with a red ring. Heals in 1 to 2 weeks.
+Cold sore :: Grouped blisters on the lip. Antiviral at the first tingle.
+Hard neck lump in an adult :: Cancer until shown otherwise, above all with smoking, alcohol or HPV. Refer.
+?q A 9-year-old has a fever, a sore throat and tender anterior neck nodes, with no cough. The rapid strep test is negative. What next?
+= Send a throat culture
+* Start amoxicillin anyway
+* Tell the family that it is not strep
+* Order a chest X-ray
+: Rapid tests miss some cases, and children carry the main risk of rheumatic fever. The culture settles it.

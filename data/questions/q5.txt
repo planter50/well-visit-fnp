@@ -1,0 +1,475 @@
+@uti
+im2 A healthy 28-year-old has 2 days of burning and frequency, with no fever, flank pain or discharge. What do you do?
+= Give nitrofurantoin for 5 days
+- Wait for a urine culture
+- Give ciprofloxacin for 7 days
+- Order a kidney ultrasound
+: Classic symptoms without discharge are enough. No culture is needed.
+
+im3 A 76-year-old with a creatinine clearance of 24 has cystitis. Which drug should you avoid?
+= Nitrofurantoin
+- Cephalexin
+- Fosfomycin
+- Amoxicillin-clavulanate
+: Under 30, too little reaches the urine, and the risk of nerve and lung harm rises.
+
+dx2 A woman has fever of 39 C, flank pain and vomiting. Urine shows white cell casts. What is this?
+= Pyelonephritis
+- Cystitis
+- Kidney stone
+- Glomerulonephritis
+: Casts are formed in the kidney. Send a culture before the first dose.
+
+pl2 Which person with bacteria in the urine and no symptoms should be treated?
+= A woman who is 14 weeks pregnant
+- An 88-year-old in a nursing home
+- A 50-year-old with diabetes
+- A man with a long-term catheter
+: Untreated bacteria in pregnancy lead to pyelonephritis and early birth.
+
+im2 A woman at 38 weeks of pregnancy has cystitis. Which drug is a good choice?
+= Cephalexin
+- Nitrofurantoin
+- Trimethoprim-sulfamethoxazole
+- Ciprofloxacin
+: Near term, nitrofurantoin and sulfa drugs can harm the newborn's red cells or raise bilirubin.
+
+pl2 A 67-year-old has had four bladder infections this year. What prevents more?
+= Vaginal estrogen
+- Oral estrogen
+- A daily quinolone for life
+- Wiping with antiseptic
+: It restores the normal lactobacilli. Little reaches the blood.
+
+ev2 A woman was treated for cystitis and feels well a week later. What follow-up does she need?
+= None
+- A urine culture
+- A cystoscopy
+- A second course of antibiotics
+: Test for cure only in pregnancy or if symptoms remain.
+
+im2 How should urine be collected from a feverish 8-month-old girl?
+= By catheter
+- From a bag on the skin
+- From a wet diaper
+- By waiting for a clean catch overnight
+: Bag samples are contaminated too often to confirm infection.
+
+im2 A 52-year-old leaks urine when she coughs or jumps. What do you try first?
+= Pelvic floor muscle training
+- Oxybutynin
+- A bladder sling
+- A long-term catheter
+: This is stress incontinence. Exercises help most women within 3 months.
+
+im3 An 82-year-old with mild memory loss has urge incontinence that training did not fix. Which drug is safest?
+= Mirabegron
+- Oxybutynin
+- Tolterodine
+- Diphenhydramine
+: Antimuscarinics worsen memory. Watch blood pressure on mirabegron.
+
+dx2 A man dribbles urine all day. His bladder can be felt above the pubic bone after he voids. What is this?
+= Overflow incontinence
+- Stress incontinence
+- Urge incontinence
+- Functional incontinence
+: Measure the residual and look for a large prostate or a drug that blocks the bladder.
+
+@kidney
+dx2 What defines chronic kidney disease?
+= Damage or eGFR under 60 for more than 3 months
+- One creatinine above 1.2
+- Any protein in the urine, such as after a marathon race
+- eGFR under 90 at any time
+: Repeat the tests before you label someone.
+
+im2 Which drug protects the kidneys of a patient with eGFR 40, albumin ratio 350 and no diabetes, on top of an ARB?
+= Dapagliflozin
+- Metformin
+- Ibuprofen
+- Hydralazine
+: SGLT2 inhibitors slow kidney disease with or without diabetes.
+
+pl2 When should a person with kidney disease be sent to a nephrologist?
+= When eGFR falls below 30
+- When eGFR falls below 60
+- At the first albumin ratio of 40
+- Only when dialysis starts
+: Earlier for heavy albumin loss, rapid decline or an unclear cause.
+
+im2 A patient on lisinopril, metformin and empagliflozin has vomited for 2 days. What do you tell him?
+= Hold all three until he eats and drinks normally
+- Take them with an antacid
+- Take a double dose tomorrow to make up for lost pills
+- Hold only the metformin
+: Dehydration raises the risk of kidney injury, lactic acidosis and ketoacidosis.
+
+dx3 BUN is 62 and creatinine is 2.1 after days of diarrhea. Urine sodium is low. Where is the problem?
+= Before the kidney
+- In the small vessels of the kidney
+- In the kidney tubules
+- After the kidney
+: The ratio is close to 30. The kidney is healthy but dry.
+
+dx2 A 7-year-old has puffy eyes, cola-colored urine and high blood pressure 2 weeks after a skin infection. What is most likely?
+= Post-streptococcal glomerulonephritis
+- Nephrotic syndrome
+- Urinary tract infection with blood in the urine
+- Kidney stone
+: Look for red cell casts and a low C3.
+
+dx2 A 4-year-old has swelling of the face and legs, 4+ protein in the urine and low albumin. Which treatment usually works?
+= Prednisone
+- Amoxicillin
+- Insulin
+- Surgery
+: This is minimal change disease, the usual cause of nephrotic syndrome in young children.
+
+dx3 A 64-year-old who smokes has had visible blood in the urine twice without pain. The culture is negative. What next?
+= Cystoscopy and CT of the urinary tract
+- A course of antibiotics
+- A recheck in 1 year
+- Stop his aspirin, and do nothing more for now
+: Painless blood in a smoker is bladder cancer until shown otherwise.
+
+pl2 Which advice helps to prevent calcium oxalate stones?
+= Drink enough to pass 2.5 liters of urine a day
+- Cut out all milk, cheese and other sources of calcium
+- Take extra vitamin C
+- Eat more spinach
+: Normal dietary calcium binds oxalate in the gut. Too little calcium makes stones worse.
+
+im3 A patient with a 6 mm stone in the ureter has a temperature of 39 C and chills. What do you do?
+= Send her to the emergency department
+- Give tamsulosin and a strainer
+- Prescribe an antibiotic and see her in 3 days
+- Order an outpatient CT
+: An infected, blocked kidney can cause sepsis within hours.
+
+ev2 Potassium is 6.7, and the ECG shows tall, narrow T waves. What is next?
+= Emergency care now
+- Repeat the test in a week
+- Stop bananas
+- Start spironolactone
+: ECG changes mean that the heart is at risk.
+
+@malegu
+im3 A 14-year-old has sudden pain in one testis and vomiting. What is the time limit for the best result?
+= About 6 hours
+- About 24 hours
+- About 48 hours
+- About 1 week
+: Call urology at once. Do not delay for an ultrasound when the picture is clear.
+
+as2 Which sign is typical of epididymitis and not of torsion?
+= Pain eases when the testis is lifted
+- Absent cremasteric reflex
+- High-riding testis
+- Vomiting at the start
+: Relief on lifting (Prehn sign) is a clue but is not reliable enough to rule out torsion.
+
+im2 A 23-year-old has 3 days of testicular pain, burning urine and discharge. What do you give?
+= Ceftriaxone once and doxycycline for 10 days
+- Levofloxacin for 10 days, with no treatment of partners
+- Amoxicillin for 7 days
+- Doxycycline for 3 days
+: Under 35, think of gonorrhea and chlamydia. Treat partners.
+
+dx2 A 27-year-old finds a painless, hard lump in one testis. What is the first test?
+= Scrotal ultrasound
+- PSA
+- Urine culture
+- Needle biopsy
+: Suspect cancer. A needle through the scrotum can spread it.
+
+dx3 A new varicocele on the right side only should make you look for what?
+= A mass in the abdomen or kidney
+- A sexually transmitted infection
+- A blocked salivary gland
+- Low testosterone
+: Varicoceles are normally on the left. One on the right alone may mean a blocked vein.
+
+im2 A man with BPH wants relief before a trip next week. Which drug works fastest?
+= Tamsulosin
+- Finasteride
+- Dutasteride
+- Saw palmetto
+: Alpha blockers work within days. 5-alpha reductase inhibitors take 6 months.
+
+ev3 A man has taken finasteride for a year. His PSA is 3.0. How do you read it?
+= As about 6.0
+- As about 1.5
+- As 3.0
+- It cannot be read
+: Finasteride halves the PSA, so double the value.
+
+im2 A man with an enlarged prostate cannot pass urine after taking a cold medicine. Which ingredient is the likely cause?
+= Pseudoephedrine
+- Acetaminophen
+- Guaifenesin
+- Vitamin C
+: Decongestants tighten the bladder neck. Antihistamines weaken the bladder.
+
+as2 A man has fever, chills and pain between the legs. The prostate is swollen and very tender. What must you avoid?
+= Prostate massage
+- A urine culture
+- Fluids by mouth
+- An antibiotic
+: Massage can push bacteria into the blood.
+
+pl2 A 50-year-old has new erectile dysfunction. What else should you check?
+= Heart risk factors
+- Hearing
+- Vitamin D
+- Lung function
+: Small vessels fail first. Erectile problems can come years before a heart attack.
+
+ev2 A man on testosterone gel has a hematocrit of 56%. What do you do?
+= Stop it and look for sleep apnea
+- Raise the dose
+- Add iron
+- Continue the gel and recheck in a year
+: Thick blood can clot. Restart at a lower dose once it is back to normal.
+
+@dm
+dx2 A 40-year-old without symptoms has a fasting glucose of 129. What do you do?
+= Repeat it or add an A1C
+- Start insulin today
+- Tell her that she has prediabetes
+- Test again in 3 years
+: Without symptoms, two abnormal results are needed.
+
+dx2 A thin 24-year-old has thirst, weight loss and a random glucose of 340. What does she have?
+= Diabetes, with no second test needed
+- Prediabetes
+- Possible diabetes, so repeat in a week
+- Stress from illness
+: Classic symptoms with a random glucose of 200 or more is enough. Check ketones now.
+
+dx3 For which patient could A1C be misleading?
+= A person with sickle cell disease
+- A person with high cholesterol
+- A person with asthma
+- A person who smokes
+: Red cells live a shorter time, so A1C reads too low. Use glucose or fructosamine.
+
+pl2 When does a person with new type 2 diabetes need the first dilated eye exam?
+= At diagnosis
+- After 5 years
+- At age 40
+- When vision blurs
+: Type 2 may have been silent for years. In type 1, start within 5 years.
+
+as2 How do you test for loss of protective feeling in the feet?
+= 10 g monofilament plus one other test
+- Cotton ball on the shin
+- Reflex hammer at the knee and at the elbow
+- Ice cube on the toe
+: Add vibration, pinprick, temperature or ankle reflexes.
+
+im1 A patient with diabetes is awake, shaky, and has a glucose of 54. What do you give?
+= 4 ounces of juice
+- A peanut butter sandwich
+- A glucagon injection
+- A diet soda
+: Use 15 g of fast sugar and recheck in 15 minutes. Fat slows it down.
+
+im2 A child with type 1 diabetes is found unresponsive. Glucose is 28. What does the parent do?
+= Give glucagon and call 911
+- Pour juice into the mouth
+- Give rapid insulin
+- Wait 15 minutes and recheck
+: Never put food or drink in the mouth of someone who cannot swallow.
+
+im2 A teen with type 1 diabetes has the flu and is not eating. What do you say about her basal insulin?
+= Keep taking it, and check ketones
+- Stop it until she can eat
+- Take half of the usual fluids until she can eat
+- Double it at once
+: Illness raises glucose even without food. Skipping basal insulin leads to ketoacidosis.
+
+pl2 An 84-year-old with frailty and falls has an A1C of 6.4% on glipizide. What is best?
+= Stop glipizide and accept a higher goal
+- Add insulin to reach 6%
+- Keep the plan the same, as the goal is met
+- Add a second sulfonylurea
+: Low sugars are the main danger. A goal of under 8% is reasonable.
+
+ev2 A sensor report shows 55% of time in range and 9% of time below 70. What do you fix first?
+= The low sugars
+- The high sugars after dinner
+- The time in range
+- The sensor
+: Time below 70 should be under 4%. Lows can kill, so fix them first.
+
+im2 Choose the TWO items that belong in every yearly diabetes visit.
+= Urine albumin-to-creatinine ratio
+= Foot exam with a monofilament
+- Chest X-ray
+- Exercise stress test
+- C-peptide
+: Add eGFR, lipids and an eye exam.
+
+@dmmeds
+im2 A patient with new type 2 diabetes has an eGFR of 26. Which drug is contraindicated?
+= Metformin
+- Linagliptin
+- Semaglutide
+- Insulin
+: Metformin stops at an eGFR under 30.
+
+pl2 A 60-year-old with a past heart attack has an A1C of 7.2% on metformin. What do you add?
+= A GLP-1 receptor agonist
+- A sulfonylurea
+- A DPP-4 inhibitor
+- Nothing until A1C is over 8%
+: Drugs with proven heart benefit are added at any A1C.
+
+im3 A patient on dapagliflozin has nausea, belly pain and fast breathing. Glucose is 182. What do you check?
+= Blood ketones
+- Lipase only
+- A strep test
+- Nothing, since glucose is near goal
+: SGLT2 inhibitors can cause ketoacidosis with near-normal glucose.
+
+im2 How long before planned surgery should empagliflozin be stopped?
+= 3 days
+- The same morning
+- 12 hours
+- 4 weeks
+: Three days for most, and four for ertugliflozin.
+
+as2 Which history rules out a GLP-1 receptor agonist?
+= Medullary thyroid cancer in a parent
+- Hypothyroidism on levothyroxine
+- A gallbladder removed years ago
+- High blood pressure
+: Also avoid with MEN2. This is a boxed warning.
+
+ev2 A patient on glargine has fasting glucose readings of 165 to 180 and no lows. What is the next step?
+= Raise glargine by 2 units every 3 days
+- Add rapid insulin at breakfast, lunch and dinner
+- Stop glargine
+- Switch to NPH twice a day
+: Fasting glucose tells you about the basal dose. Raise it until fasting is 80 to 130.
+
+ev3 A 90 kg patient takes 62 units of glargine. Fasting glucose is 118, but A1C is 8.9%. What is best?
+= Add a GLP-1 receptor agonist
+- Raise glargine to 80 units
+- Lower glargine by half
+- Change nothing
+: Fasting is at goal and the dose is over 0.5 units/kg. The problem is after meals.
+
+ev3 A patient takes NPH at supper and wakes with a glucose of 240. At 3 a.m. it was 52. What do you do?
+= Lower or move the evening NPH
+- Raise the evening NPH
+- Add morning rapid insulin
+- Eat less at supper
+: The high is a rebound from a low. Move NPH to bedtime or change to a long-acting insulin.
+
+pl2 A woman with type 2 diabetes who takes semaglutide and lisinopril plans to become pregnant. What do you advise?
+= Stop both before she tries to conceive
+- Stop only lisinopril at 20 weeks
+- Continue both until the first pregnancy visit
+- Double the semaglutide first
+: Stop semaglutide 2 months ahead. Change to labetalol or nifedipine, and use insulin as needed.
+
+im2 Which insulin should be injected right before a meal?
+= Lispro
+- Regular
+- NPH
+- Glargine
+: Regular needs about 30 minutes. NPH and glargine are not mealtime insulins.
+
+im2 A patient on glipizide skips lunch often and has lows. Which change is best?
+= Switch to a drug that does not cause lows
+- Take a double dose at breakfast to cover lunch
+- Take it at bedtime
+- Eat candy each afternoon
+: Most other classes work only when glucose is high.
+
+@thyroid
+pl1 Which test comes first when you suspect thyroid disease?
+= TSH
+- Total T3
+- Thyroid ultrasound
+- Radioactive iodine uptake
+: Add free T4 if TSH is abnormal.
+
+ev2 How soon do you recheck TSH after a change in levothyroxine?
+= 6 to 8 weeks
+- 1 week
+- 2 weeks
+- 6 months
+: TSH moves slowly. Earlier tests lead to wrong changes.
+
+im3 A woman on levothyroxine has a positive pregnancy test. What do you do?
+= Raise the dose by about 25 to 30% now
+- Keep the same dose until the first prenatal visit
+- Stop it until the second trimester
+- Lower the dose by half
+: One easy way is to take two extra tablets a week. The fetus depends on the mother's hormone early on.
+
+dx2 TSH is 6.8 and free T4 is normal in a well 52-year-old. What do you do?
+= Repeat the tests in 2 to 3 months
+- Start a full dose of levothyroxine
+- Order a thyroid scan
+- Refer for surgery
+: Mild subclinical changes often go back to normal. Treat if TSH is over 10 or in pregnancy.
+
+dx2 A 30-year-old has weight loss, a tremor, bulging eyes and a smooth goiter. What is most likely?
+= Graves disease
+- Hashimoto disease
+- A toxic nodule
+- Thyroid cancer
+: The eye signs are specific for Graves disease.
+
+im3 A patient on methimazole calls with a fever and sore throat. What do you do?
+= Get a white cell count today and hold the drug
+- Prescribe amoxicillin by phone for strep throat
+- Tell her to gargle salt water
+- Raise the dose
+: Loss of white cells can be deadly.
+
+pl3 Which antithyroid drug is preferred in the first trimester?
+= Propylthiouracil
+- Methimazole
+- Radioactive iodine
+- Potassium iodide
+: Methimazole can cause birth defects early on. Switch back after the first trimester.
+
+dx2 A 45-year-old has a 1.8 cm thyroid nodule and a normal TSH. What comes next?
+= Ultrasound, then a needle biopsy if it looks suspicious
+- Radioactive iodine treatment, followed by levothyroxine
+- Levothyroxine to shrink it
+- A CT scan with contrast
+: A nodule with a low TSH would get a scan first.
+
+dx3 Two weeks after a cold, a woman has a very tender thyroid, a high ESR and a low TSH. What helps?
+= Ibuprofen and a beta blocker
+- Methimazole
+- Radioactive iodine and a scan
+- Surgery
+: In subacute thyroiditis, stored hormone leaks out. Drugs that block new hormone do nothing.
+
+dx2 Calcium is 11.4 and parathyroid hormone is high in a woman with kidney stones. What is this?
+= Primary hyperparathyroidism
+- Spread of cancer to bone
+- Vitamin D deficiency
+- Hypothyroidism
+: In cancer, parathyroid hormone is low.
+
+as2 After thyroid surgery, a patient has tingling around the mouth. Tapping the cheek makes the face twitch. What is low?
+= Calcium
+- Potassium
+- Sodium
+- Glucose
+: This is the Chvostek sign.
+
+ev2 A 70-year-old on levothyroxine has a TSH of 0.05 and feels well. Why should you lower the dose?
+= To prevent atrial fibrillation and bone loss
+- To prevent weight gain
+- To prevent kidney stones
+- To prevent the memory loss that a high TSH can cause
+: Too much hormone harms the heart and skeleton even without symptoms.

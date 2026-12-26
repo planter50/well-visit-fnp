@@ -1,0 +1,495 @@
+@history
+as2 A 34-year-old with chest pain says that it began while he was arguing. Which question is best to ask next?
+= "What did it feel like, and where did you feel it?"
+- "Is anyone in your family allergic to penicillin?"
+- "Did you stop when you felt the pain, or keep arguing?"
+- "Do you agree that stress is probably the cause?"
+: Open questions about character and location come first. Asking whether he agrees that stress is the cause leads him to an answer.
+
+as1 Which finding belongs in the objective part of a SOAP note?
+= A liver edge 2 cm below the ribs
+- Nausea after fatty meals for a week
+- A family history of colon cancer
+- Pain that the patient rates 7 out of 10
+: You found it on the exam. The other three were told to you.
+
+as2 A 72-year-old can bathe, dress and eat without help but has started to miss bills and mix up pills. What does this suggest?
+= Loss of IADLs with ADLs still intact
+- Loss of ADLs with IADLs still intact
+- Normal aging, with no need to test
+- Late dementia with total dependence
+: Money and medicines are instrumental activities. They fail before bathing and dressing.
+
+pl2 Which family history most strongly calls for genetic counseling?
+= Ovarian cancer in a sister at age 44
+- Breast cancer in a grandmother at age 82
+- Lung cancer in an uncle who smoked
+- Skin basal cell cancer in both parents
+: Ovarian cancer at any age, and any breast-ovarian pattern, raises concern for BRCA variants.
+
+im2 A patient speaks only Vietnamese. His 12-year-old daughter offers to interpret. What do you do?
+= Call a trained medical interpreter
+- Let the daughter interpret this once
+- Use simple English and hand gestures
+- Ask a bilingual patient in the lobby
+: Children and strangers should not interpret. It risks errors, and it breaks privacy.
+
+im1 You are working with an interpreter. Whom should you face and speak to?
+= The patient
+- The interpreter
+- The family member
+- The computer screen
+: Speak to the patient in short sentences. The interpreter is a voice, not a party to the visit.
+
+as2 Which question fits best in a sexual history?
+= "Do you have sex with men, women or both?"
+- "Do you use protection with your wife?"
+- "You are not at risk of any STI, are you?"
+- "How long have you and your husband been married?"
+: It makes no assumption about partners or marriage. Explain that you ask everyone.
+
+as3 A healthy couple has one son with cystic fibrosis. What is the chance that their next child is affected?
+= 1 in 4
+- 1 in 2
+- 1 in 8
+- Close to zero, since one child has it
+: Both parents are carriers. Each pregnancy has the same 1 in 4 chance, whatever came before.
+
+dx3 A father has hemophilia A. The mother has no family history. Which statement about their children is right?
+= All daughters will be carriers
+- Half of the sons will be affected
+- All sons will be affected
+- Half of the daughters will be affected
+: He gives his X to every daughter and his Y to every son, so no son can get it from him.
+
+as2 Choose the TWO findings that most suggest that a patient has unmet social needs.
+= Skips insulin at the end of the month
+= Moved three times in the past year
+- Prefers morning appointments
+- Asks for a generic drug
+- Brings a list of questions
+: Stretching medicine and unstable housing are warning signs. Ask about food, money, transport and safety.
+
+ev2 You advised a patient to walk daily. At the next visit she has not started. What is the best way to respond?
+= Ask what got in the way, and adjust the plan
+- Repeat the same advice more firmly
+- Record that she is noncompliant
+- Drop the topic and wait for her to bring it up herself
+: Look for barriers such as pain, safety or time. Then set a smaller goal together.
+
+@exam
+as2 A child of 4 has a systolic pressure of 72 after two days of vomiting. How do you read this?
+= Too low for age, and a late sign of shock
+- Normal for a child of this age
+- High for a child of this age
+- Impossible to judge without the diastolic
+: The lowest acceptable systolic is about 70 + (2 x age), or 78 here.
+
+as1 Which part of the stethoscope is best for an S3 or S4?
+= The bell, pressed lightly
+- The bell, pressed firmly
+- The diaphragm, pressed lightly
+- The diaphragm, pressed firmly
+: These are low-pitched sounds. Pressing hard turns the bell into a diaphragm.
+
+dx2 Fremitus is increased and percussion is dull over the left lower lung. "E" sounds like "A". What is most likely?
+= Lobar pneumonia
+- Pleural effusion
+- Pneumothorax
+- Emphysema
+: Solid lung carries vibration well. In an effusion, fremitus is reduced.
+
+dx2 A tall 20-year-old has sudden chest pain. The right chest is hyperresonant with no breath sounds. What is this?
+= Pneumothorax
+- Pleural effusion
+- Pneumonia
+- Pericarditis
+: Air in the pleural space makes percussion hollow and breath sounds disappear.
+
+as2 A patient stands steady with eyes open but sways when they are closed. Which system is at fault?
+= Position sense
+- Vision
+- Cerebellum
+- Motor strength
+: This is a positive Romberg test. With a cerebellar problem, the person is unsteady even with eyes open.
+
+as1 Which cranial nerve do you test when you ask a patient to raise the eyebrows and show the teeth?
+= VII
+- V
+- IX
+- XII
+: The facial nerve moves the face. The trigeminal nerve feels it.
+
+dx3 You find a firm, painless node above the left collarbone in a 63-year-old. Where should you look for the source?
+= Abdomen and chest
+- Mouth and tonsils
+- Left breast skin only
+- Left arm and hand
+: A left supraclavicular (Virchow) node drains the abdomen and chest. Think of stomach cancer.
+
+as2 Which finding in an 80-year-old needs a workup?
+= Falling twice in 3 months
+- Gray ring around the iris
+- Trouble hearing high tones
+- Needing reading glasses
+: Falls are never part of normal aging. The other three are common changes.
+
+dx2 Pressing on the left lower belly causes pain in the right lower belly. What is this sign called, and what does it suggest?
+= Rovsing sign, appendicitis
+- Murphy sign, cholecystitis
+- Psoas sign, diverticulitis
+- Cullen sign, pancreatitis
+: Pain felt on the right when you press on the left points to an inflamed appendix.
+
+as2 Choose the TWO signs of meningeal irritation.
+= Brudzinski sign
+= Kernig sign
+- Babinski sign
+- Tinel sign
+- Homans sign
+: Hips flex when the neck is bent, or the knee will not straighten with the hip flexed.
+
+ev2 A recheck of a high automated reading is 148/92 with a cuff that is too small. What is the effect of the cuff?
+= It reads falsely high
+- It reads falsely low
+- It changes only the diastolic
+- It has no effect in adults
+: Use the right size and repeat. The bladder should wrap about 80% of the arm.
+
+@screen
+pl2 A healthy 47-year-old man declines colonoscopy but will do something at home. What do you offer?
+= A FIT every year
+- A digital rectal exam every year
+- A blood count every 2 years
+- Nothing until he is 50
+: Screening starts at 45, and the best test is the one that gets done. A positive FIT needs a colonoscopy.
+
+ev2 A 58-year-old has a positive FIT. He feels well. What is next?
+= Colonoscopy
+- Repeat the FIT in 3 months
+- Flexible sigmoidoscopy in 1 year
+- Iron tablets and a blood count
+: A positive stool test always needs a full look at the colon.
+
+pl2 A 35-year-old's father had colon cancer at 48. When should her first colonoscopy be?
+= At 38
+- At 45
+- At 40
+- At 48
+: Start at 40 or 10 years before the relative's age at diagnosis, whichever comes first.
+
+pl1 A 19-year-old has been sexually active for 2 years and asks for a Pap test. What do you say?
+= Screening starts at 21, whatever the sexual history
+- Screening starts 3 years after a person first has sex
+- She needs one now because she is active
+- She needs an HPV test now and every year
+: She does need yearly chlamydia and gonorrhea tests.
+
+pl2 A 67-year-old has had normal cervical tests every time, the last one 2 years ago. What do you advise?
+= Stop cervical screening
+- Continue every 5 years for life
+- Have one last test at 70
+- Switch to a yearly pelvic exam
+: With adequate normal results in the past 10 years, screening ends after 65.
+
+pl2 A 51-year-old had a hysterectomy with removal of the cervix for fibroids. What cervical screening does she need?
+= None
+- Pap test every 3 years
+- HPV test every 5 years
+- One more test in 10 years
+: No cervix and no history of high-grade changes means no screening.
+
+as2 Which patient meets the criteria for yearly low-dose chest CT?
+= 62 years old, 30 pack-years, quit 6 years ago
+- 48 years old, 25 pack-years, still smokes
+- 70 years old, 10 pack-years, still smokes
+- 66 years old, 40 pack-years, quit 20 years ago
+: Ages 50 to 80, 20 or more pack-years, and smoking now or quit within 15 years.
+
+pl1 Which activity is tertiary prevention?
+= Cardiac rehabilitation after a heart attack
+- A flu shot in September
+- A mammogram at age 50
+- A classroom talk about wearing bicycle helmets
+: Tertiary prevention limits harm from a disease that is already there.
+
+pl2 A 64-year-old with no heart disease asks if he should start daily aspirin. What do you advise?
+= Do not start it
+- Start 81 mg a day
+- Start 325 mg a day
+- Start 81 mg every other day
+: At 60 and older, bleeding outweighs benefit for primary prevention.
+
+pl3 What does a USPSTF grade of I mean for skin cancer screening by visual exam in adults?
+= There is not enough evidence either way
+- The harms are greater than the benefits
+- The service should be offered to all adults
+- The service is important but costly
+: "I" is for insufficient. It is not the same as a D, which advises against.
+
+as2 Choose the TWO groups who should have an ultrasound for aortic aneurysm by USPSTF criteria or selective offer.
+= A 68-year-old man who smoked in his 20s
+= A 70-year-old man whose father had an aneurysm
+- A 55-year-old man who smokes
+- A 66-year-old woman who never smoked
+- An 80-year-old man who never smoked
+: Men of 65 to 75 who ever smoked get one scan. For men who never smoked, offer it selectively, as with a family history.
+
+@vaccines
+pl1 When should a pregnant patient get Tdap?
+= At 27 to 36 weeks in every pregnancy
+- Once, in the first pregnancy only
+- Only after birth
+- Only if the last dose was 10 years ago
+: The mother's antibodies cross the placenta and protect the newborn from pertussis.
+
+im2 A 15-month-old has a runny nose and a temperature of 37.6 C. MMR is due. What do you do?
+= Give it today
+- Wait until the nose is clear
+- Give half a dose today
+- Give acetaminophen for a day first
+: Mild illness is not a reason to delay.
+
+im2 A child had MMR 10 days ago and now needs varicella vaccine. What is right?
+= Wait until 28 days after the MMR
+- Give it today at another site
+- Give it today and repeat the MMR
+- Wait 6 months
+: Two live vaccines go on the same day or at least 28 days apart.
+
+pl2 A 16-year-old has never had an HPV vaccine. How many doses does he need?
+= Three
+- One
+- Two
+- None, since he is over 15
+: Starting at 15 or older means three doses, at 0, 1 to 2 and 6 months.
+
+pl2 Which adult should NOT get the live nasal flu vaccine?
+= A woman who is 12 weeks pregnant
+- A 30-year-old with an egg allergy
+- A healthy 40-year-old teacher
+- A 25-year-old with hay fever
+: Live vaccines are avoided in pregnancy. She should get an inactivated flu shot.
+
+im3 A baby was born at 30 weeks and is now 2 months old. When should the 2-month vaccines be given?
+= Now, by age since birth
+- In 10 weeks, by corrected age
+- When the weight reaches 5 kg
+- At half dose now and half later
+: Preterm babies follow the same calendar with full doses.
+
+pl2 A 54-year-old had shingles 3 years ago and asks about the vaccine. What do you advise?
+= Two doses of the recombinant vaccine
+- No vaccine, because he is now immune
+- One dose of the recombinant vaccine
+- Wait until age 65
+: Shingles can come back. Give two doses, 2 to 6 months apart, from age 50.
+
+pl2 A 60-year-old with diabetes has never had a pneumococcal vaccine. Which plan is complete?
+= One dose of PCV20
+- One dose of PPSV23
+- One dose of PCV15
+- PCV20, then PPSV23 a year later
+: PCV20 or PCV21 alone completes the series. PCV15 must be followed by PPSV23.
+
+im2 What must you give a parent before each vaccine?
+= The current Vaccine Information Statement
+- A signed VAERS form
+- A copy of the package insert
+- A written waiver of liability
+: Federal law requires the statement before each dose of a covered vaccine.
+
+ev2 An hour after a vaccine, a teen has a sore arm and a temperature of 37.8 C. What do you advise?
+= Cool cloth, and acetaminophen if needed
+- Report it to VAERS today as a serious reaction
+- Never give that vaccine again
+- Start an antibiotic
+: These are common reactions. VAERS is for serious or unexpected events.
+
+im3 Choose the TWO true reasons not to give a vaccine.
+= Rotavirus vaccine in a baby who had intussusception
+= Varicella vaccine in a person on chemotherapy
+- DTaP in a baby whose cousin has epilepsy
+- Hepatitis B vaccine in pregnancy
+- MMR in a breastfeeding mother
+: Family history, breastfeeding and inactivated vaccines in pregnancy are all fine.
+
+pl3 A mother with hepatitis B gives birth to a healthy baby. What does the baby need within 12 hours?
+= Hepatitis B vaccine and immune globulin
+- Hepatitis B vaccine only
+- Immune globulin only
+- A blood test first, and treatment only if positive
+: Both together prevent most infections. Test the baby at 9 to 12 months.
+
+im2 Put these steps for a patient who hesitates about a vaccine in order.
++ State that the vaccine is due today
++ Ask what worries them
++ Reflect the worry and ask permission to share
++ Share one or two clear facts
++ Offer the vaccine again and agree on a next step
+: A clear recommendation comes first. Listening comes before facts.
+
+@labs
+as2 You want a first test that misses very few people with HIV. Which feature matters most?
+= High sensitivity
+- High specificity
+- Low cost
+- A high positive predictive value
+: A sensitive test has few false negatives, so it is right for screening.
+
+as3 A test is used in a clinic where the disease is rare. Later it is used in a clinic where it is common. What changes?
+= Positive predictive value rises
+- Sensitivity rises
+- Specificity falls
+- Negative predictive value rises
+: Sensitivity and specificity belong to the test. Predictive values depend on how common the disease is.
+
+pl2 Which source gives the strongest evidence that a drug works?
+= A systematic review of randomized trials
+- One large cohort study
+- A guideline based on expert opinion
+- A case series from a teaching hospital
+: Reviews that combine good trials sit at the top of the pyramid.
+
+pl2 A study reports p = .03. What does this mean?
+= The result is unlikely to be due to chance alone
+- There is a 97% chance that the drug works in your patient
+- The effect is large enough to matter
+- The study has no bias
+: A small p value does not show the size of an effect or the quality of a study.
+
+pl2 A study compares people who had a stroke with people who did not and asks about past pill use. What result does it give?
+= An odds ratio
+- A relative risk
+- A number needed to treat
+- A prevalence
+: Case-control studies start with the outcome, so true risk cannot be measured.
+
+pl3 A trial of 40 people finds no difference between two drugs, but later large trials do. What error did the first trial make?
+= Type II, from too little power
+- Type I, from too many tests
+- Selection bias, from randomizing
+- Recall bias, from old memories
+: A small sample often misses a real effect.
+
+ev2 Your clinic tests a new foot exam reminder for 4 weeks, reviews the numbers and adjusts it. What is this?
+= Quality improvement
+- Clinical research
+- A randomized trial
+- Peer review
+: This is a plan-do-study-act cycle. It improves local care and does not seek general knowledge.
+
+as2 A scale shows 2 kg too much every time you use it. How would you describe it?
+= Reliable but not valid
+- Valid but not reliable
+- Both reliable and valid
+- Neither reliable nor valid
+: It gives the same answer each time, but the answer is wrong.
+
+pl1 In PICOT, what does the C stand for?
+= Comparison
+- Cost
+- Cohort
+- Consent
+: Population, intervention, comparison, outcome and time.
+
+ev3 A drug lowers relative risk by 50%. Without it, 2 in 1,000 people have the event. What is the number needed to treat?
+= 1,000
+- 2
+- 50
+- 500
+: Risk falls from 2 to 1 in 1,000. The absolute reduction is .001, so 1 / .001 is 1,000.
+
+im2 Put the steps of evidence-based practice in order.
++ Ask a PICOT question
++ Search for evidence
++ Appraise what you find
++ Apply it with the patient's values in mind
++ Evaluate the outcome
+: Values and clinical judgment are part of the model, not an afterthought.
+
+@pharm
+im2 A patient takes levothyroxine and calcium together each morning. TSH is rising. What do you advise?
+= Take calcium at least 4 hours later
+- Double the levothyroxine dose
+- Take both together with a full breakfast
+- Stop levothyroxine for a month
+: Calcium binds levothyroxine in the gut. Iron and antacids do the same.
+
+pl2 A drug has a half-life of 24 hours. About when does it reach steady state?
+= 4 to 5 days
+- 24 hours
+- 2 days
+- 2 weeks
+: Steady state takes about 4 to 5 half-lives.
+
+im2 A 9-year-old had his tonsils removed and needs pain relief at home. Which drug must be avoided?
+= Codeine
+- Acetaminophen
+- Ibuprofen
+- Oral fluids with honey
+: Codeine is contraindicated under 12. Some children turn it into morphine too fast and stop breathing.
+
+pl3 A man with atrial fibrillation on warfarin needs treatment for a skin infection. Which antibiotic would raise the INR the most?
+= Trimethoprim-sulfamethoxazole
+- Cephalexin
+- Doxycycline
+- Topical mupirocin
+: It blocks warfarin's breakdown. If you must use it, lower the dose and check the INR in 3 days.
+
+im2 A teen with chickenpox has a fever. Which medicine should the parents avoid?
+= Aspirin
+- Acetaminophen
+- Diphenhydramine
+- Calamine lotion
+: Aspirin with varicella or flu can cause Reye syndrome.
+
+pl2 Before you start abacavir, which test do you need?
+= HLA-B*57:01
+- HLA-B*15:02
+- CYP2C19
+- G6PD
+: Carriers can have a severe, even fatal, hypersensitivity reaction.
+
+im1 How many refills may you write for oxycodone?
+= None
+- One
+- Five within 6 months
+- As many as needed in a year
+: Schedule II drugs cannot be refilled. Each supply needs a new prescription.
+
+im3 A woman on oral contraceptives starts rifampin for latent TB. What do you tell her?
+= Use a method other than hormones by mouth
+- Take the birth control pill at bedtime instead
+- Take two pills a day
+- No change is needed
+: Rifampin speeds up hormone breakdown. An IUD or the injection still works.
+
+ev2 A patient on lithium started ibuprofen for back pain. Now she has a coarse tremor and vomiting. What do you do?
+= Stop both and check a lithium level today
+- Add propranolol for the tremor and recheck later
+- Raise the lithium dose
+- Treat for a stomach virus
+: NSAIDs raise lithium levels. Coarse tremor and vomiting are toxic signs.
+
+im2 Choose the TWO drugs that carry a boxed warning for suicidal thoughts in young people.
+= Atomoxetine
+= Fluoxetine
+- Lisinopril
+- Metformin
+- Methylphenidate
+: Antidepressants carry it up to age 24, and atomoxetine in children and teens.
+
+pl2 Why might a frail 85-year-old feel more effect from a usual dose of phenytoin?
+= Low albumin leaves more free drug
+- The stomach absorbs more of it
+- The liver works faster with age
+- The kidneys clear it faster
+: Highly protein-bound drugs have a larger active share when albumin is low.
+
+im2 What should you check before you prescribe any controlled drug?
+= The state prescription monitoring program
+- The patient's credit history
+- The manufacturer's coupon and discount list
+- The pharmacy's stock
+: It shows other prescribers and risky combinations. Most states require it.

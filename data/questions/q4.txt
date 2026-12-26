@@ -1,0 +1,515 @@
+@rash
+im2 A 4-year-old has three honey-crusted sores near the nose. What do you prescribe?
+= Topical mupirocin
+- Oral clindamycin
+- Topical clotrimazole
+- Oral prednisone
+: Impetigo with a few lesions needs only a topical drug. Wash hands and towels.
+
+im2 A 40-year-old has a 3 cm soft, warm, painful lump with a white center on the thigh. What is the main treatment?
+= Incision and drainage
+- Cephalexin alone
+- Warm compresses alone
+- Topical mupirocin
+: Pus must come out. Add an antibiotic active against MRSA for a large abscess, fever or many lesions.
+
+im2 A diffuse, red, warm area with no pus spreads on the shin. Which drug targets the usual germ?
+= Cephalexin
+- Ciprofloxacin
+- Metronidazole
+- Fluconazole
+: Cellulitis without pus is usually from streptococci.
+
+dx3 A man has severe leg pain, but the skin shows only mild redness. He is pale and sweating, and his heart rate is 130. What do you suspect?
+= Necrotizing fasciitis
+- Simple cellulitis
+- Venous stasis
+- Contact dermatitis
+: Pain out of proportion in a sick patient is a surgical emergency.
+
+im2 A cat bit a woman's hand 6 hours ago. It is red and swollen. What do you give?
+= Amoxicillin-clavulanate
+- Cephalexin
+- Clindamycin
+- Erythromycin
+: It covers Pasteurella. Cephalexin and clindamycin alone do not.
+
+im2 A 66-year-old has had painful blisters along one side of his trunk for 1 day. What do you prescribe?
+= Valacyclovir
+- Prednisone alone
+- Topical acyclovir
+- The zoster vaccine today
+: Start within 72 hours. Offer the vaccine after he has recovered.
+
+im3 Shingles blisters reach the tip of a woman's nose. What is the priority?
+= Antiviral drug and an eye exam today
+- Topical steroid to the nose
+- Mupirocin on the sores and a recheck in a week
+- A nasal swab for MRSA
+: The same nerve branch supplies the nose and the eye.
+
+im2 A child has a scaly bald patch with black dots and a swollen node behind the ear. What works?
+= Oral terbinafine or griseofulvin
+- Clotrimazole cream
+- Selenium shampoo alone
+- Mupirocin ointment
+: Creams do not reach the hair shaft. Shampoo helps to limit spread but does not cure.
+
+ev2 A family was treated for scabies with permethrin 10 days ago. One child still itches but has no new burrows. What do you tell them?
+= Itching can last for weeks after a cure
+- The treatment has failed
+- They should apply the cream every day until it stops
+- He needs a skin biopsy
+: The itch is an allergic reaction to the dead mites. Repeat the cream once at 1 week.
+
+im3 A hiker in Vermont finds an expanding red ring with a clear center on his thigh. What do you do?
+= Start doxycycline now
+- Wait for the antibody test
+- Order an MRI of the brain
+- Prescribe a steroid cream
+: Erythema migrans is diagnosed by sight. Early antibody tests are often negative.
+
+pl3 A deer tick has been attached for 2 days in a Lyme area. It was removed today. What can you offer?
+= One dose of doxycycline within 72 hours
+- Doxycycline for 21 days
+- A Lyme antibody test today and again tomorrow
+- Amoxicillin for 10 days
+: One 200 mg dose (4.4 mg/kg in children) lowers the risk. It suits a high-risk bite of 36 hours or more.
+
+dx3 A college student has fever, stiff neck and purple spots that do not fade when pressed. What is the first action?
+= Call 911
+- Order a throat culture
+- Give amoxicillin tablets
+- Test for mononucleosis
+: Meningococcemia can kill within hours.
+
+dx1 Which skin finding is a vesicle?
+= A 4 mm bump filled with clear fluid
+- A 2 cm bump filled with clear fluid
+- A 4 mm bump filled with pus
+- A flat spot of 4 mm
+: The larger fluid-filled lesion is a bulla, and the one with pus is a pustule.
+
+@derm
+im2 A 16-year-old has blackheads and a few small pimples. What is a good first treatment?
+= Adapalene gel at night
+- Oral isotretinoin
+- Topical clindamycin alone
+- Oral doxycycline
+: Topical retinoids open blocked pores. Benzoyl peroxide is another good start.
+
+pl3 A woman will start isotretinoin. Which plan is required?
+= Pregnancy tests and two forms of contraception
+- One pregnancy test, done at the end of treatment
+- Yearly eye exams for life
+- A liver biopsy at 6 months
+: It causes severe birth defects. The iPLEDGE program controls every prescription.
+
+im3 Which drug must not be combined with isotretinoin?
+= Doxycycline
+- Acetaminophen
+- A combined birth control pill
+- Loratadine
+: Together they can raise pressure inside the head.
+
+im2 What is the base of daily care for atopic dermatitis?
+= Thick moisturizer right after bathing
+- A daily oral antihistamine that causes sleep
+- Long hot baths
+- Daily topical antibiotic
+: A strong skin barrier prevents flares. Use a topical steroid for the flares.
+
+im2 Which topical steroid is safest for a rash on the eyelids or face?
+= Hydrocortisone 1%
+- Clobetasol 0.05%
+- Betamethasone dipropionate 0.05%
+- Halobetasol 0.05%
+: The face has thin skin. Tacrolimus is a steroid-free choice.
+
+im3 Poison ivy covers a man's face and both arms. Which treatment is best?
+= Prednisone, tapered over 2 to 3 weeks
+- A 5-day steroid pack from the pharmacy
+- Clotrimazole cream
+- Cephalexin
+: Short packs often bring a rebound rash.
+
+dx2 A 28-year-old has small, scaly, drop-like spots on the trunk 2 weeks after strep throat. What is this?
+= Guttate psoriasis
+- Pityriasis rosea
+- Tinea corporis
+- Drug allergy
+: Strep can trigger it. Many cases clear, and some become chronic.
+
+ev2 A patient with plaque psoriasis says that her fingers swell and are stiff for an hour each morning. What do you do?
+= Refer to rheumatology for psoriatic arthritis
+- Raise the strength of the cream
+- Order a skin biopsy
+- Reassure her that stiff fingers come from the cold weather
+: Joint damage can start early. Up to a third of people with psoriasis get arthritis.
+
+dx2 A patient has one oval patch on the chest, and a week later many small ovals along the lines of the back. Which test should you think of?
+= RPR for syphilis
+- Skin culture
+- Lyme antibody
+- Thyroid antibodies
+: Pityriasis rosea looks like secondary syphilis. Ask about risk, and look at the palms.
+
+dx3 A week after starting lamotrigine, a man has fever, sore eyes, mouth ulcers and painful red skin that blisters. What do you do?
+= Stop the drug and send him to the hospital
+- Lower the dose by half
+- Give an antihistamine and recheck him in 2 days
+- Take a photo and wait 48 hours
+: This is Stevens-Johnson syndrome.
+
+dx2 Red cheeks with flushing and pimples, but no blackheads, in a 45-year-old suggest which condition?
+= Rosacea
+- Acne vulgaris
+- Seborrheic dermatitis
+- Lupus
+: Sun, heat, alcohol and spicy food set it off. Lupus spares the nose folds and has no pimples.
+
+im2 Hives have come and gone for 8 weeks with no trigger. What is first-line treatment?
+= Cetirizine every day
+- Prednisone every day
+- Epinephrine pen twice a day
+- Topical steroid
+: Second-generation antihistamines first, at up to 4 times the usual dose by guideline.
+
+as2 Match the rash with its usual place.
+[Eczema in a school-age child] Inside the elbows | Behind the knees
+[Psoriasis] Outer elbows | Front of the knees
+: Eczema likes the folds, and psoriasis likes the outer surfaces.
+
+@lesions
+dx2 A pearly bump with fine vessels and a central sore sits on the nose of a 70-year-old farmer. What is it?
+= Basal cell carcinoma
+- Seborrheic keratosis
+- Actinic keratosis
+- Melanoma
+: It rarely spreads but destroys nearby tissue. Biopsy it.
+
+im2 Rough, sandpaper-like spots cover a man's bald scalp. What is a good treatment for many of them?
+= Topical fluorouracil
+- Oral cephalexin
+- Topical clotrimazole
+- No treatment, since they are harmless
+: Actinic keratoses can become squamous cell cancer. Freeze single ones.
+
+dx3 A Black man of 60 has a dark streak under one toenail that has widened, and the color has spread to the nail fold. What do you suspect?
+= Acral melanoma
+- Fungal nail infection
+- A bruise from running
+- Normal pigment
+: Color on the nail fold (Hutchinson sign of the nail) and change over time call for a biopsy.
+
+im2 Which biopsy fits a widespread rash of unknown cause?
+= Punch biopsy
+- Shave biopsy
+- Wide excision
+- Fine needle aspiration
+: A punch gives the full depth of skin. Choose a fresh lesion.
+
+im1 Before you numb a cut on the finger, what must you check?
+= Feeling, movement and blood flow
+- Hemoglobin and platelets
+- Blood pressure in both arms and both legs
+- A photo for the chart
+: Numbing hides a nerve injury.
+
+im2 A clean cut on the forehead happened 14 hours ago. Can you close it?
+= Yes, because the face heals well
+- No, because more than 6 hours have passed
+- No, because the face is dirty
+- Only with staples
+: Face wounds can often be closed for up to about 24 hours.
+
+im2 Which wound should usually be left open?
+= A deep puncture from a cat bite
+- A clean cut on the scalp
+- A knife cut on the forearm 2 hours ago
+- A split eyebrow
+: Closing a cat bite traps germs. Clean it and give amoxicillin-clavulanate.
+
+im3 A 60 kg patient needs a large area numbed with plain 1% lidocaine (10 mg/mL). What is about the most you can give?
+= 27 mL
+- 6 mL
+- 42 mL
+- 60 mL
+: 4.5 mg/kg x 60 = 270 mg, or 27 mL. With epinephrine the limit is 7 mg/kg.
+
+im2 A cut crosses the edge of the lip. What is the most important step in the repair?
+= Line up the lip border first
+- Shave the area
+- Close the inside with glue
+- Use the thickest thread
+: A mismatch of 1 mm shows for life.
+
+ev2 Two days after a repair, a wound is red, swollen and leaking pus. What do you do?
+= Open it, clean it and start an antibiotic
+- Add more stitches
+- Cover it with a dressing and recheck in a week
+- Apply a steroid cream
+: Remove stitches so that it can drain.
+
+im2 A child touched a hot stove 5 minutes ago. What is the best first aid?
+= Cool running water for 10 to 20 minutes
+- Ice on the burn
+- Butter or oil
+- Breaking the blisters and applying ointment
+: Ice can deepen the injury.
+
+pl3 Which burn needs a burn center?
+= A blistering burn over the whole palm
+- A sunburn across the back
+- A blister of 2 cm on the front of the thigh
+- A red spot on the forearm
+: Hands, face, feet, genitals and joints need experts, as do full-thickness burns.
+
+@gerd
+im2 How should a patient take omeprazole for the best effect?
+= 30 to 60 minutes before breakfast
+- At bedtime with milk
+- Right after dinner
+- Only when heartburn starts
+: Acid pumps are active when you eat, and the drug must be there first.
+
+pl2 Which patient with heartburn needs endoscopy first?
+= A 63-year-old with food sticking and weight loss
+- A 30-year-old with symptoms after pizza
+- A 40-year-old who gets full relief from antacids each time
+- A 25-year-old who is pregnant
+: Trouble swallowing and weight loss are alarm signs.
+
+ev2 Reflux symptoms cleared after 8 weeks on a daily PPI in a 38-year-old. What is next?
+= Lower the dose or stop, and see
+- Continue the full dose for life
+- Double the dose
+- Refer for surgery
+: Use the lowest dose that works. People with Barrett esophagus or severe esophagitis stay on it.
+
+dx2 Which test shows an active H. pylori infection?
+= Stool antigen
+- Blood antibody
+- Upright abdominal film
+- Gastrin level
+: Antibodies stay positive after a cure.
+
+im3 A patient with H. pylori has never been treated. Which plan is first choice?
+= Bismuth, tetracycline, metronidazole and a PPI for 14 days
+- Clarithromycin, amoxicillin and a high-dose PPI for 7 days
+- Amoxicillin and a PPI for 10 days
+- A PPI alone for 8 weeks
+: Clarithromycin resistance is too common to use it without testing.
+
+dx2 A 29-year-old has bloating, loose stools, iron deficiency and an itchy blistering rash on the elbows. Which test do you order?
+= Tissue transglutaminase IgA
+- Lactose breath test
+- Stool ova and parasites
+- Colonoscopy
+: This is celiac disease. Test while she still eats gluten.
+
+dx3 Which feature does NOT fit irritable bowel syndrome?
+= Waking at night with diarrhea
+- Pain that eases after a bowel movement
+- Bloating that is worse in the evening
+- Symptoms that come with stress
+: Night symptoms, blood, fever and weight loss need a workup.
+
+im2 A patient on clindamycin has ten watery stools a day. The C. difficile test is positive. Besides stopping clindamycin, what do you give?
+= Fidaxomicin
+- Loperamide
+- Ciprofloxacin
+- IV vancomycin
+: Fidaxomicin is preferred, and oral vancomycin is the alternative. IV vancomycin does not reach the gut.
+
+im3 A 6-year-old has bloody diarrhea after a county fair, and the culture grows E. coli O157. What do you avoid?
+= Antibiotics and loperamide
+- Fluids by mouth
+- Acetaminophen
+- Follow-up blood counts
+: Both raise the risk of hemolytic uremic syndrome. Watch platelets, hemoglobin and creatinine.
+
+dx2 Bloody diarrhea that starts at the rectum and is continuous suggests which disease?
+= Ulcerative colitis
+- Crohn disease
+- Celiac disease
+- Irritable bowel syndrome
+: Crohn disease skips areas and can affect any part of the gut.
+
+im2 Choose the TWO steps that come first for functional constipation in an adult.
+= More fiber and fluid
+= Polyethylene glycol
+- Daily enemas
+- An opioid blocker
+- Surgery
+: Check medicines, calcium and TSH too.
+
+@abdomen
+as2 A 24-year-old woman has sharp right lower pain. Which test is first, whatever you suspect?
+= Pregnancy test
+- CT scan
+- Stool culture
+- Abdominal X-ray
+: An ectopic pregnancy must be ruled out at once.
+
+pl2 A 7-year-old may have appendicitis. Which imaging is first?
+= Ultrasound
+- CT with contrast
+- Barium enema
+- MRI with sedation
+: It avoids radiation. Use CT or MRI if it is not clear.
+
+dx2 An obese 44-year-old has had right upper pain for 9 hours after a fried meal, with fever. She stops breathing in when you press under the ribs. What is this?
+= Acute cholecystitis
+- Biliary colic
+- Hepatitis A
+- Duodenal ulcer
+: Colic ends within 6 hours and has no fever.
+
+dx3 A 71-year-old with atrial fibrillation has sudden, severe belly pain. The belly is soft with little tenderness. What do you fear?
+= Blocked blood flow to the bowel
+- Diverticulitis
+- Constipation
+- Gastroenteritis
+: Pain out of proportion plus a source of clots. Send now for CT angiography.
+
+im2 A healthy 55-year-old has mild, uncomplicated diverticulitis on CT. What is an accepted plan?
+= Clear liquids, pain relief and no antibiotic
+- Emergency surgery
+- IV antibiotics in the hospital for 10 days
+- Colonoscopy this week
+: Selected healthy people do as well without antibiotics. Colonoscopy waits 6 to 8 weeks.
+
+ev2 A patient has recovered from her first diverticulitis. She asks what to eat. What do you advise?
+= High fiber, and nuts and seeds are fine
+- No nuts, seeds or corn for life
+- A low-fiber diet for life
+- Only liquids once a week
+: Avoiding seeds has never been shown to help.
+
+im2 A patient has had a painful, blue lump at the anus since yesterday. What gives the fastest relief?
+= Cutting out the clot in the office
+- A course of antibiotics for the swelling
+- Banding the lump
+- A colonoscopy
+: Within about 72 hours, removal helps. After that, sitz baths and time.
+
+dx2 A 58-year-old man has hemoglobin of 10.2 and ferritin of 7. He has no symptoms. What is next?
+= Colonoscopy and upper endoscopy
+- Iron tablets and a recheck in a year
+- Hemoglobin electrophoresis
+- Bone marrow biopsy
+: Iron deficiency in a man is bleeding from the gut until shown otherwise.
+
+dx3 A groin hernia that used to slide back is now hard, red and very painful. What do you do?
+= Send for emergency surgery
+- Push it back with firm pressure
+- Prescribe a truss
+- Order an ultrasound for next week
+: A strangled hernia has lost its blood supply. Forcing it back can return dead bowel to the belly.
+
+as2 Where do you feel referred pain from a ruptured spleen?
+= Left shoulder
+- Right shoulder
+- Left hip
+- Navel
+: Blood irritates the diaphragm (Kehr sign). Think of mono and trauma.
+
+im3 A heavy drinker has steady upper pain that goes to the back, and lipase is 5 times normal. Where should he be treated?
+= In the hospital
+- At home with a clear liquid diet
+- At home with pancreatic enzymes
+- In a day surgery center
+: Acute pancreatitis needs fluids and watching. It can turn severe within a day.
+
+dx2 Match each clue to the condition.
+[Appendicitis] Pain moves from navel to right lower side | Rovsing sign
+[Pancreatitis] Pain goes to the back | Very high lipase
+[Diverticulitis] Left lower pain and fever at 65
+: Location and movement of pain do most of the work.
+
+@liver
+dx2 HBsAg positive for 8 months with IgM anti-HBc negative means what?
+= Chronic hepatitis B
+- Acute hepatitis B
+- Immunity from the vaccine
+- Recovery from hepatitis B
+: Surface antigen for more than 6 months defines chronic infection.
+
+im2 A hepatitis C antibody test is positive. What is next?
+= HCV RNA
+- Liver biopsy
+- Start treatment today
+- Repeat the antibody in 6 months
+: About a quarter of people clear the virus alone. RNA shows who still has it.
+
+im3 Before you treat hepatitis C, which infection must you test for because it can flare?
+= Hepatitis B
+- Hepatitis A
+- Epstein-Barr virus
+- Cytomegalovirus
+: The antivirals carry a boxed warning about hepatitis B coming back.
+
+dx2 AST is 210 and ALT is 88, with a high GGT and an MCV of 104. What is most likely?
+= Alcohol-related liver disease
+- Acute hepatitis A
+- Gallstones
+- Gilbert syndrome
+: AST at least twice ALT, plus large red cells.
+
+dx2 A healthy 22-year-old has a bilirubin of 2.3, all indirect, during a fast. Every other test is normal. What do you tell him?
+= It is harmless Gilbert syndrome
+- He needs a liver biopsy
+- He has hepatitis C
+- He must avoid all alcohol for life
+: It rises with fasting, illness and stress.
+
+pl2 A woman of 50 with diabetes has fatty liver and a FIB-4 of 1.9. What is the next step?
+= Elastography
+- Repeat FIB-4 in 3 years
+- Liver transplant referral
+- Hepatitis A vaccine only
+: At 1.3 or more under age 65, look for scarring.
+
+im2 What amount of weight loss improves inflammation in fatty liver?
+= 7 to 10%
+- 1 to 2%
+- 25 to 30%
+- Weight loss does not help
+: 3 to 5% lowers fat, 7% or more improves inflammation, and 10% can reduce scarring.
+
+ev2 How often does a person with cirrhosis need an ultrasound to look for liver cancer?
+= Every 6 months
+- Every month
+- Every 2 years
+- Every 5 years
+: Often with an alpha-fetoprotein level.
+
+im2 A man with cirrhosis has knee pain. Which medicine is safest?
+= Acetaminophen, up to 2 g a day
+- Ibuprofen 400 mg three times a day
+- Naproxen twice a day
+- Codeine every 4 hours
+: NSAIDs can cause bleeding and kidney failure in cirrhosis.
+
+ev3 A woman with cirrhosis becomes sleepy and confused, and her hands flap when held out. Which drug helps?
+= Lactulose
+- Lorazepam
+- Spironolactone
+- Haloperidol
+: This is hepatic encephalopathy. Look for a trigger: bleeding, infection, constipation or sedatives.
+
+pl2 Which people should get hepatitis A vaccine, besides children?
+= Travelers and people with chronic liver disease
+- Only people over 65
+- Only pregnant women
+- Only health workers who draw blood or handle needles
+: Also men who have sex with men, people who use drugs, and people without stable housing.
+
+im2 Choose the TWO results that show how well the liver is working.
+= INR
+= Albumin
+- ALT
+- Alkaline phosphatase
+- GGT
+: Enzymes show injury. INR, albumin and bilirubin show function.

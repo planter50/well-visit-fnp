@@ -1,0 +1,524 @@
+@infant
+ev2 A breastfed baby has lost 8% of his birth weight on day 4 and feeds well. What do you advise?
+= Keep breastfeeding and recheck the weight soon
+- Switch to formula
+- Give water between feeds
+- Admit him to the hospital for tube feeding and fluids
+: Up to about 10% can be normal. He should be back to birth weight by 2 weeks.
+
+dx2 A newborn has yellow skin at 16 hours of life. What does this mean?
+= It is never normal and needs testing now
+- It is normal jaundice
+- It is caused by breast milk and will go away
+- It will clear in the sun
+: Jaundice in the first 24 hours suggests that red cells are breaking down.
+
+dx3 A 3-week-old is still jaundiced and has pale, clay-colored stools. Which test is most urgent?
+= Direct bilirubin
+- Stool culture
+- Hearing test
+- Sweat chloride
+: Biliary atresia needs surgery before about 60 days of life.
+
+as2 On the Ortolani test, you feel a clunk in a 2-week-old's left hip. What is next?
+= Refer to pediatric orthopedics
+- Use double diapers
+- Recheck the hips at the 12-month visit
+- Order an X-ray today
+: The hip is dislocated and slides back in. A harness works best in the first weeks. X-rays do not help before 4 months.
+
+im1 What is the safest sleep position for a baby?
+= On the back on a firm, flat surface
+- On the side with a wedge
+- On the stomach, to prevent choking on milk
+- In a car seat overnight
+: Same room, separate bed, nothing soft.
+
+im2 A mother breastfeeds her 1-month-old and gives nothing else. Which supplement does the baby need?
+= Vitamin D 400 IU a day
+- Iron 10 mg a day
+- Fluoride drops
+- Vitamin C
+: Start in the first days. Iron starts at 4 months.
+
+pl2 When should parents give honey to a child?
+= After 12 months
+- After 4 months
+- After 6 months
+- After 9 months
+: Honey can carry botulism spores.
+
+pl3 A 5-month-old has severe eczema. What do you advise about peanut?
+= Test first, and then introduce it early
+- Avoid it until age 3
+- Give a handful of whole peanuts at home now
+- Avoid it for life
+: Early peanut, at 4 to 6 months, lowers the risk of allergy in high-risk babies.
+
+im3 A 24-day-old has a rectal temperature of 38.2 C and looks well. What do you do?
+= Send him to the hospital for a full workup
+- Give acetaminophen and call the family tomorrow
+- Start amoxicillin
+- Swab for viruses only
+: Young babies can look well with serious infection.
+
+dx2 A 9-month-old cries in waves, pulls up the knees and is pale between attacks. One stool looks like red jelly. What is this?
+= Intussusception
+- Pyloric stenosis
+- Colic
+- Milk allergy
+: An air or contrast enema can fix it. Send now.
+
+dx3 A 2-day-old vomits green fluid. What is the concern?
+= Malrotation with a twisted bowel
+- Normal spit-up
+- Milk allergy
+- Pyloric stenosis
+: Green vomit in a newborn is a surgical emergency.
+
+as2 Which swelling on a newborn's head crosses the suture lines?
+= Caput succedaneum
+- Cephalohematoma
+- A depressed fracture
+- An encephalocele
+: It is there at birth and clears in days. Cephalohematoma stops at the sutures.
+
+im2 A mother is exhausted by her 6-week-old, who cries for 3 hours each evening. The baby is growing well. What is the most important message?
+= It is safe to put the baby down and take a break
+- Change the formula every day
+- Give an antacid
+- Let the baby sleep on the stomach to ease the cramping
+: Colic ends by 3 to 4 months. Taking a break prevents shaking.
+
+@growth
+as2 Which chart do you use for the growth of a 10-month-old in the US?
+= WHO
+- CDC
+- Adult BMI table
+- Preterm (Fenton)
+: WHO under 2 years, and CDC from 2.
+
+dx2 A child's weight has dropped from the 60th to the 10th percentile in 6 months. Height is steady. What is the most likely reason?
+= Too few calories
+- A growth hormone problem
+- Short parents
+- Late puberty
+: Weight falls first when intake is low. Ask about feeding, money and stress at home.
+
+dx2 A 13-year-old boy is short, his bone age is 11, and his father grew late. What is most likely?
+= Constitutional delay
+- Familial short stature
+- Growth hormone deficiency
+- Celiac disease
+: He will grow later and reach a normal height.
+
+as2 A 12-month-old does not point, babble or respond to her name. What is best?
+= Hearing test and early intervention referral now
+- Recheck at 18 months
+- Tell the parents to read more and recheck at age 2
+- Order a brain MRI
+: Do not wait for a diagnosis to start help.
+
+as2 Which skill do you expect in a 9-month-old?
+= Sitting without support
+- Walking alone
+- Stacking two blocks
+- Saying two-word phrases
+: Stacking blocks and first steps come near 15 months.
+
+dx3 An 18-month-old used five words last month and now uses none. What does this mean?
+= An urgent need for evaluation
+- A normal pause in speech
+- A result of being bilingual
+- A sign that he is learning to walk
+: Loss of skills at any age is a red flag.
+
+pl2 At which visits do you use a standard developmental screening tool?
+= 9, 18 and 30 months
+- 2, 4 and 6 months
+- 12 and 15 months
+- 3, 4 and 5 years
+: Add the autism tool at 18 and 24 months.
+
+pl1 When should a child first see a dentist?
+= By the first birthday
+- At age 3
+- When all baby teeth are in
+- Before kindergarten
+: Put on fluoride varnish in primary care from the first tooth.
+
+pl2 At what age does yearly blood pressure measurement begin for a healthy child?
+= 3 years
+- 1 year
+- 6 years
+- 12 years
+: Earlier with preterm birth, heart or kidney disease.
+
+im2 A 5-year-old weighs 40 pounds. Her mother asks how she should ride in the car. What do you say?
+= In a harness seat, as long as she fits its limits
+- In a lap belt in the back
+- In the front seat with the lap and shoulder belt on
+- In a booster in the front seat
+: Harness first, then a booster until 4 feet 9 inches. Back seat until 13.
+
+im2 A 7-year-old wets the bed most nights and has no other symptoms. What works best in the long term?
+= A bed-wetting alarm
+- Punishment
+- Desmopressin for life
+- An antibiotic
+: Desmopressin is good for sleepovers.
+
+ev2 A parent asks why her 18-month-old plays beside other children and not with them. What do you tell her?
+= Parallel play is normal at this age
+- It is a sign of autism
+- He needs a hearing test
+- He should start speech and play therapy soon
+: Playing together comes at 3 to 4 years.
+
+pl2 When does a preterm baby's age get corrected for milestones?
+= Until about 2 years
+- Until 3 months
+- Until 10 years
+- It is never corrected
+: Vaccines, by contrast, go by age since birth.
+
+@pedill
+im2 An 18-month-old has a barking cough and stridor only when she cries. What do you give?
+= One dose of dexamethasone
+- Albuterol
+- Amoxicillin
+- Cough syrup with codeine
+: Steroids help even in mild croup.
+
+im2 A 5-month-old has a runny nose, wheezing and mild trouble breathing in January. Saturation is 95%. What is the main treatment?
+= Nasal suction and fluids
+- Albuterol by nebulizer every 4 hours
+- Prednisolone for 5 days
+- Azithromycin
+: Bronchiolitis is viral. Drugs do not shorten it.
+
+dx2 A 2-year-old suddenly coughed while eating nuts. Now he wheezes only on the right. What do you suspect?
+= An inhaled foreign body
+- Asthma
+- Croup
+- Pneumonia
+: One-sided, sudden wheeze. He needs bronchoscopy even if the X-ray is normal.
+
+dx2 A child has fever, cough, red eyes and white spots inside the cheeks. What do you do first?
+= Mask and isolate, and call the health department
+- Send her back to the waiting room until a room is free
+- Give amoxicillin
+- Take a throat swab for strep
+: Measles spreads through the air and stays for up to 2 hours.
+
+dx3 A 3-year-old has had a fever for 6 days, red eyes without discharge, cracked lips and a swollen hand. What complication are you trying to prevent?
+= Coronary artery aneurysm
+- Kidney failure
+- Hearing loss
+- Joint damage
+: Kawasaki disease needs immune globulin within 10 days of the fever's start.
+
+im2 How do you treat mild dehydration in a 2-year-old with vomiting?
+= Small, frequent sips of oral rehydration solution
+- Apple juice from a bottle, as much as she wants at once
+- Nothing by mouth for 12 hours
+- Loperamide
+: 5 mL every few minutes is a good start. Ondansetron can help.
+
+dx2 A 6-year-old has purple raised spots on the legs, belly pain and sore ankles. Platelets are normal. Which test do you follow?
+= Urinalysis
+- Lumbar puncture
+- Chest X-ray
+- Echocardiogram
+: IgA vasculitis can harm the kidneys weeks later.
+
+im2 A child scratches around the anus at night. What is the best treatment plan?
+= Albendazole for the family, and again in 2 weeks
+- A steroid cream for a month
+- A stool culture and wait
+- Permethrin cream for the child only, neck to toe
+: Pinworms spread by eggs under the nails and in bedding.
+
+im2 A 5-month-old has a fever after vaccines. Which drug should the parents avoid?
+= Ibuprofen
+- Acetaminophen
+- Breast milk
+- Oral rehydration solution
+: Ibuprofen starts at 6 months.
+
+as3 Which bruise should worry you most about abuse?
+= A bruise on the ear of a 4-month-old
+- Bruises on both shins of a 3-year-old
+- A bruise on the forehead of a toddler
+- A scraped knee in a 6-year-old
+: Babies who do not crawl rarely bruise. Ears, neck and torso are not usual places for accidents.
+
+im1 You suspect child abuse, but you are not sure. What must you do?
+= Report it to child protective services
+- Wait until you have proof
+- Ask the parents to confess
+- Discuss it at the next staff meeting, and then decide
+: Suspicion is enough by law. Investigation is not your job.
+
+ev2 A child with varicella wants to go back to school. When is it safe?
+= When every spot has crusted
+- When the fever ends
+- After 3 days
+- When the crusts have fallen off
+: Usually about 5 to 7 days after the rash starts.
+
+@older
+as2 A patient takes 13 seconds on the Timed Up and Go test. What does this show?
+= A higher risk of falls
+- Normal walking for age
+- Parkinson disease
+- Need for a wheelchair
+: 12 seconds or more is a positive screen.
+
+im2 An 80-year-old asks what to take for sleep. She has diphenhydramine at home. What do you say?
+= Avoid it, because it causes confusion and falls
+- Take half a tablet each night
+- Take it with a small glass of wine and only on weekends
+- Take it only on weekends
+: It is on the Beers list for its anticholinergic effects.
+
+as2 Standing pressure falls from 142/80 to 116/74 after 2 minutes. What is this?
+= Orthostatic hypotension
+- A normal change
+- White-coat hypertension
+- Heart failure
+: A drop of 20 systolic or 10 diastolic within 3 minutes.
+
+im2 An older man with orthostatic dizziness takes six drugs. Which one is the most likely cause?
+= Doxazosin
+- Atorvastatin
+- Levothyroxine
+- Vitamin D
+: Alpha blockers for the prostate often lower standing pressure. Avoid them for hypertension.
+
+dx2 An 86-year-old has fallen twice today and seems confused. She has no fever or cough. Oxygen saturation is 89%. What should you think of?
+= Pneumonia
+- Normal aging
+- Alzheimer disease
+- Depression
+: Illness in older adults often shows as falls and confusion.
+
+im2 A bedridden man has a red area over the tailbone that does not fade when pressed. What do you do?
+= Relieve the pressure and turn him often
+- Massage the area hard after each bath
+- Use a donut cushion
+- Apply a heat lamp
+: It is stage 1. Massage and donuts damage tissue.
+
+pl2 A woman with metastatic cancer has months to live. She wants comfort and no more chemotherapy. What do you offer?
+= Hospice care
+- A new clinical trial
+- Admission to intensive care
+- Palliative care only after hospice
+: Hospice is for a life expectancy of about 6 months or less.
+
+pl2 What does a health care proxy do?
+= Decides for a patient who has lost capacity
+- Decides at any time, even if the patient objects
+- Pays the patient's medical bills
+- Writes the patient's will
+: While the patient has capacity, the patient decides.
+
+im3 A caregiver answers every question for a frail woman with bruises on both upper arms. What do you do next?
+= Speak with the patient alone
+- Ask the caregiver about each bruise first
+- Write a note and wait for the next visit
+- Send her home with a bandage
+: Then report the suspicion to Adult Protective Services as your state requires.
+
+ev2 An older man has lost 6% of his weight in 6 months without trying. What is a sensible start?
+= Review drugs, mood, teeth and swallowing, and do basic labs
+- Start a drug that raises appetite, and recheck weight in a year
+- Wait for another 6 months
+- Order a full-body PET scan
+: 5% in 6 to 12 months matters. Cancer, depression and gut disease are common causes.
+
+ev3 Which plan follows deprescribing principles for a 90-year-old on 14 drugs?
+= Stop one drug at a time and watch
+- Stop all drugs today
+- Add a drug for each side effect
+- Change nothing that others prescribed
+: Begin with the most harm and the least benefit. Taper drugs that cause withdrawal.
+
+@legal
+ev2 A patient with capacity refuses a needed blood transfusion because of faith. What do you do?
+= Respect the choice and discuss other options
+- Give it while she sleeps
+- Ask her adult son to overrule the decision
+- End the relationship
+: Autonomy leads when the patient has capacity.
+
+as2 Which patient can consent to treatment?
+= One who can explain the choice, risks and reasons
+- One who nods and agrees with every part of your plan
+- One who has no mental illness
+- One who is over 65
+: Capacity is about reasoning and not about agreement or diagnosis.
+
+im2 Under HIPAA, what may you share without written permission?
+= Records with a specialist who is treating the patient
+- A test result with the patient's employer or landlord
+- A diagnosis with a reporter
+- A photo on social media without a name
+: Treatment, payment and operations are allowed.
+
+im2 A coworker asks you to look up her neighbor's results. What do you do?
+= Refuse, since you are not treating the neighbor
+- Look but say nothing
+- Look at the chart and tell only this one coworker
+- Ask the neighbor's spouse first
+: Opening a chart without a need is a violation, even if you share nothing.
+
+im1 Which disease must be reported to the health department?
+= Tuberculosis
+- Migraine
+- Asthma
+- Gout
+: Lists differ by state. Tuberculosis, syphilis, HIV and measles are on all of them.
+
+ev2 Which must be proved in a malpractice case?
+= Duty, breach, causation and damages
+- Intent to harm the patient
+- That the patient paid the bill in full
+- That a law was broken
+: All four are needed. Intent is not.
+
+pl2 You are leaving a job with a claims-made malpractice policy. What do you need?
+= Tail coverage
+- Nothing more
+- An occurrence policy for the past year only
+- A letter from a lawyer
+: Claims can arrive years later. Tail coverage pays for them.
+
+im3 An AI scribe wrote that the patient denied chest pain, but she reported it. What do you do?
+= Correct the note before you sign it
+- Sign it, since the software wrote it
+- Delete the whole visit
+- Tell the vendor and sign
+: You are responsible for every word in a note that you sign.
+
+im2 You find an error in a note that you signed last week. How do you fix it?
+= Add a dated addendum
+- Delete the note
+- Change the text and say nothing
+- Ask the patient to forget it
+: The original stays visible. Hiding a change looks like fraud.
+
+pl2 You are licensed in New Hampshire. A patient is on vacation in Florida and wants a video visit. What matters most?
+= Whether you may practice where the patient is now
+- Where your clinic is
+- Which video app you both use, and how fast it runs
+- Which app you use
+: The visit takes place where the patient is.
+
+ev2 Match each act with the ethical principle.
+[Justice] Offer a sliding fee so that all can be seen
+[Veracity] Tell a patient that you gave the wrong dose
+[Nonmaleficence] Refuse to prescribe a drug that would do harm
+: Justice is fairness, veracity is honesty, and nonmaleficence is avoiding harm.
+
+ev3 A clinic has two doses of a scarce drug and ten patients who need it. Which approach is the most just?
+= Use clear, medical criteria set in advance
+- Give it to the first patients who can pay in full
+- Give it to staff relatives
+- Let each clinician decide alone
+: Fair rules, applied to everyone in the same way.
+
+@practice
+pl1 What defines a nurse practitioner's legal scope of practice?
+= State law and regulation
+- The certification exam
+- The employer's job description
+- The physician on site
+: An employer may narrow it but can never widen it.
+
+im2 What is the main aim of teach-back?
+= To check how well you explained
+- To test the patient's intelligence
+- To save time
+- To meet a billing rule
+: "I want to be sure that I was clear. How will you take this pill?"
+
+im2 A patient says, "I tried to quit smoking, and I failed again." Which reply uses motivational interviewing?
+= "You have worked hard at this. What helped the most last time?"
+- "You must try harder this time."
+- "Smoking will kill you if you do not stop. You know that, right?"
+- "Many people fail. Do not worry."
+: It affirms effort and asks an open question.
+
+ev2 Medicare allows $120 for a physician's visit. You bill the same visit under your own number. What is allowed?
+= $102
+- $120
+- $96
+- $60
+: Nurse practitioners receive 85%.
+
+im3 What is required for "incident to" billing?
+= The physician began the plan and supervises directly
+- The patient is new to the practice
+- The nurse practitioner works alone that day
+- The visit is for a new problem
+: New patients and new problems do not qualify. Direct supervision means in the office or, since 2026, on live video for most services.
+
+pl2 At what reading level should patient handouts be written?
+= 5th to 6th grade
+- 9th to 10th grade
+- 12th grade
+- College
+: Use short sentences, plain words and pictures.
+
+ev2 A nurse gave a wrong vaccine because two boxes look the same. What is the best response of a safe system?
+= Report it and change how the vaccines are stored
+- Fire the nurse
+- Keep it quiet
+- Ask all of the staff to be more careful next time
+: A just culture looks for the cause in the system.
+
+im2 Put the SPIKES steps for bad news in order.
++ Setting: a private room, with time
++ Perception: "What have you been told?"
++ Invitation: "How much would you like to know?"
++ Knowledge: say it plainly
++ Emotions: pause and respond
++ Strategy: agree on what comes next
+: Ask before you tell.
+
+im2 A patient from another culture will not look you in the eye. How should you read this?
+= It may be a sign of respect, so ask what she prefers
+- She is hiding something
+- She does not understand you, so speak more slowly and loudly
+- She is depressed
+: Avoid guesses. Cultural humility means asking.
+
+pl2 Your clinic wants fewer missed referrals. Which step comes first in a plan-do-study-act cycle?
+= Set an aim and measure where you are now
+- Change every form at once
+- Publish the results
+- Buy new software
+: Start small, test, look at the numbers and adjust.
+
+ev3 Which measure shows an outcome and not a process?
+= The share of patients whose blood pressure is at goal
+- The share of patients who got a foot exam in the past year
+- The number of phone calls answered
+- The number of exam rooms
+: Donabedian sorted quality into structure, process and outcome.
+
+pl2 Which part of Medicare pays for most office visits?
+= Part B
+- Part A
+- Part C only
+- Part D
+: A is hospital, C is private Advantage plans, and D is drugs.
+
+im1 A patient with low vision asks for large-print instructions. What does the law expect of you?
+= Provide an accessible format
+- Read them aloud quickly
+- Ask a relative to help
+- Refer her elsewhere
+: The Americans with Disabilities Act requires effective communication.

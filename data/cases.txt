@@ -1,0 +1,521 @@
+# stage1 | The home readings | htn | easy
+> Marcus, 48, comes for a checkup. The medical assistant writes 142/88. He says that doctors make him nervous.
+## Pressure 142/88 | Pulse 76 | BMI 29.4 | A1C 5.6%
+He has no symptoms and takes no medicine. His father has hypertension. What do you do first?
++ Repeat it correctly, and arrange home readings for 1 to 2 weeks :: One number is never enough. Home readings show whether the clinic makes it worse.
+~ Bring him back in a month for one more check :: A second visit helps, but home readings tell you more and sooner.
+- Start two medicines today :: You have not confirmed the diagnosis yet.
+- Tell him that nerves explain it, and see him again in one year :: White-coat readings can still hide true hypertension.
+## Home average 135/85 | PREVENT 10-year 4.1% | Potassium 4.2 | eGFR 92
+He sends 28 home readings. What is the right label and plan?
++ Stage 1, low risk: lifestyle for 3 to 6 months :: PREVENT is under 7.5% and he has no diabetes, kidney or heart disease.
+~ Stage 1: start amlodipine today :: Not wrong for everyone, but the 2025 guideline tries lifestyle first at low risk.
+- White-coat hypertension, so no plan is needed and see him in 2 years :: The home average is over 130/80, so this is true hypertension.
+- Stage 2: start two drugs :: Stage 2 starts at 140/90.
+## Home average 134/84 | Weight down 4 lb | Month 5
+He cut salt, walks daily and drinks less. What now?
++ Start one first-line medicine and keep the healthy habits :: Still at 130/80 or more after a fair trial, so add medicine.
+~ Give lifestyle another year :: He has done well, but the guideline does not wait this long.
+- Start metoprolol :: Beta blockers are not first choice without another reason.
+- Start lisinopril together with losartan for a faster effect :: Never combine an ACE inhibitor with an ARB.
+## Lisinopril 10 mg | Pressure 124/76 | Creatinine 0.9 to 1.0 | Potassium 4.5
+Four weeks later he feels fine but has a dry cough at night. What do you do?
++ Switch to losartan :: The cough comes from the ACE inhibitor. An ARB rarely causes it.
+~ Wait to see if the cough fades :: It almost never does while the drug goes on.
+- Prescribe an inhaler for asthma :: The timing points to the drug.
+- Stop treatment, because creatinine rose :: A rise of up to 30% is acceptable, and this is about 10%.
+## end
+Marcus shows the 2025 path: confirm at home, use PREVENT, give lifestyle 3 to 6 months, then treat to under 130/80.
+
+# strep | The sore throat | throat | easy
+> Ava, 8, has had a sore throat since yesterday. Her mother would like an antibiotic before the weekend.
+## Temp 38.7 C | Pulse 108 | Cough none | Nodes tender, front
+Her tonsils are red with white patches. What is the next step?
++ Do a rapid strep test :: Her McIsaac score is 5, but only about half of such children have strep.
+~ Send a culture and call with the result :: Accurate, but a rapid test answers now.
+- Start amoxicillin today without a test, to save a visit :: Half of the time you would treat a virus.
+- Tell them that it is viral :: No cough, fever and exudate make strep likely.
+## Rapid test negative | Temp 38.7 C | Drinking well
+The rapid test is negative. What now?
++ Send a backup culture and treat the pain :: Children carry the main risk of rheumatic fever, so confirm a negative.
+~ Repeat the rapid test tomorrow :: A culture is more sensitive than a second rapid test.
+- Start azithromycin for 5 days, just to be on the safe side :: No proof of strep, and it is not first choice.
+- Stop here, since strep is ruled out :: Rapid tests miss some cases in children.
+## Culture group A strep | Day 2 | Allergy none
+The culture grows group A strep. What do you prescribe?
++ Amoxicillin for 10 days :: It tastes better than penicillin V and works as well.
+~ Cephalexin for 10 days :: It works, but keep it for a mild penicillin allergy.
+- Amoxicillin for 3 days :: Too short to prevent rheumatic fever.
+- Doxycycline for 10 days :: It does not treat strep throat reliably.
+## Antibiotic 1 dose given | Temp 37.2 C | School Monday
+Her mother asks when Ava can go back to school. What do you say?
++ After 12 to 24 hours of antibiotic with no fever :: She is no longer contagious after that. Finish all 10 days.
+~ After a full week :: Safe, but longer than she needs.
+- Only after a repeat culture has come back negative :: A test of cure is not needed.
+- Right after the first dose :: She needs at least 12 hours.
+## end
+Score, test, then treat. In children, a negative rapid test gets a culture.
+
+# earache | A bad night | ears | easy
+> Leo, 14 months, was up all night, pulling at his ear. He finished amoxicillin for an ear infection 3 weeks ago.
+## Temp 38.9 C | Weight 10 kg | Eyes thick discharge | Left drum bulging, red
+What do you see that changes the plan?
++ Pink eye with discharge, and amoxicillin in the last 30 days :: Both point to Haemophilus influenzae that breaks down amoxicillin.
+~ A fever under 39 C, so it is mild :: True, but the drug choice matters more here.
+- Pulling at the ear, which by itself proves that there is an infection :: It is a weak sign. The bulging drum is the proof.
+- His age, which means that he can wait 3 days :: With recent treatment and pink eye, do not wait.
+## Allergy none | Wet diapers normal | Plan antibiotic
+Which drug and dose do you choose?
++ Amoxicillin-clavulanate, 90 mg/kg/day of amoxicillin :: It covers beta-lactamase producers. Use the high-dose formula with less clavulanate.
+~ Ceftriaxone injections :: Effective, but save them for vomiting or failure.
+- Amoxicillin again :: It just failed or was just used.
+- Azithromycin :: Weak against the usual germs.
+## Dose 450 mg twice a day | Bottle 600 mg per 5 mL
+How much is each dose?
++ 3.75 mL :: 450 / 600 x 5 = 3.75 mL.
+~ About 4 mL, close enough :: Be exact, and give an oral syringe.
+- 7.5 mL :: This is the full day's dose at once.
+- 0.75 mL :: You forgot to multiply by 5.
+## Visit 3 months later | Drums dull, fluid | Words 2
+He has had three infections in 5 months, and there is fluid now. What next?
++ Hearing test and referral to talk about ear tubes :: Three in 6 months with fluid present meets the criteria.
+~ Watch for another 3 months :: Fine for fluid alone, but he has had repeated infections.
+- Amoxicillin every day through the winter to prevent more infections :: No longer advised, because of resistance.
+- A decongestant with an antihistamine :: They do not clear the fluid and are not safe at his age.
+## end
+Bulging makes the diagnosis. The last 30 days and the eyes choose the drug.
+
+# tired | Always tired | anemia | easy
+> Nadia, 36, is tired and short of breath on stairs. She chews ice all day at work.
+## Pulse 98 | Hemoglobin 9.1 | MCV 71 | Platelets 455
+What do you order next?
++ Ferritin, iron and TIBC :: Small cells and craving ice suggest iron deficiency. Prove it.
+~ Start iron and see if she improves :: Common, but you still need a baseline and a cause.
+- B12 and folate :: These cause large cells.
+- Bone marrow biopsy :: Far too soon.
+## Ferritin 5 | TIBC 470 | Periods 8 days, heavy | Stool blood negative
+What is the most likely cause?
++ Heavy periods :: Eight days of heavy bleeding is enough. Ask about pads, clots and family bleeding.
+~ A diet low in iron :: It may add to the problem but is rarely the whole cause.
+- Colon cancer until shown otherwise :: True for men and after menopause. Here there is a clear source, so ask about bowel signs.
+- Thalassemia :: Ferritin would be normal.
+## Plan iron | Periods heavy | Contraception none
+How should she take iron?
++ One tablet every other day with vitamin C, away from milk and coffee :: Better absorbed and easier on the stomach.
+~ One tablet every day :: Also accepted. Every other day is as good, with fewer side effects.
+- Three tablets a day, each one with a full meal and a glass of milk or tea :: More upset with no more iron absorbed.
+- An iron infusion this week :: Keep it for people who cannot absorb or tolerate tablets.
+## Hemoglobin 12.6 | Ferritin 18 | Month 2
+She feels well and wants to stop iron. What do you say?
++ Go on for about 3 more months, and treat the heavy periods :: Hemoglobin is normal, but the stores are still low. A hormonal IUD would help a lot.
+~ Stop now and recheck in 6 months :: She would soon be low again.
+- Take iron for life :: Not if the bleeding is controlled.
+- Change from iron to monthly B12 shots for the next year :: She does not need B12.
+## end
+Prove it, find the bleeding, fill the stores, and fix the cause.
+
+# sugar | A new diagnosis | dm | medium
+> Robert, 57, had a heart attack two years ago. His routine labs are back.
+## A1C 8.1% | Fasting glucose 164 | eGFR 71 | BMI 34
+He has no symptoms. Can you make the diagnosis today?
++ Yes: two different tests are above the cutoff :: A1C of 6.5% or more and fasting glucose of 126 or more in the same sample confirm it.
+~ Repeat the A1C first :: Needed when only one test is high.
+- No, because he has no symptoms :: Symptoms are not required with two abnormal tests.
+- Order a glucose tolerance test :: It adds nothing here.
+## A1C 8.1% | Heart attack 2 years ago | Medicines atorvastatin 40, aspirin, metoprolol
+Which drugs do you start?
++ Metformin and a GLP-1 receptor agonist with proven heart benefit :: It lowers heart attack and stroke risk and helps him lose weight.
+~ Metformin alone, and add later :: He would wait months for a drug that protects his heart.
+- Glipizide :: Low sugars and weight gain, with no heart benefit.
+- Pioglitazone with a sulfonylurea, since both are cheap and well known :: Fluid and heart failure risk.
+## Urine albumin ratio 85 | Pressure 138/84 | LDL 82
+Which finding needs action now?
++ All three: add an ARB or ACE inhibitor, and lower LDL further :: Albumin in the urine and 138/84 call for renin blockade. LDL should be under 70, or under 55 at very high risk.
+~ Only the LDL :: Right, but do not miss the kidneys and the pressure.
+- None of them, since each of the three is close enough to normal for now :: Each is above goal for a man with diabetes and heart disease.
+- Repeat all labs in a year :: Repeat the urine test within 3 to 6 months, and treat the pressure now.
+## Vision fine | Feet normal | Last eye exam 6 years ago
+What must you arrange today?
++ A dilated eye exam, diabetes education and vaccines :: The eyes are checked at diagnosis in type 2.
+~ An eye exam in 5 years :: That is the rule for type 1.
+- A chest X-ray and treadmill test :: Not routine without symptoms.
+- Insulin teaching :: Not needed at this A1C.
+## end
+Choose drugs for the heart and kidneys first. Then check eyes, feet, urine, pressure and lipids.
+
+# cough | Three weeks of coughing | pneum | medium
+> Grace, 71, has diabetes and COPD. She has had fever and a wet cough for 3 days. Her daughter brings her in.
+## Temp 38.6 C | Pulse 104 | Breathing 24 | SpO2 91%
+You hear crackles at the right base. She is alert. What is your first step?
++ Chest X-ray and a severity score :: You need to confirm pneumonia and decide where to treat it.
+~ Treat now without a film :: Reasonable if imaging is not available, but she is at higher risk.
+- Cough syrup and a recheck in a week :: Fever, crackles and a pulse over 100 are not simple bronchitis.
+- A TB skin test :: It would not answer today's question.
+## X-ray right lower lobe | Pressure 128/70 | BUN 17 | CURB-65 1
+She has one point, for age. Her daughter can stay with her. What do you advise?
++ Treat at home with close follow-up :: Low score, near her usual oxygen level with COPD, drinking, and with help at home.
+~ Send her to the hospital to be safe :: Fair if you doubt support or oxygen. Trust judgment over the score.
+- Treat at home with no follow-up :: She needs a call or visit within 48 hours.
+- Call 911 now :: She is stable.
+## Allergy none | eGFR 58 | QT normal
+Which treatment fits?
++ Amoxicillin-clavulanate plus azithromycin :: Other illness means a beta-lactam plus an atypical drug.
+~ Levofloxacin alone :: An accepted choice, but with more serious side effects.
+- Amoxicillin alone :: Enough only for healthy adults.
+- Azithromycin alone for 5 days, by mouth :: Pneumococcal resistance is too common.
+## Day 3 | Temp 37.1 C | Breathing 18 | Still coughing
+She feels better but coughs. How long should she take antibiotics?
++ Finish 5 days, then stop :: She is improving. The newer guideline accepts even less in stable outpatients, and her lung disease favors 5.
+~ 7 days :: Long used, but usually not needed.
+- 14 days :: More side effects and no gain.
+- Change to a new drug today, because she still coughs :: Cough can last for weeks.
+## end
+Confirm, score, cover for other illness, and stop early when stable. Then check her vaccines and lung cancer screening.
+
+# headachebcp | The pill and the headache | contra | medium
+> Jasmine, 27, wants a refill of her combined pill. She mentions that her headaches are worse.
+## Pressure 118/74 | BMI 24 | Smoking no
+What do you ask first?
++ "Tell me about the headaches. Do you see or feel anything before they start?" :: You are looking for aura.
+~ "How many a month?" :: Useful, but aura changes the safety of the pill.
+- "Are you under stress?" :: A closed question that leads away from the risk.
+- "Would you like me to try a different brand of the pill for the headaches this time?" :: Not before you know the type.
+## Aura zigzag lights, 20 minutes | Side one | Days 6 a month
+What does this mean for the pill?
++ Stop it: estrogen is category 4 with aura :: The mix raises the risk of stroke.
+~ Lower the estrogen dose :: Any estrogen is still category 4.
+- Continue the same pill, since her pressure is normal :: Aura is the risk here.
+- Switch to the ring :: It also contains estrogen.
+## Wants no pregnancy for 5 years | Periods heavy
+What do you offer?
++ A hormonal IUD or an implant :: Safe with aura and over 99% effective. The IUD also makes periods lighter.
+~ A progestin-only pill :: Safe, but it depends on daily timing.
+- The patch :: Estrogen again.
+- Condoms alone :: 13% failure in a year.
+## Days 6 a month | Asthma none | Sleep fine
+Now the migraines. What is the plan?
++ A triptan for attacks and a daily preventive :: Four or more days a month is enough to prevent. Avoid valproate, and use topiramate only with reliable birth control.
+~ Ibuprofen as needed :: Fine for mild attacks, but she has six bad days.
+- Oxycodone for bad days :: Opioids make migraine worse over time.
+- A brain MRI :: Not needed with typical migraine and a normal exam.
+## end
+Every estrogen refill is a chance to ask about aura, smoking, pressure and clots.
+
+# toddler | He is not talking | growth | medium
+> Mateo, 18 months, is here for a well visit. His mother laughs that he is "a quiet one."
+## Weight 55th percentile | Height 60th | Head 50th
+How do you check his development?
++ Use a standard developmental tool and the M-CHAT-R/F :: Both are due at 18 months for every child.
+~ Ask his mother if she is worried :: Always ask, but parents and clinicians both miss delays without a tool.
+- Watch him play for a minute and go by your first impression :: Not reliable alone.
+- Wait until 24 months :: You would lose six months.
+## Words 1 | Pointing no | Name does not turn | M-CHAT high risk
+What do you do today?
++ Refer to early intervention, for a hearing test and for an autism evaluation, all now :: Do them at the same time. No diagnosis is needed to start services.
+~ Order a hearing test first and then decide :: Hearing matters, but do not hold up the rest.
+- Reassure her that boys often talk late, that he is a quiet child, and that he will catch up by 3 :: Not pointing and not turning to his name are red flags.
+- Recheck in 6 months :: Early help works best.
+## Mother is crying | Asks "Was it the vaccines?"
+How do you answer?
++ "It is natural to look for a reason. Large studies show that vaccines do not cause autism. What worries you most?" :: You accept the feeling, state the fact and open the door.
+~ "No." :: True, but it ends the conversation.
+- "Many parents ask me that. We can space out or delay the rest of his vaccines if that would make you feel better." :: It adds risk and suggests a link that is not there.
+- "Do not think about that now." :: It brushes her off.
+## Diet milk 34 oz a day | Conjunctiva pale | Hemoglobin 9.8
+What else have you found?
++ Iron deficiency from too much cow's milk :: Cut milk to 16 to 24 ounces and give iron 3 mg/kg a day. Low iron also harms development.
+~ Normal for his age :: Under 11 is low.
+- Thalassemia, so test the whole family now :: Try iron first, because the diet explains it.
+- Lead poisoning for certain :: Check a lead level, but milk is the clear cause.
+## end
+Tools find what charm hides. Refer in parallel, answer fears with kindness, and still do the rest of the visit.
+
+# chest | Pressure in the waiting room | cad | medium
+> Denise, 64, has diabetes. She came for a refill and says that she feels "off" and sick to her stomach.
+## Pressure 158/92 | Pulse 96 | Skin sweaty | Glucose 142
+She has no chest pain, but her jaw aches. What comes first?
++ A 12-lead ECG within 10 minutes :: Women and people with diabetes often have atypical signs.
+~ Check a troponin :: You may not get it for hours. The ECG comes first.
+- An antacid and a rest in the exam room :: You could miss a heart attack.
+- Refill her drugs and book a treadmill test for next week :: Never stress-test a person with active symptoms.
+## ECG ST up in II, III, aVF | Pressure 104/66 | Pulse 58
+What do you do now?
++ Call 911 and give aspirin to chew :: This is an inferior heart attack. Time is muscle.
+~ Call the cardiologist for advice :: Do it after 911.
+- Have her daughter drive her to the nearest hospital :: She could arrest on the way.
+- Give metoprolol :: Her pulse is slow and her pressure is falling.
+## Pressure 88/54 | Neck veins full | Lungs clear
+Someone hands you nitroglycerin. What do you do?
++ Do not give it :: Low pressure with clear lungs and full neck veins suggests that the right ventricle is involved. Nitrates could make her collapse.
+~ Give half a tablet :: Any nitrate is unsafe at this pressure.
+- Give it, since it relieves pain :: Her pressure would crash.
+- Give it with furosemide :: Even worse.
+## EMS 4 minutes away | Awake | Asks "Am I dying?"
+What do you say?
++ "You are having a heart attack. Help is minutes away, and I will stay with you." :: Honest, calm and present.
+~ "Try to relax." :: Kind, but it does not answer her.
+- "You are fine. It is only a little scare, and it will all be over in a few minutes." :: Not true.
+- "I cannot say." :: She needs a clear answer.
+## end
+No chest pain does not mean no heart attack. ECG, 911, aspirin, and think before you give nitrates.
+
+# fall | A fall and a pill box | older | medium
+> Mr. Olsen, 83, slid to the floor on the way to the bathroom last night. He brings a bag of eleven medicines.
+## Lying 144/78 | Standing 118/66 | Pulse 70 to 74 | Injury none
+He felt dizzy when he stood. What does this show?
++ Orthostatic hypotension, and his pulse hardly rose :: A 26-point drop. The flat pulse suggests drugs or nerve disease more than fluid loss.
+~ Dehydration :: Possible, but the pulse would usually climb.
+- A normal change with age :: Common is not the same as normal.
+- A heart attack :: Nothing here points to one.
+## Bag tamsulosin, HCTZ, amitriptyline, diphenhydramine
+Which drugs worry you most?
++ Amitriptyline and diphenhydramine :: Both are strongly anticholinergic and on the Beers list. They cause dizziness, confusion and retention.
+~ Tamsulosin and HCTZ :: They add to the drop and need review too.
+- His vitamin D :: Not the problem.
+- None of them, since other clinicians ordered each one :: Someone has to look at the whole list.
+## Sleeps poorly | Burning feet | Up 4 times a night
+Amitriptyline was for nerve pain, and diphenhydramine was for sleep. What is your plan?
++ Taper amitriptyline, stop diphenhydramine, and treat sleep and pain in safer ways :: One change at a time where you can. Consider duloxetine or topical lidocaine, and sleep habits.
+~ Stop everything today :: Sudden stops can cause withdrawal and confusion.
+- Add midodrine for the low pressure, and keep amitriptyline and diphenhydramine as they are :: A prescribing cascade.
+- Add zolpidem :: More falls.
+## Timed Up and Go 16 seconds | T-score -2.7 | Lives alone
+What else prevents the next fracture?
++ Physical therapy with balance training, osteoporosis treatment, and a home safety check :: Exercise has the best evidence, and his bones need a drug.
+~ A cane :: It helps if fitted, but it is not enough.
+- Bed rest :: He would lose strength within days.
+- A pendant alarm only :: Good for rescue, but it prevents nothing.
+## end
+After a fall: standing pressure, pill bag, gait, bones and home. Often the best drug is one fewer.
+
+# rashfever | Fever after a camping trip | rash | hard
+> Tyler, 6, from Tennessee, has had fever and a headache for 4 days. A rash began this morning.
+## Temp 39.6 C | Pulse 132 | Rash wrists, ankles | Camping 10 days ago
+The spots are small, pink and flat. His mother pulled off a tick. What do you suspect?
++ Rocky Mountain spotted fever :: Fever, headache, and a rash that begins at the wrists and ankles after a tick.
+~ A viral rash :: Possible, but you cannot risk it.
+- Roseola :: He is too old, and the fever has not ended.
+- Lyme disease :: It would be one expanding ring.
+## Platelets 96 | Sodium 129 | AST 88
+What do you do?
++ Give doxycycline now and send him to the hospital :: Do not wait for the blood test. Death rises after day 5.
+~ Send antibody tests and start if positive :: They are negative in the first week.
+- Give amoxicillin for 10 days instead, because he is under 8 :: It does not work, and doxycycline is safe for a short course.
+- Recheck tomorrow :: He could be in shock by then.
+## Mother asks "Will it stain his teeth?"
+How do you answer?
++ "A short course has not been shown to stain teeth, and it can save his life." :: This is what the CDC and AAP say.
+~ "We have no choice." :: True, but it leaves her with fear.
+- "Yes, it probably will, but a dentist can fix stained teeth when he is older." :: Not accurate.
+- "Let us use another drug, then." :: No other drug is as good.
+## Transfer arranged | Brother has a dog tick, no fever
+What about his brother?
++ No drug. Watch for fever or rash for 2 weeks :: Prevention with antibiotics is not advised for this disease.
+~ Send his blood for antibodies :: It would not change care.
+- Doxycycline for 10 days :: Not advised without symptoms.
+- Send him to the hospital too, for the same treatment as his brother :: He is well.
+## end
+In tick season, fever and headache come first and the rash comes late. Doxycycline at any age, the same day.
+
+# belly2 | Pain on the right | abdomen | hard
+> Priya, 25, has had low right belly pain since this morning. She says that it is "probably my appendix."
+## Temp 37.2 C | Pulse 112 | Pressure 100/62 | Last period 7 weeks ago
+She has a little spotting. What is the first test?
++ Urine pregnancy test :: Seven weeks late, pain and spotting. It takes 3 minutes.
+~ Ultrasound of the appendix :: You will need an ultrasound, but the pregnancy test decides which.
+- CT with contrast :: Not before you know if she is pregnant.
+- White cell count :: It does not separate these causes.
+## Pregnancy test positive | Shoulder aches | Belly guarding
+Now her right shoulder hurts. What does this suggest?
++ Bleeding into the belly from an ectopic pregnancy :: Blood irritates the diaphragm. Fast pulse and low pressure fit.
+~ A threatened miscarriage :: It does not cause shoulder pain or guarding.
+- Gallstones :: Too low, and the test is positive.
+- A muscle strain :: Do not explain away a warning sign.
+## Pulse 124 | Pressure 88/54 | Pale
+What is next?
++ Call 911, lay her flat and start a large IV :: She is in shock. She needs surgery.
+~ Order an urgent pelvic ultrasound at the imaging center :: She may not live through the wait.
+- Give methotrexate :: Only for stable patients.
+- Draw a second hCG in 48 hours to see how fast it rises :: Only for stable patients with an unclear picture.
+## Handoff to EMS | Blood type O negative
+Which fact must reach the hospital?
++ She is Rh negative and needs Rh immune globulin :: Bleeding in pregnancy can sensitize her and put a later baby at risk.
+~ Her pharmacy :: Useful later.
+- Her insurance number :: Not now.
+- Her BMI :: Not urgent.
+## end
+Belly pain in a person who can be pregnant is an ectopic until shown otherwise.
+
+# lowmood | "I am just tired" | mood | hard
+> Sam, 22, a college senior, asks for something for sleep. He looks down when he talks.
+## PHQ-9 17 | GAD-7 9 | TSH normal | Sleep 4 hours
+Item 9 is marked "several days." What do you do first?
++ Ask directly about thoughts of suicide, intent, plan and safety at home :: Any answer above zero on item 9 needs this talk today.
+~ Ask what is stressful at school :: Good to know, but safety comes first.
+- Give him a sleep aid tonight, and see him again in a month for the rest of the questionnaire :: It misses the depression and the risk.
+- Avoid the topic so as not to upset him :: Asking does not plant the idea. It brings relief.
+## Thoughts yes, passing | Plan none | Support roommate, sister
+He has no plan and no intent, and he wants help. What is a safe next step?
++ Make a safety plan, involve someone he trusts, and lock up medicines and firearms :: Include 988, warning signs and people to call.
+~ Ask him to promise that he will be safe :: "No-harm contracts" do not protect people.
+- Send him home alone with a leaflet :: Not enough.
+- Force a hospital stay today against his wishes, since any thought of suicide requires it :: Not needed without a plan or intent, if follow-up is sure.
+## Past "One week last spring I barely slept and felt amazing" | Spent $6,000
+He says this when you ask about energy. What does it change?
++ This may be bipolar disorder, so do not start an SSRI alone :: Refer to psychiatry soon. An antidepressant alone could trigger mania.
+~ Start sertraline at a low dose and watch :: Risky with this history.
+- It was just one good week in a hard year, so go ahead with sertraline :: Little sleep, high energy and costly choices are signs of mania.
+- Start a stimulant for his energy :: It could trigger mania.
+## Psychiatry visit in 6 days | Sister staying with him
+How do you follow up?
++ Call him within 1 to 2 days, and see him within a week :: Early contact lowers risk while he waits.
+~ See him after the psychiatry visit :: The gap is the most fragile time.
+- Leave it to psychiatry :: You are his safety net until then.
+- Ask him to call if he gets worse :: Do not put it all on him.
+## end
+Ask about safety, ask about mania, then treat. If you or someone you know is struggling, call or text 988 in the US.
+
+# newborn | Four weeks old and vomiting | infant | hard
+> Baby Noah is 4 weeks old. He throws up after every bottle. Two formulas have not helped.
+## Weight 3.5 kg, birth 3.6 | Temp 36.8 C | Diapers 2 today
+What do you ask about the vomit?
++ Its color and force :: Green means a blockage below the stomach. Forceful and milky points to the pylorus.
+~ How much he drinks :: Useful, but the color comes first.
+- Which formula he likes :: Not likely to matter.
+- Whether siblings had reflux :: Reflux does not stop weight gain like this.
+## Vomit milky, across the room | Hungry right after | Belly small firm lump
+What is most likely?
++ Pyloric stenosis :: Age 3 to 6 weeks, projectile, hungry, and an olive-shaped lump.
+~ Severe reflux :: It does not cause a lump or this weight loss.
+- Milk protein allergy :: Look for blood in the stool and a rash.
+- Malrotation :: The vomit would be green.
+## Fontanelle sunken | Capillary refill 3 seconds | Glucose 68
+What do you do now?
++ Send him to a children's hospital for fluids and an ultrasound :: Correct fluids and salts first, and then operate.
+~ Order an outpatient ultrasound for tomorrow :: He is too dry to wait.
+- Thicken the feeds with rice cereal and weigh him again in one week :: Not for a blocked stomach.
+- Start omeprazole :: It will not open the pylorus.
+## Chloride 88 | Bicarbonate 34 | Potassium 3.0
+The hospital calls with labs. What pattern is this?
++ Low chloride, low potassium metabolic alkalosis :: He has lost stomach acid.
+~ Dehydration only :: True, but the pattern tells you why.
+- Metabolic acidosis from low feeding and loss of bicarbonate :: Bicarbonate would be low.
+- Normal for his age :: None of these are normal.
+## end
+Milky and forceful is pyloric stenosis. Green is an emergency of another kind. Weight gain separates both from simple spit-up.
+
+# hfvisit | Swollen ankles | hf | hard
+> Walter, 69, had a heart attack last year. He sleeps in a chair now.
+## Pressure 126/74 | Pulse 88 | Weight up 9 lb | BNP 890
+He has crackles and swollen legs. Echo shows an ejection fraction of 32%. What do you do first?
++ Start a loop diuretic and see him within days :: Clear the fluid first. He is stable enough for home if he can be seen soon.
+~ Start carvedilol today :: He needs it, but not while he is this wet.
+- Give amlodipine for the swelling :: It causes swelling.
+- Tell him to cut fluids and return in 2 months :: Too slow.
+## Weight down 8 lb | Lungs clear | Potassium 4.3 | eGFR 54
+A week later he breathes well. Which plan is best?
++ Start low doses of all four pillars over the next few weeks :: ARNI, beta blocker, mineralocorticoid antagonist and SGLT2 inhibitor each lengthen life.
+~ Raise lisinopril to the top dose before adding others :: Low doses of four beat a high dose of one.
+- Stay on the diuretic alone, since he feels well and his lungs are clear now :: It helps symptoms, not survival.
+- Add digoxin :: Not a pillar.
+## Now lisinopril 10 mg | Plan sacubitril-valsartan
+How do you make the switch?
++ Stop lisinopril, wait 36 hours, then start :: Overlap can cause angioedema.
+~ Start it the next morning :: Not long enough.
+- Take both for a week :: Dangerous.
+- Restart lisinopril if he gets dizzy :: Never take them together.
+## Potassium 5.7 | Creatinine 1.3 | Week 3
+He also takes a salt substitute and naproxen. What do you do?
++ Stop both, hold spironolactone, and recheck potassium within days :: Salt substitutes are potassium, and NSAIDs harm the kidney and hold fluid.
+~ Recheck in a month :: Too long at this level.
+- Stop all four heart failure drugs for good, because his potassium went too high :: Fix the causes first.
+- Add a banana a day :: More potassium.
+## end
+Dry him out, start four pillars low, and ask about everything he takes without a prescription.
+
+# syphilis | Spots on the palms | sti | medium
+> Andre, 31, has had a rash for 2 weeks. It does not itch.
+## Temp 37.4 C | Rash trunk, palms, soles | Nodes many, small
+What do you ask?
++ "Have you had a sore on your mouth, penis or anus in the past months?" :: Palms and soles mean syphilis until shown otherwise. The first sore is painless and easy to miss.
+~ "Have you used a new soap?" :: Contact rashes itch and rarely affect the palms this way.
+- "Do your pets have fleas, or have you slept in a hotel in the past month or so?" :: Not with this pattern.
+- "Do you have a family history of psoriasis?" :: Possible, but less likely.
+## Sore yes, 2 months ago | Partners 3 men | HIV negative 1 year ago
+Which tests do you send?
++ Syphilis serology, HIV, and gonorrhea and chlamydia from every site used :: Throat and rectal infections are often silent.
+~ Syphilis only :: STIs travel together.
+- A skin biopsy :: Blood tests are faster and enough.
+- A fungal culture :: Not with these findings.
+## RPR 1:128 | Treponemal positive | HIV negative | Eyes, ears normal
+How do you treat him?
++ Benzathine penicillin G 2.4 million units once :: Secondary syphilis is early disease.
+~ Three weekly doses :: For late or unknown duration.
+- Doxycycline for 7 days :: Only 14 days works, and only with a true allergy.
+- Ceftriaxone 500 mg once :: This treats gonorrhea.
+## 6 hours later | Temp 38.8 C | Chills, headache
+He calls that night, worried about an allergy. What is it?
++ A Jarisch-Herxheimer reaction, which passes within a day :: Rest, fluids and acetaminophen. Tell patients about it before the shot.
+~ The flu :: The timing says otherwise.
+- Penicillin allergy, so he can never have it again :: No hives, swelling or wheeze.
+- Treatment failure :: You judge that by RPR at 6 to 12 months.
+## end
+Report the case, treat partners, offer PrEP and doxy-PEP, and follow RPR for a fourfold drop.
+
+# menovisit | Sweating through meetings | meno | easy
+> Carol, 52, wakes soaked in sweat and is not sleeping. Her last period was 14 months ago.
+## Pressure 122/76 | BMI 26 | Uterus present | Mammogram normal
+Which test do you need to diagnose menopause?
++ None :: Over 45, 12 months without a period is enough.
+~ TSH :: Fair if other signs suggest thyroid disease.
+- FSH :: It adds nothing at her age.
+- Pelvic ultrasound :: Only with bleeding.
+## Clots none | Heart disease none | Breast cancer none
+She asks about hormones. What do you recommend?
++ An estradiol patch plus oral micronized progesterone :: She is under 60 and within 10 years. The progesterone protects the uterus.
+~ An SSRI :: A good second choice for those who cannot or do not want hormones.
+- An estradiol patch alone, with no other hormone :: Risk of endometrial cancer.
+- Nothing, because hormones are dangerous :: For a healthy woman her age, benefits usually win.
+## Read online "Hormones cause heart attacks"
+How do you explain it?
++ "Risk depends on age and timing. For healthy women who start before 60, it is low. Let us look at yours." :: Shared decision making with facts.
+~ "That study was wrong." :: Too simple. Its average woman was 63.
+- "Do not read things online." :: It shuts her down.
+- "Everyone should take them." :: Also not true.
+## Month 8 | Hot flashes gone | New spotting for 5 days
+What do you do?
++ Ultrasound of the lining or a biopsy :: Spotting is common in the first 6 months. New bleeding later needs a look.
+~ Wait another month :: Do not delay with a uterus and estrogen.
+- Double the progesterone :: Not before you know the cause.
+- Ignore it, since hormones cause bleeding :: You could miss cancer.
+## end
+Diagnose by history, treat within the window, protect the uterus, and check any late bleeding.
+
+# teenvisit | Can my mom hear this? | teen | medium
+> Lily, 15, is here for a sports physical. Her mother answers most of the questions.
+## Pressure 108/66 | BMI 40th percentile | Last visit 3 years ago
+How do you begin?
++ Explain confidentiality to both, then ask her mother to step out for part of the visit :: Make it routine for every teen.
+~ Ask Lily if she wants to be alone :: She may not dare to say yes in front of her mother.
+- Ask all of the questions, sex and drugs included, while her mother is in the room :: You will not hear the truth.
+- Do the exam and skip the talk :: This may be her only visit for years.
+## Alone | HEEADSSS sexually active 4 months | Condoms sometimes
+What do you offer today?
++ Chlamydia, gonorrhea and HIV tests, a pregnancy test and a talk about birth control :: She can consent to this in most states.
+~ Condoms and a leaflet :: Good, but not enough.
+- A Pap test :: Not before 21.
+- A call to her mother right after the visit to share all that Lily told you in private :: No danger or abuse, so keep it private.
+## Partner age 17 | Feels safe yes | Wants "something I cannot forget"
+Which method fits best?
++ An implant or IUD, placed today if possible :: Most effective and recommended first for teens. Add condoms for STIs.
+~ The pill :: Safe, but typical failure is 7%.
+- Emergency pills as the main plan :: Less effective and not meant for regular use.
+- Wait until she is 18 :: She needs it now.
+## Sports history "I passed out at practice once"
+She adds this as she ties her shoes. What do you do?
++ Hold clearance, get an ECG and refer to cardiology :: Fainting with exercise can mean a heart rhythm or muscle disease.
+~ Tell her to eat breakfast and drink more :: Good advice after the heart is checked.
+- Sign the form, since her exam is normal and the season starts now :: It could cost her life.
+- Order a brain scan :: The heart comes first.
+## end
+Time alone finds the risks. Vaccines are due too: HPV, MenACWY and Tdap if missed.

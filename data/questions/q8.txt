@@ -1,0 +1,476 @@
+@gyn
+dx2 A 45-year-old feels a new hard lump. Her mammogram is normal. What is next?
+= Ultrasound and a biopsy
+- Repeat the mammogram in 1 year
+- Reassurance
+- An antibiotic for 10 days
+: A normal mammogram does not clear a lump that you can feel.
+
+im2 A breastfeeding mother has a hot, red, painful area on one breast and a fever of 38.8 C. What do you advise?
+= Keep feeding, and take dicloxacillin
+- Stop breastfeeding at once on both sides
+- Pump and discard all milk
+- Cut into the area today
+: Emptying the breast helps. The milk is safe for the baby.
+
+dx3 A 58-year-old's breast became red, swollen and dimpled over 3 weeks. Antibiotics did nothing. What do you suspect?
+= Inflammatory breast cancer
+- A stubborn mastitis
+- An insect bite
+- Fibrocystic change
+: Biopsy the skin and breast without delay.
+
+pl2 A 32-year-old has an HPV test that is positive for type 16. Her Pap test is normal. What is next?
+= Colposcopy
+- Repeat both tests in 3 years
+- Repeat the Pap in 6 months
+- HPV vaccine only
+: Types 16 and 18 cause most cervical cancers.
+
+pl2 A 22-year-old's Pap test shows ASC-US. What do you do?
+= Repeat the Pap in 1 year
+- Colposcopy this week
+- Cone biopsy
+- HPV treatment cream
+: Changes at this age usually clear without treatment.
+
+dx2 A 47-year-old with obesity has had irregular, heavy bleeding for 6 months. The pregnancy test is negative. Which test must not be missed?
+= Endometrial biopsy
+- Hysterosalpingogram
+- Laparoscopy
+- BRCA test
+: Sample the lining at 45 or older, or earlier with risk factors.
+
+dx2 A 24-year-old has 5 periods a year, acne and extra facial hair. Which other test belongs in her care?
+= Glucose or an oral glucose tolerance test
+- Mammogram
+- CA-125
+- Bone density of the hip and lumbar spine
+: Polycystic ovary syndrome raises the risk of diabetes. Rule out thyroid and prolactin problems too.
+
+pl3 A woman with polycystic ovary syndrome wants to become pregnant. Which drug best helps her to ovulate?
+= Letrozole
+- Spironolactone
+- A combined pill
+- Medroxyprogesterone
+: It works better than clomiphene in this condition.
+
+dx2 Painful periods, pain with deep intercourse and infertility suggest which condition?
+= Endometriosis
+- Fibroids
+- Primary dysmenorrhea
+- Ovarian cyst rupture
+: Primary dysmenorrhea has a normal exam and no pain with sex.
+
+im2 A 16-year-old misses school each month because of cramps. Her exam is normal. What do you give?
+= Naproxen, started a day before bleeding
+- Oxycodone
+- A pelvic MRI
+- An antibiotic for the first 5 days of each period
+: NSAIDs block prostaglandins. Hormones are the next step.
+
+dx3 A 64-year-old has had bloating and early fullness for 2 months. You can feel an ovary on exam. What do you do?
+= Pelvic ultrasound and CA-125
+- A trial of fiber
+- Reassure her and recheck in a year
+- Test for H. pylori only
+: Ovaries should not be felt after menopause.
+
+@contra
+pl2 A 30-year-old has migraine with aura. Which method is safe?
+= A copper IUD
+- A combined pill
+- The vaginal ring
+- The patch
+: Any progestin-only method also works. Estrogen adds stroke risk.
+
+im2 A woman missed one combined pill yesterday. What do you tell her?
+= Take it now, even if that means two in one day
+- Throw this pack away and start a new one next Sunday
+- Use emergency contraception
+- Wait for the next period
+: One missed pill needs no backup.
+
+im3 A woman missed three pills in the third week of her pack. What should she do besides using condoms for 7 days?
+= Finish the active pills and skip the placebo week
+- Take all of the missed pills at once with food in one day
+- Stop and wait for a period
+- Take only the placebo pills
+: Skipping the hormone-free week prevents a gap of more than 7 days.
+
+im2 A woman had unprotected sex 4 days ago. She has a BMI of 34. Which option works best?
+= A copper IUD
+- Levonorgestrel tablets
+- Two combined pills
+- Waiting for a missed period
+: It works within 5 days at any weight. Ulipristal is the best pill choice.
+
+im3 A patient takes ulipristal today and wants to start birth control pills. When can she start?
+= 5 days from now
+- Today
+- In 1 month
+- After a pregnancy test in 6 weeks
+: Progestins too soon can block ulipristal. Use condoms in the meantime.
+
+ev2 A 19-year-old has used the injection for 3 years. What should you discuss?
+= Bone loss, calcium and exercise
+- Yearly mammograms
+- Daily aspirin
+- Kidney stones
+: Bone mass recovers after stopping. Weigh the options after 2 years.
+
+pl2 A mother is breastfeeding a 2-week-old and wants a pill. Which type is right?
+= A progestin-only pill
+- A combined pill
+- Any pill at half the dose
+- No method works while breastfeeding
+: Estrogen soon after birth raises clot risk and may lower milk supply.
+
+ev2 A woman with a new implant has irregular spotting at 2 months. What do you tell her?
+= It is common, and it is not harmful
+- The implant has failed
+- She needs a hysterectomy
+- She must have an infection of the uterus
+: If it bothers her, a short course of an NSAID may help.
+
+pl2 A woman takes carbamazepine for seizures. Which method stays fully effective?
+= A hormonal IUD
+- The implant
+- A combined pill
+- The patch
+: Enzyme inducers lower the level of hormones in pills, patches, rings and implants.
+
+as1 Which symptom in a woman on the pill needs emergency care?
+= One swollen, painful calf
+- Mild breast tenderness
+- Light spotting in the first month
+- Mild nausea at bedtime
+: Remember ACHES: abdominal pain, chest pain, headache, eye problems, severe leg pain.
+
+im2 Choose the TWO methods with failure rates under 1% in typical use.
+= The implant
+= The copper IUD
+- The combined pill
+- The male condom
+- The diaphragm
+: They do not depend on daily memory.
+
+@sti
+im2 A man has gonorrhea. Chlamydia testing is negative. He weighs 82 kg. What do you give?
+= Ceftriaxone 500 mg IM once
+- Ceftriaxone plus azithromycin
+- Ciprofloxacin 500 mg once
+- Doxycycline for 7 days
+: Add doxycycline only if chlamydia has not been ruled out.
+
+ev1 When should a patient treated for chlamydia be tested again?
+= In 3 months
+- In 1 week
+- In 1 year
+- Never, if symptoms clear
+: Reinfection is common. In pregnancy, test for cure at about 4 weeks as well.
+
+dx2 A sexually active man has a painless ulcer with a firm edge on the penis. What is this?
+= Primary syphilis
+- Genital herpes
+- Chancroid
+- Contact dermatitis
+: Treat with benzathine penicillin. Blood tests may still be negative in the first weeks.
+
+im2 A woman has a rash on her palms and soles and an RPR of 1:64. What is the treatment?
+= One dose of benzathine penicillin
+- Three weekly doses of ceftriaxone
+- Acyclovir for 10 days
+- Permethrin cream
+: Early syphilis of under a year needs one dose of 2.4 million units.
+
+im3 A pregnant patient has syphilis and a history of anaphylaxis to penicillin. What do you do?
+= Desensitize her and give penicillin
+- Give doxycycline
+- Give azithromycin
+- Wait until after birth
+: Only penicillin protects the fetus.
+
+ev2 Six months after treatment for early syphilis, RPR has gone from 1:64 to 1:8. What does this mean?
+= The treatment worked
+- The treatment failed
+- She has a new infection
+- The test must be repeated tomorrow
+: A fourfold drop means two dilutions or more. This is three.
+
+dx2 A 21-year-old has lower belly pain and pain when you move the cervix. What do you do?
+= Treat for pelvic inflammatory disease today
+- Wait for the culture results before any treatment
+- Order a colonoscopy
+- Give an antacid
+: Treat on suspicion, after a pregnancy test. Delay scars the tubes.
+
+im3 Which plan treats pelvic inflammatory disease outside the hospital?
+= Ceftriaxone, doxycycline and metronidazole
+- Azithromycin once
+- Doxycycline alone
+- Ciprofloxacin and fluconazole
+: One shot plus 14 days of both pills. See her again within 72 hours.
+
+dx2 A woman has a fishy odor and thin gray discharge. pH is 5.0. What do you expect under the microscope?
+= Clue cells
+- Moving parasites
+- Branching hyphae
+- Only lactobacilli
+: Three of four Amsel criteria make the diagnosis of bacterial vaginosis.
+
+im2 Which infection means that the male partner must also be treated?
+= Trichomonas
+- Candida
+- Bacterial vaginosis, first episode
+- A bladder infection
+: Both should avoid sex until they have finished treatment.
+
+im2 A woman who is 20 weeks pregnant has a yeast infection. What is best?
+= Topical clotrimazole for 7 days
+- Oral fluconazole once
+- Metronidazole for 7 days
+- No treatment until birth
+: Oral fluconazole has been linked to miscarriage.
+
+@preg
+as2 A home pregnancy test is positive. Which finding is a positive (certain) sign of pregnancy?
+= A heartbeat on ultrasound
+- A missed period
+- A blue cervix
+- A positive blood hCG
+: Only the fetus itself is proof.
+
+pl2 At which visit do you test most women for gestational diabetes?
+= 24 to 28 weeks
+- 10 to 12 weeks
+- 16 to 18 weeks
+- 36 to 37 weeks
+: Test at the first visit if risk is high.
+
+pl2 A 38-year-old in her first pregnancy has chronic hypertension. What lowers her risk of preeclampsia?
+= Aspirin 81 mg from 12 weeks
+- Bed rest
+- A low-salt diet
+- Extra vitamin C
+: Start between 12 and 28 weeks, best before 16.
+
+dx3 At 32 weeks, a woman has a pressure of 152/96, a headache and platelets of 88. Urine protein is negative. What is this?
+= Preeclampsia with severe features
+- Gestational hypertension only
+- Migraine
+- A normal finding in the third trimester
+: Low platelets count even without protein. Send her to the hospital.
+
+dx2 At 34 weeks, a woman has painless, bright red bleeding. What must you NOT do?
+= Examine the cervix with your fingers
+- Listen for the heartbeat
+- Order an ultrasound
+- Send her to the hospital
+: In placenta previa, an exam can cause a massive bleed.
+
+dx3 A woman at 7 weeks has one-sided pain and spotting. hCG is 4,200, and the uterus is empty on ultrasound. What do you suspect?
+= Ectopic pregnancy
+- Normal early pregnancy
+- Placental abruption
+- Appendicitis
+: Above about 3,500, a pregnancy in the uterus should be seen.
+
+im1 When is Rh immune globulin given to an Rh-negative woman with no complications?
+= At 28 weeks, and after birth if the baby is Rh positive
+- At the first visit only
+- Only after the second baby, because the first is never at risk
+- At 20 weeks and 24 weeks
+: Also after bleeding, trauma, miscarriage or amniocentesis.
+
+im2 Which drug for nausea is first choice in early pregnancy?
+= Vitamin B6 with doxylamine
+- Metoclopramide by IV
+- Ondansetron
+- Prednisone
+: Small, frequent meals help too.
+
+as2 At 30 weeks, the fundus measures 25 cm. What do you do?
+= Order an ultrasound
+- Recheck at 36 weeks
+- Tell her to eat more
+- Nothing, as this is normal
+: More than 3 cm below the weeks may mean poor growth or low fluid.
+
+ev2 A woman had gestational diabetes. Which test does she need after birth?
+= A glucose tolerance test at 4 to 12 weeks
+- A random glucose at the baby's first birthday
+- An A1C on day 2
+- None, since it goes away
+: Half will have type 2 diabetes within 10 years or so. Then test every 1 to 3 years.
+
+ev3 Five days after birth, a woman has a severe headache and a pressure of 164/112. What do you do?
+= Send her to the hospital now
+- Give ibuprofen and rest
+- See her at the 6-week visit
+- Start a low-salt diet
+: Preeclampsia can start up to 6 weeks after birth.
+
+pl1 How much folic acid does a healthy woman need when she plans a pregnancy?
+= 0.4 mg a day
+- 0.04 mg a day
+- 4 mg a day
+- 40 mg a day
+: 0.4 to 0.8 mg. A past baby with a neural tube defect raises it to 4 mg.
+
+im2 Put the usual pregnancy care in order from first to last.
++ Blood type, HIV and hepatitis B tests
++ Anatomy ultrasound
++ Glucose test
++ Tdap vaccine after Rh immune globulin at 28 weeks
++ Group B strep swab
+: First visit, 18 to 22, 24 to 28, 27 to 36, and 36 to 37 weeks.
+
+@meno
+dx2 A 51-year-old has had hot flashes and no period for 13 months. Which test confirms menopause?
+= None, since the history is enough
+- FSH
+- Estradiol
+- Pelvic ultrasound
+: Over 45, 12 months without a period makes the diagnosis.
+
+dx2 A 36-year-old has had no periods for 5 months, and FSH is 62 on two tests. What does she need?
+= Hormone therapy until about age 51
+- No treatment
+- A combined pill for 3 months and then no treatment
+- A hysterectomy
+: Primary ovarian insufficiency raises the risk of bone loss and heart disease.
+
+im3 Why does a woman with a uterus need progesterone with estrogen?
+= To prevent endometrial cancer
+- To prevent blood clots
+- To prevent breast cancer
+- To make the estrogen last longer
+: Estrogen alone makes the lining grow.
+
+pl2 Which woman is the best candidate for hormone therapy?
+= 52, healthy, last period 1 year ago, severe hot flashes
+- 66, healthy, last period 15 years ago, and mild hot flashes now
+- 54, with a past pulmonary embolism
+- 50, treated for breast cancer
+: Under 60 or within 10 years of menopause, with no contraindication.
+
+im3 A woman who takes tamoxifen has hot flashes. Which drug should you avoid?
+= Paroxetine
+- Venlafaxine
+- Gabapentin
+- Oxybutynin
+: It blocks CYP2D6, which turns tamoxifen into its active form.
+
+ev2 Which lab must be followed in a patient on fezolinetant?
+= Liver tests
+- Creatinine
+- TSH
+- Platelets
+: It carries a boxed warning for rare, serious liver injury.
+
+dx2 A 62-year-old has light vaginal bleeding once. What is the next step?
+= Ultrasound of the lining or a biopsy
+- Reassurance
+- Vaginal estrogen, and a recheck in 6 months
+- A Pap test only
+: About 1 in 10 women with bleeding after menopause has endometrial cancer.
+
+im2 A 60-year-old has vaginal dryness, painful sex and frequent bladder infections. Moisturizers do not help. What do you prescribe?
+= Low-dose vaginal estrogen
+- Oral estradiol with progesterone
+- An antibiotic every day
+- Clobetasol cream
+: Local treatment is enough, with no progestogen needed.
+
+pl3 Which route of estrogen adds the least risk of clots?
+= A skin patch
+- A daily tablet
+- A combined birth control pill
+- A high-dose injection
+: It skips the liver, where clotting factors are made.
+
+ev2 A 53-year-old on a combined hormone patch and pill has bleeding again after 9 months without any. What do you do?
+= Evaluate the lining of the uterus
+- Double the progesterone and wait a year
+- Stop checking, since hormones cause it
+- Do a mammogram
+: Spotting is common in the first 6 months. After that, or if it returns, look for a cause.
+
+@teen
+im1 When should you explain confidentiality to a teen and parent?
+= At the start of the visit
+- After you hear a secret
+- Only if the teen asks
+- In a letter afterward
+: Tell both what you will keep private and what you cannot.
+
+im2 A 15-year-old tells you in private that she plans to end her life tonight. What do you do?
+= Keep her safe and tell her parent
+- Keep her secret, exactly as you promised
+- Ask her to come back tomorrow
+- Send a message to the school
+: Danger to self or others breaks confidentiality. Do not leave her alone.
+
+as2 What is the first sign of puberty in most boys?
+= Testicular growth
+- Voice change
+- Facial hair
+- Growth spurt
+: It begins at a volume of 4 mL. In girls, breast buds come first.
+
+dx2 A 7-year-old girl has breast buds and pubic hair. What do you do?
+= Refer to pediatric endocrinology
+- Reassure, since this is normal
+- Give birth control pills
+- Recheck at age 10
+: Puberty before 8 in girls or 9 in boys needs a workup.
+
+dx2 A 14-year-old boy has had a tender 2 cm disc under one nipple for 4 months. He is at Tanner stage 3. What do you tell him?
+= It is common and goes away in 6 to 24 months
+- He needs a biopsy
+- He must have a tumor that makes hormones, so scan him
+- He should stop all sports
+: Ask about cannabis, anabolic steroids and medicines.
+
+pl2 Which vaccines are due at the 11-year visit?
+= Tdap, HPV and MenACWY
+- MMR, varicella and polio
+- DTaP, Hib and rotavirus
+- MenB, zoster and hepatitis A
+: Flu is due every year.
+
+as3 At a sports physical, a tall 16-year-old has long fingers, a chest that sinks in and a lens problem. What do you worry about?
+= Aortic dissection
+- Asthma
+- Hernia
+- Low bone mass
+: These are signs of Marfan syndrome. No contact or intense sports until the aorta is checked.
+
+dx3 A 17-year-old runner has had no period for 5 months and has a stress fracture. What is the main problem?
+= Too little energy for her training
+- Too little iron alone
+- Shoes that do not fit
+- Early menopause
+: Relative energy deficiency in sport. The care team includes medical, nutrition and mental health support.
+
+pl1 What causes the most deaths in US teens?
+= Injuries, including cars and firearms
+- Cancer
+- Heart disease that runs in the family
+- Infections
+: Ask about seat belts, driving, phones, alcohol and gun storage at every visit.
+
+im2 A 16-year-old asks for birth control without her parents. In most states, what may you do?
+= Provide it with her own consent
+- Provide it after a parent signs
+- Provide only condoms
+- Refer her to social services
+: Rules differ by state, so know yours.
+
+dx2 A 16-year-old has never had a period. She has normal breasts and cyclic pelvic pain. What is likely?
+= A blocked outflow tract
+- Turner syndrome
+- Low thyroid function
+- Too much exercise
+: Look for an imperforate hymen. Normal breasts mean that estrogen is present.

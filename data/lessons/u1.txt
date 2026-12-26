@@ -1,0 +1,265 @@
+# history | History and risk assessment
+> Most diagnoses are made from the history. The exam asks which question to ask next, and which risk matters.
+## Two kinds of visit
+| Visit | What you collect |
+| **Comprehensive** | Full history, medicines, allergies, family, social, all systems. New patients and yearly visits |
+| **Focused** | Only what bears on today's problem |
+For any symptom, use **OLDCARTS**: onset, location, duration, character, aggravating factors, relieving factors, timing, severity.
+**Subjective** data is what the patient tells you. **Objective** data is what you see, measure or test. In a SOAP note, a review of systems is subjective and a vital sign is objective.
+!! Check **unstable** patients first. Chest pressure, trouble breathing, sudden weakness or a thunderclap headache is not the time for a full family history.
+## Family history
+Draw **three generations**. These patterns should make you think of an inherited condition:
+- Cancer **before age 50**, in both breasts, or more than one cancer in one person
+- **Breast cancer in a man**, or ovarian, pancreatic or metastatic prostate cancer in the family
+- Heart attack or stroke in a father or brother **before 55**, or a mother or sister **before 65**
+- The same condition in many generations (autosomal dominant), or in brothers whose parents are well (autosomal recessive)
+[cards]
+BRCA1 and BRCA2 :: Breast, ovarian, pancreatic and prostate cancer. Autosomal dominant. Use a short family risk tool, then refer for genetic counseling.
+Lynch syndrome :: Colorectal and endometrial cancer at a young age. Colonoscopy starts at 20 to 25.
+Familial hypercholesterolemia :: LDL of 190 or more, tendon xanthomas and early heart attacks. Test the first-degree relatives.
+Sickle cell trait :: Usually well. Two parents with the trait have a 1 in 4 chance of a child with the disease in each pregnancy.
+[widget:inherit]
+## Sexual history: the five Ps
+**Partners, Practices, Protection from STIs, Past STIs, Pregnancy intention.** Say that you ask everyone. Do not assume the sex of partners.
+## Function, home and culture
+| Tool | Looks at |
+| **Katz ADLs** | Bathing, dressing, toileting, transferring, continence, feeding |
+| **Lawton IADLs** | Phone, shopping, cooking, housework, laundry, transport, medicines, money |
+| **PRAPARE, AHC** | Food, housing, transport and safety |
+| **HEEADSSS** | Teens: home, education, eating, activities, drugs, sexuality, suicide and mood, safety |
+IADLs fail **before** ADLs. Trouble with money or medicines can be the first sign of dementia.
+Use a **trained medical interpreter**, not a child or relative. Speak to the patient and not to the interpreter. Ask "What do you call this problem? What do you think caused it?"
+! If a stem gives you a symptom and no diagnosis, the best answer is often to **ask more or examine more** before you treat.
+?q A 58-year-old woman says that her mother had breast cancer at 41 and her brother had it at 52. What is the best next step?
+= Complete a brief family risk tool and offer genetic counseling
+* Order a BRCA blood test at this visit without counseling
+* Reassure her, because her brother's cancer is not relevant
+* Start tamoxifen at this visit
+: Early breast cancer and male breast cancer both suggest a BRCA variant. Counseling comes before testing.
+
+# exam | The physical exam
+> Know what is normal at each age, and what each maneuver is for.
+## Vital signs by age
+[widget:vitals]
+Children have faster hearts and lower pressures. **Hypotension in a child is a late sign** of shock. For ages 1 to 10, the lowest acceptable systolic pressure is about **70 + (2 x age)**.
+## Listening to the heart
+[widget:heartmap]
+**Bell** for low sounds (S3, S4, mitral stenosis). **Diaphragm** for high sounds (S1, S2, most murmurs).
+## Percussion and palpation
+| Finding | Means |
+| **Resonance** | Normal lung |
+| **Dullness** | Fluid or solid: effusion, pneumonia, liver |
+| **Hyperresonance** | Trapped air: emphysema, pneumothorax |
+| **Tympany** | Air in the gut |
+| Fremitus **up** | Consolidation (pneumonia) |
+| Fremitus **down** | Fluid or air between the lung and hand |
+[sort] Fremitus up or down?
+Increased: Lobar pneumonia
+Decreased: Pleural effusion | Pneumothorax | Emphysema
+: Vibration travels well through solid lung and badly through fluid or air in the pleural space.
+**Egophony** (E sounds like A), **bronchophony** and **whispered pectoriloquy** all point to consolidation.
+## Cranial nerves
+[widget:cranial]
+## Named signs
+[cards]
+Murphy sign :: Stops breathing in when you press under the right ribs. **Acute cholecystitis.**
+McBurney point :: Tender two-thirds of the way from the navel to the right hip bone. **Appendicitis.**
+Rovsing sign :: Pressing the left lower side hurts on the right. **Appendicitis.**
+Psoas and obturator signs :: Pain with hip extension, or with inward rotation of the flexed hip. **Appendicitis**, or a deep abscess.
+Kernig and Brudzinski signs :: Pain on straightening the knee, or hips that flex when the neck is bent. **Meningitis.**
+Romberg sign :: Sways with eyes closed. A **position sense** (dorsal column) or vestibular problem. If unsteady with eyes open, think cerebellum.
+Virchow node :: Firm node above the **left** collarbone. Abdominal or chest cancer.
+## Aging: normal or not?
+- **Normal:** arcus senilis, presbyopia, high-tone hearing loss, S4 in some, less skin turgor, slower word-finding
+- **Not normal:** memory loss that affects daily life, falls, incontinence, unexplained weight loss, a new S3
+?q You hear dullness and faint breath sounds at the right base, and fremitus is reduced. What is most likely?
+= Pleural effusion
+* Lobar pneumonia
+* Pneumothorax
+* Emphysema
+: Dull plus **reduced** fremitus means fluid outside the lung. Pneumonia is dull too, but fremitus rises.
+
+# screen | Screening and prevention
+> Screening questions are easy points. Learn the ages, the intervals and when to stop.
+## Three levels of prevention
+[sort] Which level?
+Primary: Vaccines | Seat belts | Nutrition teaching
+Secondary: Mammogram | Blood pressure check | PHQ-9 in a well patient
+Tertiary: Cardiac rehabilitation | Foot care in diabetes | Support group after stroke
+: Primary stops a disease before it starts. Secondary finds it early. Tertiary limits the harm once it is there.
+## Cancer
+| Cancer | Who | How often |
+| **Breast** | 40 to 74 | Mammogram every **2 years** (USPSTF) |
+| **Cervical** | 21 to 29 | Pap test every **3 years** |
+| **Cervical** | 30 to 65 | **HPV test every 5 years** (preferred), both tests every 5, or Pap alone every 3 |
+| **Colorectal** | 45 to 75 | Colonoscopy every 10 years, FIT every year, or stool DNA-FIT every 1 to 3 years |
+| **Lung** | 50 to 80 with **20 pack-years**, smoking now or quit within 15 years | Low-dose CT every year |
+| **Prostate** | 55 to 69 | Shared decision about PSA. Not at 70 or older |
+**Stop cervical screening** after 65 with adequate normal results, or after a total hysterectomy for a benign reason. In January 2026 HRSA added **self-collected HPV samples** for ages 30 to 65 at average risk. The American Cancer Society starts at 25.
+**Family history of colorectal cancer:** with a first-degree relative diagnosed before 60, start colonoscopy at **40, or 10 years before** the relative's age at diagnosis, whichever is first. Repeat every 5 years.
+!! A **positive stool test needs a colonoscopy**, and never just a repeat stool test.
+[widget:screener]
+## Heart, vessels and bones
+- **Abdominal aortic aneurysm:** one ultrasound in men 65 to 75 who have **ever smoked**
+- **Osteoporosis:** bone density in women **65 and older**, and earlier after menopause with risk factors
+- **Diabetes:** ages 35 to 70 with overweight or obesity (USPSTF). The ADA starts everyone at 35, and earlier with risk factors
+- **Statin for prevention (USPSTF):** 40 to 75 with a risk factor and a 10-year risk of 10% or more
+- **Aspirin for primary prevention:** do **not** start at 60 or older. At 40 to 59, decide case by case
+## Infection and mental health
+- **HIV:** at least once from 15 to 65. **Hepatitis C:** once from 18 to 79. **Hepatitis B:** once for every adult with the triple panel (CDC)
+- **Chlamydia and gonorrhea:** every year in sexually active women **24 and younger**, and older women at risk
+- **Depression:** adults, and ages 12 to 18. **Anxiety:** ages 8 to 18, and adults 64 and younger
+- **Partner violence:** women of reproductive age
+- **Tobacco, alcohol and drug use:** ask every adult
+! Grades: **A and B** mean offer it. **C** means decide with the patient. **D** means do not do it. **I** means not enough evidence.
+?q A 52-year-old quit smoking 10 years ago after one pack a day for 25 years. She feels well. Which test is due?
+= Low-dose chest CT every year
+* Chest X-ray every year
+* Sputum cytology once
+* No lung screening, because she has quit
+: She has 25 pack-years, is 50 to 80, and quit within 15 years. Chest X-ray does not lower deaths from lung cancer.
+
+# vaccines | Vaccines
+> Ages, spacing and true contraindications. Learn the schedule once and earn points in every age group.
+## Which schedule?
+In January 2026 the CDC issued a shorter childhood schedule. A federal court put it **on hold** in March 2026, and the CDC went back to showing its 2025 schedule. The American Academy of Pediatrics (AAP) and the American Academy of Family Physicians (AAFP) publish their own 2026 schedules. This site follows AAP and AAFP. Check the current version before you vaccinate, because this may change again.
+[widget:vaxplan]
+## Children
+| Age | Vaccines |
+| **Birth** | Hepatitis B, within 24 hours. RSV antibody in season if the mother was not vaccinated |
+| **2 months** | DTaP, polio, Hib, pneumococcal, rotavirus, hepatitis B |
+| **4 months** | DTaP, polio, Hib, pneumococcal, rotavirus |
+| **6 months** | DTaP, pneumococcal, polio, hepatitis B. Hib and rotavirus depend on the brand. Flu every year from now on |
+| **12 to 15 months** | **MMR, varicella**, hepatitis A, Hib, pneumococcal |
+| **15 to 18 months** | DTaP |
+| **4 to 6 years** | DTaP, polio, MMR, varicella |
+| **11 to 12 years** | **Tdap, HPV, MenACWY** |
+| **16 years** | MenACWY booster. MenB by shared decision |
+- **Rotavirus:** first dose before 15 weeks, last dose by 8 months.
+- **HPV:** two doses, 6 to 12 months apart, if started **before 15**. Three doses at 15 or older, or if immunocompromised. AAP starts at 9 to 12.
+- **Flu:** two doses, 4 weeks apart, the first season for children under 9.
+- **Preterm babies** are vaccinated by **birth age**, not corrected age. Delay the hepatitis B birth dose if under 2,000 g and the mother is negative.
+## Adults
+| Vaccine | Who |
+| **Tdap** | Once, then Td or Tdap every 10 years. **Every pregnancy at 27 to 36 weeks** |
+| **Zoster (recombinant)** | Everyone **50 and older**, 2 doses, 2 to 6 months apart. From 19 if immunocompromised |
+| **Pneumococcal** | Everyone **50 and older**, and 19 to 49 at risk. One dose of PCV20 or PCV21, or PCV15 then PPSV23 |
+| **RSV** | One dose at **75 and older**, and 50 to 74 at higher risk. In pregnancy at 32 to 36 weeks, September to January |
+| **Hepatitis B** | Everyone 19 to 59, and older with risk |
+| **HPV** | Through 26. Shared decision from 27 to 45 |
+| **Flu** | Every year. High-dose, adjuvanted or recombinant at 65 and older |
+## Real contraindications
+- **Severe allergy** to an earlier dose or a component
+- **Live vaccines** (MMR, varicella, nasal flu) in **pregnancy** or severe immune suppression
+- **Rotavirus** after intussusception or with severe combined immunodeficiency
+- **Pertussis vaccine** after encephalopathy within 7 days of a dose
+[sort] Can you give the vaccine today?
+Yes: MMR to a child with a mild cold | Flu vaccine to a person with egg allergy | DTaP to a baby whose thigh was sore last time
+No: MMR in pregnancy | Varicella on high-dose steroids | Rotavirus after intussusception
+: Mild illness, egg allergy and a sore arm are not reasons to wait.
+Two **live** vaccines go on the **same day or at least 28 days apart**. Never restart a series after a gap. Give the **Vaccine Information Statement** before each dose, and report serious reactions to **VAERS**.
+?q A 13-year-old got her first HPV dose 7 months ago. What does she need?
+= One more dose today, and then she is done
+* Two more doses, because the interval was too long
+* Restart the series from the first dose
+* A blood test for HPV antibodies
+: She started before 15, so two doses are enough. A long gap never means starting over.
+
+# labs | Tests and evidence
+> When does a test help? How sure is the study? Expect a few points here.
+## Sensitivity and specificity
+| | Disease | No disease |
+| **Test positive** | True positive (a) | False positive (b) |
+| **Test negative** | False negative (c) | True negative (d) |
+- **Sensitivity** = a / (a + c). How well it finds the sick. **SnNout:** a sensitive test, when negative, rules out.
+- **Specificity** = d / (b + d). How well it clears the well. **SpPin:** a specific test, when positive, rules in.
+- **Positive predictive value** = a / (a + b). It **rises when the disease is common**.
+- **Negative predictive value** = d / (c + d).
+[widget:testcalc]
+~ Screen with a sensitive test, then confirm with a specific one. That is why a positive HIV antigen/antibody test is followed by a differentiation test.
+## Does the treatment work?
+- **Absolute risk reduction (ARR)** = control risk minus treatment risk
+- **Number needed to treat (NNT)** = 1 / ARR, rounded **up**
+- **Relative risk** below 1 means less risk in the treated group
+- A **95% confidence interval** for a ratio that **crosses 1** is not statistically significant
+- **p below .05** means the result would be unlikely if there were no real difference. It does not say how large the effect is
+[widget:nnt]
+## Kinds of studies
+[widget:pyramid]
+[cards]
+Case-control :: Starts with the **outcome** and looks back at exposure. Good for rare diseases. Gives an odds ratio.
+Cohort :: Starts with the **exposure** and follows people forward. Gives relative risk.
+Cross-sectional :: One point in time. Gives prevalence. Cannot show cause.
+Randomized controlled trial :: Best single study to show that a treatment works.
+Qualitative study :: Interviews and themes. Answers what an experience is like.
+Systematic review :: Gathers every good study on one question. A meta-analysis combines the numbers.
+[sort] Which error?
+Type I (false alarm): Says that a useless drug works | A chance result with p of .04
+Type II (missed effect): Says that a useful drug does not work | The sample was too small to show a benefit
+: A larger sample raises **power** and lowers the risk of a type II error.
+**Reliable** means the tool gives the same answer each time. **Valid** means it measures what it should.
+## Using evidence
+[order] The evidence-based practice cycle
+Ask a clear question (PICOT)
+Search for the best evidence
+Appraise the evidence
+Combine it with your judgment and the patient's values
+Evaluate the result
+: PICOT is population, intervention, comparison, outcome and time.
+**Quality improvement** (plan, do, study, act) makes local care better. **Research** creates new knowledge for others and needs an institutional review board.
+?q Drug A lowers the 5-year risk of stroke from 8% to 6%. How many people must be treated for 5 years to prevent one stroke?
+= 50
+* 2
+* 25
+* 75
+: ARR is 2%, or .02. 1 divided by .02 is 50.
+
+# pharm | Prescribing safely
+> The FNP exam leans on drugs. Start with how they move, how they clash and who should never have them.
+## What the body does to a drug
+- **Absorption:** calcium, iron and antacids block **levothyroxine, tetracyclines and fluoroquinolones**. Space them by about 4 hours.
+- **Distribution:** low **albumin** leaves more free drug (phenytoin, warfarin).
+- **Metabolism:** mostly liver, by **CYP450** enzymes. **First pass** lowers the dose that reaches the blood from the gut.
+- **Excretion:** mostly kidney. Adjust the dose when **eGFR** falls.
+- **Half-life:** steady state takes about **4 to 5 half-lives**. So does washing a drug out.
+## CYP450 clashes
+[sort] Raises or lowers the level of other drugs?
+Inhibitor (level goes up): Clarithromycin | Fluconazole | Grapefruit juice | Ritonavir | Amiodarone
+Inducer (level goes down): Rifampin | Carbamazepine | Phenytoin | St. John's wort
+: An inhibitor blocks the enzyme, so the other drug builds up. An inducer makes more enzyme, so the other drug fails. Rifampin makes birth control pills fail.
+## Pairs to avoid
+| Pair | Danger |
+| **ACE inhibitor + spironolactone or trimethoprim** | High potassium |
+| **Simvastatin + clarithromycin** | Muscle breakdown |
+| **Nitrate + sildenafil** | Severe low blood pressure |
+| **SSRI + MAOI, linezolid or tramadol** | Serotonin syndrome |
+| **Warfarin + TMP-SMX or metronidazole** | Bleeding |
+| **Lithium + thiazide, ACE inhibitor or NSAID** | Lithium toxicity |
+| **Methotrexate + TMP-SMX** | Bone marrow failure |
+| **Opioid + benzodiazepine** | Breathing stops |
+| **ACE inhibitor + diuretic + NSAID** | Kidney injury ("triple whammy") |
+[widget:interact]
+## Genes and drugs
+- **HLA-B*57:01:** test before **abacavir**
+- **HLA-B*15:02:** test before **carbamazepine** in people with Asian ancestry
+- **HLA-B*58:01:** consider before **allopurinol** in people with Southeast Asian or African American ancestry
+- **CYP2C19** poor metabolizers get less benefit from **clopidogrel**
+- **CYP2D6** ultrarapid metabolizers can overdose on **codeine**
+## Special groups
+- **Children:** no **aspirin** with a viral illness (Reye syndrome). No **codeine or tramadol** under 12. No **over-the-counter cough and cold products** under 4 on the label. Dose by **weight in kilograms**.
+- **Pregnancy:** avoid ACE inhibitors, ARBs, warfarin, isotretinoin, methotrexate, valproate, tetracyclines, and NSAIDs from 20 weeks.
+- **Older adults:** start low, go slow, and check the **Beers Criteria**.
+## Controlled substances
+| Schedule | Examples | Refills |
+| **II** | Oxycodone, fentanyl, methylphenidate, amphetamine | **None** |
+| **III** | Buprenorphine, testosterone, codeine with acetaminophen | 5 in 6 months |
+| **IV** | Benzodiazepines, tramadol, zolpidem | 5 in 6 months |
+| **V** | Pregabalin, low-dose codeine cough syrup | As authorized |
+Check the **prescription drug monitoring program** first. Any prescriber with a standard DEA registration can prescribe **buprenorphine** for opioid use disorder. The old X-waiver ended in 2023.
+! A **boxed warning** is the strongest FDA warning. Know these: fluoroquinolones (tendon, nerve, aortic harm), antidepressants (suicidal thoughts up to age 24), long-acting beta agonists alone in asthma, thiazolidinediones (heart failure), depot medroxyprogesterone (bone loss).
+?q A man taking simvastatin has strep throat and a severe penicillin allergy. Which antibiotic is most likely to harm him?
+= Clarithromycin
+* Azithromycin
+* Clindamycin
+* Nitrofurantoin
+: Clarithromycin blocks CYP3A4, so simvastatin builds up and can break down muscle. Azithromycin has little effect on this enzyme.

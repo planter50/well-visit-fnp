@@ -1,0 +1,603 @@
+# exam | How the FNP-BC exam works
+> Facts from ANCC, checked in December 2026. Confirm the details at nursingworld.org before you apply.
+## At a glance
+| | |
+| **Questions** | 175: 150 count, and 25 are unscored test questions that you cannot spot |
+| **Time** | 3.5 hours |
+| **Passing** | Scaled score of **350** out of 500. You see only pass or fail |
+| **Question types** | Multiple choice, multiple response, drag and drop, and hot spot |
+| **2025 pass rate** | 82% |
+| **Fee** | $395. $295 for ANA members, $340 for AANP members, $290 for AANP student members |
+| **Good for** | 5 years |
+## What is on it
+This outline took effect on **October 30, 2026**.
+| Area | Questions | What it covers |
+| **Assessment** | 26 (17%) | History, exam, function, risk |
+| **Diagnosis** | 25 (17%) | Disease, tests, differential |
+| **Planning** | 29 (19%) | Prevention, guidelines, choosing drugs, research |
+| **Implementation** | 50 (33%) | Treatment, teaching, procedures, law, communication |
+| **Evaluation** | 20 (13%) | Results, side effects, ethics, outcomes |
+It spans 13 body systems, 12 drug groups and all ages from infancy to the frail elderly.
+## Who can take it
+- A current, active RN license
+- A master's, post-graduate certificate or DNP from an accredited **family nurse practitioner** program
+- At least **500 supervised clinical hours**
+- Three separate graduate courses: advanced pathophysiology, health assessment and pharmacology
+## After you apply
+You get a window to test. If you do not pass, you may retest after **60 days**, and at most **3 times in 12 months**.
+## ANCC or AANPCB?
+Both certify family nurse practitioners, and employers and states accept both. The ANCC exam (**FNP-BC**) has more on theory, research, law and the professional role. The AANPCB exam (**FNP-C**) is almost all clinical. This site covers the ANCC outline, and its clinical parts help with either.
+## A plan that works
+[order] Use this site in this order
+Take the first checkup to find your gaps
+Read each lesson and take its 10-question quiz
+Do daily mixed practice and flashcards
+Take a short exam every week or two
+Take two full exams in the last two weeks
+Rest the day before
+: Spread the work over 8 to 12 weeks if you can. Short daily sessions beat long weekends.
+## Answering tips
+- Read the **last line first**, and then the age and the vital signs.
+- Is the patient **unstable**? Then the answer is to call 911 or act now.
+- Ask yourself: do I need **more information**, or do I act?
+- Pick the **first** step, not every step.
+- Beware of "always" and "never," except in safety rules.
+- There is no penalty for a wrong answer. Never leave one blank.
+
+# drugs | Drug guide
+> The drugs that come up most, with the point that gets tested. For study only. Check a current drug reference before you prescribe.
+## Heart and vessels
+[drug] Lisinopril
+Class: ACE inhibitor
+Use: Hypertension, heart failure, kidney disease with albumin in the urine
+Watch: Dry cough, high potassium, creatinine rise of up to 30% is acceptable
+Avoid: Pregnancy, past angioedema, with an ARB or ARNI
+[drug] Losartan
+Class: ARB
+Use: As for ACE inhibitors, without the cough. Lowers uric acid
+Watch: Potassium, creatinine
+Avoid: Pregnancy
+[drug] Amlodipine
+Class: Dihydropyridine calcium channel blocker
+Use: Hypertension, angina, Raynaud phenomenon
+Watch: Ankle swelling that does not answer to diuretics
+Avoid: Severe aortic stenosis
+[drug] Chlorthalidone and hydrochlorothiazide
+Class: Thiazide-type diuretics
+Use: Hypertension. Good for bone and calcium stones
+Watch: Low sodium and potassium, high uric acid, glucose and calcium
+Avoid: Lithium
+[drug] Metoprolol and carvedilol
+Class: Beta blockers
+Use: Heart failure (metoprolol **succinate**, carvedilol), rate control, angina, after a heart attack
+Watch: Slow pulse, tiredness, hidden signs of low sugar
+Avoid: Sudden stop, heart block, severe asthma
+[drug] Spironolactone
+Class: Mineralocorticoid antagonist
+Use: Heart failure, resistant hypertension, acne
+Watch: **Potassium**, breast growth in men
+Avoid: Potassium over 5.0, eGFR under 30, pregnancy
+[drug] Sacubitril-valsartan
+Class: ARNI
+Use: Heart failure
+Watch: Low pressure, potassium
+Avoid: Within 36 hours of an ACE inhibitor, past angioedema, pregnancy
+[drug] Atorvastatin and rosuvastatin
+Class: Statins
+Use: Lower LDL and prevent heart attack and stroke
+Watch: Muscle pain, ALT
+Avoid: Active liver disease, gemfibrozil
+[drug] Apixaban
+Class: Factor Xa inhibitor
+Use: Atrial fibrillation, clots
+Watch: Bleeding, kidney function, age and weight for the dose
+Avoid: Mechanical valves
+[drug] Warfarin
+Class: Vitamin K antagonist
+Use: Mechanical valves, mitral stenosis
+Watch: **INR 2 to 3** for most. Many interactions
+Avoid: Pregnancy
+[drug] Nitroglycerin
+Class: Nitrate
+Use: Angina. One dose under the tongue, and call 911 if there is no relief in 5 minutes
+Watch: Headache, low pressure
+Avoid: Sildenafil and similar drugs
+## Lungs and allergy
+[drug] Budesonide-formoterol
+Class: Inhaled steroid with a fast, long-acting beta agonist
+Use: Asthma, as reliever and as daily treatment. COPD
+Watch: Rinse the mouth
+Avoid: Going over the daily limit on the label
+[drug] Albuterol
+Class: Short-acting beta agonist
+Use: Fast relief
+Watch: Tremor, fast pulse, low potassium. Use on more than 2 days a week means poor control
+Avoid: As the only asthma drug
+[drug] Tiotropium
+Class: LAMA
+Use: COPD, and add-on in asthma
+Watch: Dry mouth, urinary retention
+Avoid: Care with narrow-angle glaucoma
+[drug] Montelukast
+Class: Leukotriene blocker
+Use: Asthma add-on, allergic rhinitis when others fail
+Watch: **Boxed warning:** mood, sleep, suicidal thoughts
+Avoid: Past psychiatric reaction to it
+[drug] Epinephrine
+Class: Alpha and beta agonist
+Use: Anaphylaxis, 0.01 mg/kg in the outer thigh
+Watch: Fast pulse, tremor. Repeat every 5 to 15 minutes
+Avoid: No absolute contraindication in anaphylaxis
+## Infection
+[drug] Amoxicillin
+Class: Penicillin
+Use: Ear infection, strep, sinusitis, pneumonia, early Lyme disease in children
+Watch: Rash with mono
+Avoid: Severe penicillin allergy
+[drug] Amoxicillin-clavulanate
+Class: Penicillin with a beta-lactamase inhibitor
+Use: Bites, sinusitis, resistant ear infection, diverticulitis
+Watch: Diarrhea
+Avoid: Past liver injury from it
+[drug] Azithromycin
+Class: Macrolide
+Use: Pertussis, atypical pneumonia, chlamydia in pregnancy
+Watch: Long QT
+Avoid: As the only drug for pneumonia in most areas
+[drug] Doxycycline
+Class: Tetracycline
+Use: Chlamydia, Lyme disease, spotted fever at any age, MRSA, acne
+Watch: Sunburn, sore esophagus. Take with water and stay upright
+Avoid: Pregnancy, long courses under age 8, with isotretinoin
+[drug] Nitrofurantoin
+Class: Urinary antibiotic
+Use: Cystitis, 5 days
+Watch: Lung and nerve harm with long use
+Avoid: CrCl under 30, pyelonephritis, late pregnancy
+[drug] Trimethoprim-sulfamethoxazole
+Class: Folate blocker
+Use: Cystitis, MRSA, *Pneumocystis*
+Watch: **High potassium**, rash, high INR with warfarin
+Avoid: Sulfa allergy, late pregnancy, methotrexate
+[drug] Ciprofloxacin and levofloxacin
+Class: Fluoroquinolones
+Use: Pyelonephritis, prostatitis. Levofloxacin for pneumonia
+Watch: **Boxed warning:** tendon, nerve and brain effects. Long QT, low sugar, aortic tears
+Avoid: Myasthenia gravis, simple infections with another choice
+[drug] Metronidazole
+Class: Nitroimidazole
+Use: Bacterial vaginosis, trichomonas, *C. difficile* when others cannot be used
+Watch: Metal taste. Raises INR
+Avoid: The CDC no longer asks people to avoid alcohol
+## Diabetes and thyroid
+[drug] Metformin
+Class: Biguanide
+Use: Type 2 diabetes, prediabetes, PCOS
+Watch: Diarrhea, low B12
+Avoid: eGFR under 30
+[drug] Empagliflozin and dapagliflozin
+Class: SGLT2 inhibitors
+Use: Diabetes, heart failure, kidney disease
+Watch: Yeast infections, ketoacidosis with near-normal glucose
+Avoid: Type 1 diabetes, 3 days before surgery
+[drug] Semaglutide and tirzepatide
+Class: GLP-1, and GIP with GLP-1, receptor agonists
+Use: Diabetes, weight, heart, liver
+Watch: Nausea, gallstones, pancreatitis, retinopathy
+Avoid: Medullary thyroid cancer, MEN2, pregnancy
+[drug] Glipizide
+Class: Sulfonylurea
+Use: Type 2 diabetes at low cost
+Watch: **Low sugar**, weight gain
+Avoid: Skipped meals, frailty
+[drug] Levothyroxine
+Class: Thyroid hormone
+Use: Hypothyroidism
+Watch: TSH in 6 to 8 weeks. Empty stomach, 4 hours from calcium and iron
+Avoid: Full starting dose in older adults or heart disease
+[drug] Methimazole
+Class: Antithyroid
+Use: Graves disease
+Watch: **Fever or sore throat: white cell count now.** Liver
+Avoid: First trimester
+## Pain, joints and bone
+[drug] Ibuprofen and naproxen
+Class: NSAIDs
+Use: Pain, inflammation, cramps
+Watch: Stomach bleeding, kidneys, pressure
+Avoid: Kidney disease, heart failure, pregnancy from 20 weeks, warfarin
+[drug] Acetaminophen
+Class: Analgesic
+Use: Pain and fever at any age
+Watch: Hidden doses in cold medicine
+Avoid: Over 4 g a day, or 2 g with cirrhosis
+[drug] Allopurinol
+Class: Xanthine oxidase inhibitor
+Use: Prevent gout
+Watch: Rash. Start at 100 mg or less. Goal uric acid under 6
+Avoid: HLA-B*58:01, azathioprine
+[drug] Methotrexate
+Class: Antirheumatic
+Use: Rheumatoid arthritis, psoriasis
+Watch: **Weekly dose only.** CBC, liver, kidneys. Give folic acid
+Avoid: Pregnancy, alcohol, TMP-SMX
+[drug] Alendronate
+Class: Bisphosphonate
+Use: Osteoporosis
+Watch: Take with water, upright 30 minutes. Jaw and thigh bone problems are rare
+Avoid: Esophageal disease, CrCl under 35, low calcium
+## Brain and mind
+[drug] Sertraline and escitalopram
+Class: SSRIs
+Use: Depression, anxiety. Sertraline in pregnancy and breastfeeding
+Watch: Suicidal thoughts up to age 24, low sodium, bleeding with NSAIDs
+Avoid: MAOIs, untreated bipolar disorder
+[drug] Bupropion
+Class: Dopamine and norepinephrine reuptake inhibitor
+Use: Depression, smoking
+Watch: Poor sleep, higher pressure
+Avoid: **Seizures, eating disorders**
+[drug] Duloxetine
+Class: SNRI
+Use: Depression, nerve pain, back pain, fibromyalgia
+Watch: Blood pressure, nausea
+Avoid: Heavy alcohol use, liver disease
+[drug] Lithium
+Class: Mood stabilizer
+Use: Bipolar disorder
+Watch: Level 0.6 to 1.2, TSH, creatinine, calcium
+Avoid: Thiazides, ACE inhibitors, NSAIDs, dehydration
+[drug] Methylphenidate and amphetamine
+Class: Stimulants, schedule II
+Use: ADHD
+Watch: Growth, appetite, pressure, sleep
+Avoid: Serious heart disease, MAOIs
+[drug] Sumatriptan
+Class: Triptan
+Use: Migraine attack, cluster headache
+Watch: Chest tightness, overuse
+Avoid: Coronary disease, stroke, uncontrolled hypertension
+[drug] Buprenorphine-naloxone
+Class: Partial opioid agonist, schedule III
+Use: Opioid use disorder
+Watch: Start in clear withdrawal
+Avoid: Starting too soon after fentanyl or methadone
+
+# screening | Screening and vaccine tables
+> One page to print and learn.
+## Screening in adults (USPSTF unless noted)
+| What | Who | How |
+| **Breast cancer** | Women 40 to 74 | Mammogram every 2 years |
+| **Cervical cancer** | 21 to 65 | Pap every 3 years at 21 to 29. HPV every 5 at 30 to 65 (preferred) |
+| **Colorectal cancer** | 45 to 75 | FIT yearly, stool DNA-FIT every 1 to 3 years, colonoscopy every 10 |
+| **Lung cancer** | 50 to 80, 20 pack-years, smoked within 15 years | CT every year |
+| **Prostate cancer** | 55 to 69 | Shared decision |
+| **Aortic aneurysm** | Men 65 to 75 who ever smoked | Ultrasound once |
+| **Osteoporosis** | Women 65 and older | Bone density |
+| **Diabetes** | 35 to 70 with overweight. ADA: everyone from 35 | A1C or glucose every 3 years |
+| **Lipids** | From 19 (ACC/AHA 2026) | Every 5 years |
+| **Hepatitis B** | All adults once (CDC) | Triple panel |
+| **Hepatitis C** | 18 to 79 once | Antibody, then RNA |
+| **HIV** | 15 to 65 once | Antigen/antibody |
+| **Chlamydia, gonorrhea** | Sexually active women 24 and younger | Yearly |
+| **Depression, anxiety** | Adults. Anxiety to age 64 | PHQ, GAD-7 |
+## Screening in children
+| What | When |
+| **Newborn blood spot, hearing, heart** | Before going home |
+| **Development** | 9, 18, 30 months |
+| **Autism** | 18 and 24 months |
+| **Anemia** | 12 months |
+| **Lead** | 12 and 24 months by risk and state |
+| **Blood pressure** | Yearly from 3 |
+| **Vision** | 3 to 5 at least once |
+| **Lipids** | 9 to 11, and 17 to 21 |
+| **Depression** | Yearly from 12 |
+| **Scoliosis** | Selective. USPSTF grade I |
+## Vaccines by age (AAP and AAFP, 2026)
+[widget:vaxplan]
+The lesson on vaccines covers contraindications and the state of the CDC schedule.
+
+# cutoffs | Numbers to know
+> The cutoffs that decide the answer.
+## Heart and metabolism
+| Number | Meaning |
+| **130/80** | Stage 1 hypertension, and the treatment goal |
+| **140/90** | Stage 2. Two drugs |
+| **180/120 with symptoms** | Emergency |
+| **PREVENT 7.5%** | Treat stage 1 now |
+| **LDL 190** | High-intensity statin with no score |
+| **LDL under 100, 70, 55** | Goals by risk |
+| **A1C 5.7 and 6.5%** | Prediabetes and diabetes |
+| **Fasting glucose 100 and 126** | Prediabetes and diabetes |
+| **Glucose under 70, under 54** | Low, and seriously low |
+| **ABI 0.90** | Artery disease at or below |
+| **BMI 25, 30, 35, 40** | Overweight and obesity classes |
+## Labs (adult, typical)
+| Test | Range |
+| **Hemoglobin** | Women 12 to 16, men 14 to 18 g/dL |
+| **MCV** | 80 to 100 fL |
+| **Platelets** | 150,000 to 400,000 |
+| **White cells** | 4,500 to 11,000 |
+| **Sodium** | 135 to 145 |
+| **Potassium** | 3.5 to 5.0 |
+| **Creatinine** | 0.6 to 1.2 mg/dL |
+| **Calcium** | 8.5 to 10.5 mg/dL |
+| **TSH** | 0.4 to 4.5 |
+| **Ferritin** | Under 30 means low iron stores |
+| **INR on warfarin** | 2 to 3 for most |
+## Kidney and lung
+| Number | Meaning |
+| **eGFR under 60 for 3 months** | Kidney disease |
+| **eGFR under 30** | Refer. Stop metformin |
+| **Albumin ratio 30 and 300** | High, and very high |
+| **FEV1/FVC 0.70** | COPD if lower after a bronchodilator |
+| **SpO2 88%** | Long-term oxygen at or below, at rest |
+| **TB skin test 5, 10, 15 mm** | High, medium and no risk |
+## Children and pregnancy
+| Number | Meaning |
+| **38 C under 60 days** | Same-day hospital-level workup |
+| **2.2** | Pounds in a kilogram |
+| **90 mg/kg/day** | High-dose amoxicillin |
+| **12, 20, 36 weeks** | Fundus at the pubic bone, navel, ribs |
+| **140/90 after 20 weeks** | Preeclampsia range |
+## Vital signs
+[widget:vitals]
+
+# scores | Clinical scores and calculators
+> Work through each one with a practice patient.
+## Heart and clots
+[widget:chads]
+[widget:wellsdvt]
+## Infection
+[widget:centor]
+[widget:curb]
+## Mind
+[widget:phq]
+[widget:auditc]
+## Body
+[widget:bmi]
+[widget:crcl]
+[widget:tscore]
+[widget:edd]
+
+# redflags | Emergencies not to miss
+> If you see one of these in a question, the answer is almost never "recheck in two weeks."
+## Head and neck
+[cards]
+Worst headache of a life :: Subarachnoid hemorrhage
+Over 50, new headache, jaw pain :: Giant cell arteritis. Steroids now
+Severe eye pain, halos, vomiting :: Acute angle-closure glaucoma
+Curtain over the vision :: Retinal detachment
+Drooling, stridor, leaning forward :: Epiglottitis. Do not look in the throat
+Sudden hearing loss in one ear :: Steroids within 2 weeks
+## Chest
+[cards]
+Tearing pain to the back, unequal arm pressures :: Aortic dissection
+Sudden breathlessness after surgery or a long trip :: Pulmonary embolism
+Quiet chest in asthma :: Respiratory failure is near
+Fainting during exercise :: Hypertrophic cardiomyopathy or a rhythm problem
+## Belly and pelvis
+[cards]
+Late period, one-sided pain :: Ectopic pregnancy
+Sudden testicular pain :: Torsion. 6 hours
+Pain out of proportion :: Ischemic bowel
+Green vomit in a newborn :: Volvulus
+Pulsing mass and back pain :: Ruptured aneurysm
+## Limbs and skin
+[cards]
+Cold, pale limb without a pulse :: Acute limb ischemia
+Pain with passive stretch in a tense limb :: Compartment syndrome
+Purple rash that does not fade, with fever :: Meningococcemia
+Pain far worse than the skin looks :: Necrotizing fasciitis
+Fever and a rash from the wrists and ankles :: Rocky Mountain spotted fever
+## Whole body
+[cards]
+Saddle numbness, cannot pass urine :: Cauda equina syndrome
+Fever with no spleen or with sickle cell disease :: Sepsis
+Vomiting on long-term steroids with low pressure :: Adrenal crisis
+Rapid confusion in an older adult :: Delirium
+Fever in a baby under 60 days :: Serious bacterial infection
+
+# steps | Procedures step by step
+> Tick the steps as you go, or hide them and recall. "Critical" steps are the ones that cause harm when missed.
+## In the clinic
+[checklist] Punch biopsy
+* Check allergies, blood thinners and consent
+Mark the spot and clean the skin
+* Numb with lidocaine and test
+Stretch the skin **across** the lines of tension
+Turn the punch in one direction to the fat
+Lift gently with a needle and cut the base
+* Put the sample in formalin and label it with two identifiers
+Close with one or two stitches if 4 mm or larger
+Teach wound care and how results will come
+[checklist] Drain an abscess
+* Check for a large vessel, and for a spot on the face or near the anus that needs a surgeon
+Clean and numb around the edge
+* Cut along the length, deep enough to open the cavity
+Break up pockets with a clamp and rinse
+Send a culture if you will give an antibiotic
+Pack only a large cavity, and lightly
+* See again in 24 to 48 hours
+[checklist] Splint an injured limb
+* Check pulse, movement and feeling **before**
+Pad well, more over bone
+Hold the joint in the right position
+* Splint the joints above and below when needed
+Wrap snugly, not tightly
+* Check pulse, movement and feeling **after**
+Teach about swelling, numbness and pain that grows
+[checklist] Pap test
+Empty bladder, privacy, and a chaperone if wanted
+Warm the speculum and use a little water or gel
+* See the whole cervix
+Turn the broom five times, or use spatula and then brush
+Rinse in the liquid vial at once
+* Label with name, date of birth and last period
+[checklist] Inject epinephrine
+* Outer middle thigh, through clothing if needed
+* Hold for 3 seconds (check the brand)
+* Call 911
+Note the time
+Lay the person flat with legs up
+* Repeat in 5 to 15 minutes if not better
+## With people
+[checklist] Get informed consent
+* Decide if the patient has capacity
+Explain the problem and the treatment in plain words
+* Give risks, benefits, other options and what happens with no treatment
+Use an interpreter if needed
+* Check with teach-back
+Answer questions, with no pressure
+* Record it
+[checklist] Close a telehealth visit well
+* Confirm who and **where** the patient is, and a call-back number
+Consent to a video visit
+Check that others are not listening
+* Say what needs an in-person visit
+Send the plan in writing
+Record that it was a video visit
+
+# mnemonics | Memory aids
+> Short hooks for long lists.
+## History and mind
+[cards]
+OLDCARTS :: Onset, location, duration, character, aggravating, relieving, timing, severity
+HEEADSSS :: Home, education, eating, activities, drugs, sexuality, suicide, safety
+SIGECAPS :: Sleep, interest, guilt, energy, concentration, appetite, psychomotor, suicide
+CAGE :: Cut down, annoyed, guilty, eye-opener
+SNOOP :: Systemic, neurologic, onset, older, pattern and position
+## Body
+[cards]
+MR PASS, MVP :: Systolic murmurs: Mitral Regurgitation, Physiologic, Aortic Stenosis, Systolic. And Mitral Valve Prolapse
+ARMS :: Diastolic murmurs: Aortic Regurgitation, Mitral Stenosis
+BE FAST :: Balance, eyes, face, arm, speech, time
+TRAP :: Parkinson: tremor, rigidity, akinesia, postural instability
+CRAB :: Myeloma: calcium, renal, anemia, bone
+ABCDE :: Melanoma: asymmetry, border, color, diameter, evolving
+Six Ps :: Limb ischemia: pain, pallor, pulseless, paresthesia, paralysis, poikilothermia
+ACHES :: Danger signs on estrogen: abdominal pain, chest pain, headache, eyes, severe leg pain
+## Tests and talking
+[cards]
+SnNout and SpPin :: Sensitive, negative, rules out. Specific, positive, rules in
+OARS :: Open questions, affirm, reflect, summarize
+SPIKES :: Setting, perception, invitation, knowledge, emotions, strategy
+LACE :: Licensure, accreditation, certification, education
+SBAR :: Situation, background, assessment, recommendation
+
+# start | New to primary care? Start here
+> A ten-minute warm-up for nurses who come from the hospital, and for friends who want to follow along.
+## What an FNP does
+A family nurse practitioner sees people of **every age**, finds out what is wrong, orders and reads tests, prescribes and follows up. In the hospital you carry out a plan. Here, you write it.
+## One visit, five steps
+[order] The exam areas in the order of a visit
+Assessment: history and exam
+Diagnosis: what is it, and what else could it be
+Planning: goals, guidelines and choices
+Implementation: treat, teach and refer
+Evaluation: did it work
+: The ANCC outline is built on these five steps. About a third of the questions are on implementation.
+## Words you will see
+| Word | Means |
+| **First-line** | The treatment to try first for most people |
+| **Gold standard** | The most accurate test, not always the first |
+| **Red flag** | A sign that something dangerous may be going on |
+| **Differential** | The list of possible causes |
+| **Contraindicated** | Do not use it |
+| **Empiric** | Treat before the test result comes back |
+| **Titrate** | Change the dose step by step |
+## Three habits
+- **Is this person stable?** Always the first question.
+- **What is the worst thing it could be?** Rule that out.
+- **What would I do today?** Not next month.
+## Where to begin
+Start with lesson 1.1 if this is new. If you are close to your test date, take the first checkup from the home page and let your growth chart choose.
+
+# glossary | Glossary
+> Plain meanings for terms that turn up in stems.
+## Terms
+[glossary]
+ABI :: Ankle-brachial index. Ankle pressure divided by arm pressure.
+Adjuvanted :: Has an ingredient that makes a vaccine work more strongly.
+ANA :: Antinuclear antibody. A sensitive but not specific test for lupus.
+Anticholinergic :: Blocks acetylcholine. Dry mouth, constipation, retention, confusion.
+ARNI :: Angiotensin receptor and neprilysin inhibitor, such as sacubitril-valsartan.
+Beers Criteria :: List of drugs that are risky in older adults.
+BNP :: Hormone from a stretched heart. High in heart failure.
+Boxed warning :: The strongest warning on an FDA label.
+Capacity :: Ability to make one decision at one time. Judged by a clinician.
+CBT :: Cognitive behavioral therapy.
+CVA tenderness :: Pain when you tap over the kidney at the back.
+DASH :: A diet with fruit, vegetables, whole grains, low-fat dairy and less salt.
+Dermatome :: The area of skin served by one nerve root.
+DOAC :: Direct oral anticoagulant, such as apixaban.
+eGFR :: Estimated filtering rate of the kidneys.
+Expedited partner therapy :: Medicine for a sex partner without an exam.
+FIB-4 :: Score from age, AST, ALT and platelets that finds liver scarring.
+FIT :: Stool test for hidden blood.
+FRAX :: Tool for the 10-year risk of fracture.
+Fremitus :: Vibration that you feel on the chest as the patient speaks.
+GINA and GOLD :: World guideline groups for asthma and for COPD.
+hrHPV :: High-risk human papillomavirus.
+ICS, LABA, LAMA, SABA :: Inhaled steroid, long-acting beta agonist, long-acting muscarinic antagonist, short-acting beta agonist.
+IGRA :: Blood test for tuberculosis. Not affected by the BCG vaccine.
+Incident to :: Medicare billing under a physician who began the plan.
+KOH :: Potassium hydroxide. Clears skin cells so that fungi show.
+LARC :: Long-acting reversible contraception: IUDs and implants.
+MART :: One ICS-formoterol inhaler for daily use and relief.
+MASLD, MASH :: Fatty liver disease, and fatty liver with inflammation.
+MEC :: CDC medical eligibility criteria for birth control. 1 is safe and 4 is never.
+NNT :: Number needed to treat to help one person.
+Orthostatic :: On standing.
+PCSK9 inhibitor :: Injected drug that lowers LDL by about half or more.
+PDMP :: Prescription drug monitoring program.
+PREVENT :: Heart risk calculator from the American Heart Association.
+PrEP and PEP :: HIV prevention before and after exposure.
+RDW :: How much red cells vary in size.
+Scope of practice :: What the law lets you do.
+Shared decision making :: You bring the evidence, the patient brings the values, and you decide together.
+Titer :: Amount of antibody, written as a dilution such as 1:32.
+UACR :: Urine albumin-to-creatinine ratio.
+VAERS :: National system for reporting problems after vaccines.
+
+# resources | Sources and free resources
+> Where the facts come from, and where to go deeper. Links open the source site.
+## From ANCC
+[links]
+FNP-BC certification page :: https://www.nursingworld.org/our-certifications/family-nurse-practitioner/ :: Rules, fees and how to apply
+Test content outline, October 2026 :: https://www.nursingworld.org/globalassets/study-aids/family-nurse-practitioner-tco_04062026.pdf :: What the exam covers
+Reference list :: https://www.nursingworld.org/globalassets/study-aids/fnp-ref-list-2026.pdf :: The books behind the questions
+## Prevention
+[links]
+USPSTF A and B recommendations :: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations :: Screening and counseling
+AAFP immunization schedules :: https://www.aafp.org/clinical-insights/immunizations-and-vaccines/immunizations-schedules-resources/adult-immunization-schedules :: Adults, 2026
+HRSA cervical screening update :: https://www.hrsa.gov/sites/default/files/hrsa/about/cervical-cancer-screening-update.pdf :: January 2026, with self-collected samples
+AAP on its 2026 schedule :: https://publications.aap.org/aapnews/news/34141/AAP-s-2026-immunization-schedule-keeps-routine :: Children and teens
+## Heart, lungs and diabetes
+[links]
+2025 high blood pressure guideline :: https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline :: AHA and ACC
+2026 dyslipidemia guideline :: https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-Updated-Guideline-For-Managing-Lipids-Cholesterol :: ACC summary
+ADA Standards of Care 2026 :: https://pmc.ncbi.nlm.nih.gov/articles/PMC12690167 :: Summary of changes. A new edition comes out each winter
+GINA summary guide 2026 :: https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf :: Asthma
+GOLD 2026 changes :: https://www.pharmacy.umn.edu/optimizing-copd-care-updates-2026-gold-report :: COPD groups explained
+## Infection
+[links]
+CDC STI treatment update for gonorrhea :: https://www.cdc.gov/mmwr/volumes/69/wr/mm6950a6.htm :: Ceftriaxone dose
+AAFP summary of the CDC STI guideline :: https://www.aafp.org/pubs/afp/issues/2022/0500/p514.html :: Testing and treatment
+CDC on lenacapavir for HIV prevention :: https://www.cdc.gov/mmwr/volumes/74/wr/mm7435a1.htm :: Twice-yearly PrEP
+ATS pneumonia guideline 2025 :: https://academic.oup.com/ajrccm/article/212/1/24/8435770 :: Shorter treatment
+AHRQ urinary infection guide :: https://www.ahrq.gov/sites/default/files/wysiwyg/antibiotic-use/telemedicine/urinary-tract-infections-clinician-guide.pdf :: First-line drugs
+ACG H. pylori guideline :: https://pubmed.ncbi.nlm.nih.gov/39626064/ :: Bismuth quadruple therapy
+## Older adults and women's health
+[links]
+AGS Beers Criteria 2023 :: https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568 :: Drugs to avoid
+FDA on menopausal hormone labels :: https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products :: What changed in 2026
+## Books on the ANCC list
+- *Bates' Guide to Physical Examination and History Taking*
+- *Primary Care: The Art and Science of Advanced Practice Nursing* (Dunphy)
+- *Burns' Pediatric Primary Care*
+- *Pharmacotherapeutics for Advanced Practice Nurse Prescribers* (Woo and Wright)
+- *Current Medical Diagnosis and Treatment*
+- *Nurse Practitioner's Business Practice and Legal Guide* (Buppert)
+## About this site
+All questions are written for this site. None come from the real exam. Guidelines change, so check the source before you rely on a number. If you find a mistake, use "Report a mistake" at the bottom of any page.

@@ -1,0 +1,490 @@
+@htn
+dx2 Office readings average 146/92. Home readings average 122/76 over 2 weeks. What is this?
+= White-coat hypertension
+- Masked hypertension
+- Stage 2 hypertension
+- Secondary hypertension
+: High only in the clinic. Keep watching, because it can turn into true hypertension.
+
+im2 A Black man of 52 has stage 2 hypertension and no other conditions. Which start is best?
+= Amlodipine with chlorthalidone
+- Lisinopril alone
+- Metoprolol alone
+- Losartan with lisinopril
+: Stage 2 needs two drugs. Thiazides and calcium channel blockers work well here. Never pair an ACE inhibitor with an ARB.
+
+im2 Which first drug fits best for a person with diabetes, 138/86 and a urine albumin ratio of 180?
+= Lisinopril
+- Amlodipine
+- Hydrochlorothiazide
+- Metoprolol
+: An ACE inhibitor or ARB slows kidney damage when albumin is in the urine.
+
+ev2 Two weeks after starting lisinopril, creatinine goes from 1.0 to 1.2 and potassium is 4.6. What do you do?
+= Continue the same dose
+- Stop lisinopril and never restart it
+- Add potassium tablets
+- Order a renal biopsy
+: A rise of up to 30% is expected. Stop for a larger rise or high potassium.
+
+ev2 A patient on lisinopril has a dry, nagging cough. What is the best change?
+= Switch to losartan
+- Add a cough syrup with codeine
+- Switch to enalapril
+- Order a chest CT
+: The cough is a class effect of ACE inhibitors. ARBs rarely cause it.
+
+im3 A woman on lisinopril has sudden swelling of the lips and tongue. After emergency care, what is the long-term plan?
+= Never take an ACE inhibitor again
+- Restart at half the dose in a week
+- Switch to sacubitril-valsartan
+- Switch to captopril
+: Angioedema is a lifelong contraindication to ACE inhibitors and to sacubitril.
+
+dx3 A 38-year-old on three drugs, including a diuretic, still averages 158/98. Potassium is 3.1. Which test is next?
+= Aldosterone to renin ratio
+- Urine metanephrines
+- TSH and free T4
+- 24-hour urine cortisol
+: Resistant hypertension with low potassium suggests primary aldosteronism.
+
+dx3 A 28-year-old has spells of pounding headache, sweating and a racing heart, with a pressure of 210/120 in one of them. What is most likely?
+= Pheochromocytoma
+- Panic disorder
+- Renal artery stenosis
+- Hyperthyroidism
+: Check plasma free or urine metanephrines. Do not give a beta blocker alone.
+
+im2 A patient without symptoms has a pressure of 188/114 after running out of pills a week ago. What is best?
+= Restart his medicines and see him within days
+- Call 911 for an IV drip
+- Give sublingual nifedipine until it is under 140/90
+- Wait a month and recheck
+: No organ damage means no emergency. A fast drop can cause a stroke.
+
+pl2 Which lifestyle change usually lowers blood pressure the most?
+= The DASH diet with less sodium
+- A daily multivitamin
+- Less caffeine
+- More sleep on weekends
+: DASH can lower systolic pressure by about 11 mm Hg in people with hypertension.
+
+pl2 Which drug is safe for chronic hypertension in pregnancy?
+= Labetalol
+- Losartan
+- Lisinopril
+- Aliskiren
+: Drugs that block the renin system harm the fetal kidney. Nifedipine ER and methyldopa are other choices.
+
+as2 Choose the TWO things that make a blood pressure read falsely high.
+= Talking during the reading
+= A full bladder
+- An arm held above heart level
+- A cuff that is too large
+- Five minutes of rest first
+: A raised arm and a large cuff read low.
+
+ev2 A 70-year-old on chlorthalidone feels weak. Sodium is 126. What is the most likely cause?
+= The thiazide
+- Too much salt in the diet
+- Too little water
+- Normal aging
+: Thiazides can cause low sodium, above all in older women. Stop it and recheck.
+
+@lipid
+im2 A 45-year-old has an LDL of 212 and no other risks. What do you do first?
+= Start a high-intensity statin
+- Calculate a 10-year risk score
+- Try diet alone for 1 year
+- Order a coronary calcium scan
+: At 190 or more, treat without a score. Check for familial hypercholesterolemia and test relatives.
+
+im2 A 55-year-old with type 2 diabetes and no heart disease has an LDL of 104. What do you recommend?
+= At least a moderate-intensity statin
+- No drug, because the LDL is already near normal
+- Fenofibrate
+- Ezetimibe alone
+: Adults of 40 to 75 with diabetes benefit from a statin.
+
+ev2 A patient on rosuvastatin has severe thigh pain and dark urine. What is the first step?
+= Stop the statin and check creatine kinase
+- Lower the dose by half and recheck in a month
+- Add coenzyme Q10
+- Switch to simvastatin today
+: Dark urine suggests rhabdomyolysis. Check creatinine and potassium too.
+
+ev1 How soon do you repeat lipids after starting a statin?
+= 4 to 12 weeks
+- 1 week
+- 6 months
+- 2 years
+: The full effect shows within weeks, and it also tells you about adherence.
+
+im3 Triglycerides are 1,150 and LDL cannot be measured. The patient drinks daily and has diabetes. What is the first goal?
+= Prevent pancreatitis
+- Lower LDL to under 55
+- Raise HDL over 60
+- Lose 20% of body weight
+: At 500 and above, and most of all at 1,000, lower triglycerides quickly with diet, no alcohol, better glucose and a fibrate or omega-3.
+
+im2 Which statin and dose counts as high intensity?
+= Atorvastatin 40 mg
+- Simvastatin 40 mg
+- Pravastatin 80 mg
+- Rosuvastatin 5 mg
+: High intensity lowers LDL by 50% or more: atorvastatin 40 to 80, rosuvastatin 20 to 40.
+
+pl2 Which test should every adult have once, by the 2026 lipid guideline?
+= Lipoprotein(a)
+- Coronary calcium
+- Homocysteine
+- Apolipoprotein E type
+: It is inherited and changes little over life. High levels add risk.
+
+pl3 A 58-year-old at intermediate risk is not sure about a statin. A coronary calcium score is 0. She does not smoke or have diabetes. What is reasonable?
+= Hold the statin and repeat the scan in 3 to 7 years
+- Start a high-intensity statin now and recheck in a year
+- Never measure her lipids again
+- Order a cardiac catheterization
+: A score of 0 means low short-term risk. Smoking, diabetes or strong family history would change this.
+
+dx2 A 50-year-old's LDL has jumped from 118 to 196 in a year, and she is tired and constipated. What do you check?
+= TSH
+- Ferritin
+- Cortisol
+- Creatine kinase
+: Hypothyroidism raises LDL. Treat the thyroid first.
+
+im2 Which drug should NOT be combined with a statin when you can avoid it?
+= Gemfibrozil
+- Ezetimibe
+- Alirocumab
+- Bempedoic acid with atorvastatin
+: Gemfibrozil raises statin levels and the risk of muscle breakdown. Fenofibrate is safer.
+
+pl2 At what age should children have their first routine cholesterol test?
+= 9 to 11 years
+- 2 years
+- 5 years
+- 16 years
+: Test from age 2 only with early heart disease or high cholesterol in the family.
+
+@cad
+im1 A 61-year-old in your clinic has crushing chest pressure and sweating. After calling 911, which drug do you give?
+= Aspirin to chew
+- Ibuprofen by mouth
+- An antacid
+- Metoprolol by mouth
+: 162 to 325 mg, chewed for speed. Get an ECG within 10 minutes.
+
+dx2 Which chest pain is most likely to be angina?
+= Pressure when climbing stairs that eases with rest
+- Sharp pain on breathing in, a week after a bad cold
+- Tenderness at the third rib
+- Burning after a large meal
+: Effort brings it on, and rest takes it away.
+
+dx3 A 72-year-old woman with diabetes has new fatigue, nausea and breathlessness since this morning, with no chest pain. What is the priority?
+= An ECG now
+- An A1C today
+- A stool test for blood
+- A follow-up visit next week
+: Women, older adults and people with diabetes often have a heart attack without chest pain.
+
+im3 Which question must you ask before giving nitroglycerin?
+= "Have you taken sildenafil or a similar drug?"
+- "Have you eaten anything heavy in the past hour?"
+- "Are you allergic to shellfish?"
+- "Do you take a statin?"
+: Together they can cause a deadly fall in blood pressure.
+
+im2 A patient with new atrial fibrillation is stable at 128 beats a minute, with normal heart function. Which drug controls the rate?
+= Metoprolol
+- Lisinopril
+- Amlodipine
+- Apixaban
+: Beta blockers or diltiazem slow the rate. Apixaban prevents stroke and does not change the rate.
+
+im3 A man with a mechanical mitral valve has atrial fibrillation. Which anticoagulant is right?
+= Warfarin
+- Apixaban
+- Rivaroxaban
+- Aspirin alone
+: Direct oral anticoagulants are not used with mechanical valves.
+
+ev2 A patient on warfarin has an INR of 1.4. He says that he has been eating a large spinach salad every day. What do you advise?
+= Keep greens steady and adjust the dose
+- Never eat green vegetables again
+- Take vitamin K tablets
+- Stop warfarin altogether until the INR rises
+: Vitamin K works against warfarin. A steady diet matters more than avoiding greens.
+
+dx3 A 58-year-old has sudden tearing pain between the shoulder blades. The right arm pressure is 178 and the left is 142. What is this?
+= Aortic dissection
+- Pulmonary embolism
+- Acute pericarditis
+- Esophageal spasm
+: Call 911. Unequal pressures and tearing pain are classic. Do not give anticoagulants.
+
+dx2 Which ECG change fits acute pericarditis?
+= ST elevation in most leads
+- ST elevation in leads II, III and aVF only
+- Tall, peaked T waves
+- A new left bundle branch block
+: The whole sac is inflamed, so the change is spread out. PR depression is another clue.
+
+as2 A 16-year-old fainted while sprinting. He feels fine now. What is the most important next step?
+= Keep him out of sports and get an ECG
+- Tell him to drink more water
+- Clear him to play, since he feels fine again
+- Order an EEG
+: Fainting during exercise is a red flag for a heart cause.
+
+pl2 Choose the TWO drugs that every patient with stable coronary disease should be on unless there is a reason not to be.
+= A high-intensity statin
+= An antiplatelet drug
+- A daily opioid
+- Digoxin
+- A fibrate
+: Both lower the chance of another event.
+
+@hf
+dx2 Which test best confirms and classifies heart failure?
+= Echocardiogram
+- Chest X-ray
+- BNP
+- Stress test
+: It shows the ejection fraction, which decides treatment. BNP supports the diagnosis.
+
+dx3 A BNP of 60 in a breathless man with a BMI of 44 should be read with care. Why?
+= Obesity lowers BNP
+- Obesity raises BNP
+- BNP is useless in men
+- BNP measures lung disease
+: Heart failure can be missed in people with obesity. Use the exam and an echocardiogram.
+
+im2 Which beta blocker lengthens life in heart failure with a low ejection fraction?
+= Carvedilol
+- Atenolol
+- Propranolol
+- Metoprolol tartrate
+: Only carvedilol, metoprolol succinate and bisoprolol have proof.
+
+im2 Which drug helps heart failure whether or not the patient has diabetes?
+= Dapagliflozin
+- Glipizide
+- Pioglitazone
+- Sitagliptin
+: SGLT2 inhibitors help with a low and with a preserved ejection fraction.
+
+ev2 A patient with heart failure gained 6 pounds in 5 days and now sleeps on three pillows. What is the best first change?
+= Raise the loop diuretic
+- Stop the beta blocker for good
+- Add ibuprofen for leg pain
+- Tell her to drink more water
+: This is fluid overload. Recheck weight, potassium and creatinine within days.
+
+im3 Which drug should you stop in a patient with a low ejection fraction?
+= Diltiazem
+- Spironolactone
+- Empagliflozin
+- Sacubitril-valsartan
+: Diltiazem and verapamil weaken the heartbeat.
+
+ev2 A patient takes sacubitril-valsartan and spironolactone. Which lab matters most at the next visit?
+= Potassium
+- Uric acid
+- Calcium
+- Ammonia
+: Both raise potassium. Check creatinine with it.
+
+ev2 A man on spironolactone has painful breast enlargement. What is the best change?
+= Switch to eplerenone
+- Double the spironolactone
+- Add a beta blocker
+- Stop all heart failure drugs
+: Eplerenone is more selective and rarely causes this.
+
+im1 When should a patient with heart failure weigh herself?
+= Every morning after using the toilet
+- Once a week after dinner, in regular clothes
+- Only when the legs swell
+- Every evening before bed
+: Same scale, same time, similar clothes. Call for 2 to 3 pounds in a day or 5 in a week.
+
+as2 Choose the TWO findings that point to left-sided heart failure.
+= Crackles at both bases
+= Waking at night short of breath
+- Enlarged liver
+- Ankle edema
+- Neck vein distention
+: Left means lungs. The others point to the right side.
+
+pl3 A patient with heart failure and a preserved ejection fraction asks what helps. Which drug class has the best evidence?
+= SGLT2 inhibitors
+- Digoxin
+- Calcium channel blockers
+- Nitrates
+: Treat pressure, weight and atrial fibrillation as well.
+
+im2 Put these steps in order when you switch from lisinopril to sacubitril-valsartan.
++ Check pressure, potassium and creatinine
++ Stop lisinopril
++ Wait 36 hours
++ Start a low dose of sacubitril-valsartan
++ Recheck labs in 1 to 2 weeks
+: The gap prevents angioedema.
+
+@murmur
+dx2 A harsh systolic murmur at the right second space travels to the neck in a 78-year-old who nearly fainted on the stairs. What is this?
+= Aortic stenosis
+- Mitral regurgitation
+- Aortic regurgitation
+- Innocent murmur
+: Fainting, angina and breathlessness with this murmur mean severe disease. Refer.
+
+pl2 Any diastolic murmur should lead to which next step?
+= An echocardiogram
+- A recheck in 1 year
+- An exercise program
+- A course of antibiotics
+: Diastolic murmurs are never innocent.
+
+dx2 A thin young woman has a mid-systolic click and a late murmur that comes earlier when she stands. What is this?
+= Mitral valve prolapse
+- Aortic stenosis
+- Atrial septal defect
+- Mitral stenosis
+: Most people do well. Beta blockers help troubling palpitations.
+
+dx3 A 5-year-old has a soft, musical, grade 2 systolic murmur that fades when she sits up. She grows well. What do you tell the parents?
+= It is an innocent murmur
+- She needs surgery soon
+- She needs antibiotics before dental care
+- She must not play sports
+: Short, soft, systolic and changing with position. No tests are needed.
+
+dx3 S2 is split in a 6-year-old, and the split does not change with breathing. What does this suggest?
+= Atrial septal defect
+- A normal finding
+- Ventricular septal defect
+- Aortic stenosis
+: A normal split widens when breathing in and closes when breathing out.
+
+im2 Which patient needs an antibiotic before a dental extraction?
+= A man with a prosthetic aortic valve
+- A woman with mitral valve prolapse and no symptoms
+- A man with a coronary stent
+- A woman with a pacemaker
+: Only the highest-risk hearts qualify. Give amoxicillin 2 g 30 to 60 minutes before.
+
+im3 A patient with a prosthetic valve has a severe penicillin allergy. What do you give before dental work?
+= Azithromycin 500 mg
+- Clindamycin 600 mg
+- Amoxicillin 1 g
+- Ciprofloxacin 500 mg
+: Clindamycin is no longer advised, because of C. difficile. Doxycycline is another choice.
+
+as1 A murmur has a thrill that you can feel. What is the lowest grade it can be?
+= 4
+- 2
+- 3
+- 6
+: Grades 4 and above have a thrill.
+
+as3 Which maneuver makes the murmur of hypertrophic cardiomyopathy louder?
+= Valsalva
+- Squatting
+- Lying down with legs raised
+- Hand grip
+: Less blood in the ventricle narrows the outflow tract. Squatting fills the ventricle and softens it.
+
+dx2 Weak femoral pulses and high arm pressure in a child suggest which condition?
+= Coarctation of the aorta
+- Tetralogy of Fallot
+- Patent ductus arteriosus
+- Pulmonic stenosis
+: Compare arm and leg pressures, and feel femoral pulses at every infant visit.
+
+as2 Match each sound with its timing.
+[Systole] Mitral regurgitation | Aortic stenosis
+[Diastole] Aortic regurgitation | Mitral stenosis
+: In systole the aortic valve should be open and the mitral closed. In diastole it is the reverse.
+
+@vasc
+im2 Which treatment is best for walking distance in peripheral artery disease?
+= A supervised walking program
+- Bed rest with legs raised
+- Compression stockings
+- Warm soaks each evening
+: Walk to near-maximum pain, rest and repeat. Compression can harm a leg with poor blood flow.
+
+im3 Which patient must not take cilostazol?
+= A person with heart failure
+- A person with diabetes
+- A person who smokes
+- A person with high cholesterol
+: It carries a boxed warning for heart failure of any severity.
+
+dx2 An ulcer above the inner ankle is shallow and wet, with brown skin around it. What is the cause?
+= Venous disease
+- Arterial disease
+- Nerve damage from diabetes
+- Squamous cell cancer
+: Use compression once you know that the arteries are open.
+
+pl2 Before you apply compression wraps to a leg ulcer, what must you check?
+= Ankle-brachial index
+- Hemoglobin A1C
+- Venous duplex of both arms
+- Serum albumin
+: Compression with an index under about 0.5 can cost the limb.
+
+dx3 A 45-year-old has a swollen calf. The Wells score is 3. What is the best first test?
+= Compression ultrasound
+- D-dimer
+- Venogram
+- CT of the chest
+: With a likely score, go straight to imaging. A D-dimer is for low-risk patients.
+
+ev2 A 30-year-old has a low Wells score and a negative D-dimer. What is next?
+= DVT is ruled out, so look for another cause
+- Ultrasound to be sure
+- Start apixaban for 3 months
+- Repeat the D-dimer every day until it turns positive
+: A sensitive test that is negative in a low-risk person ends the search.
+
+im2 A healthy woman has a first DVT after a long flight and surgery. How long should she take an anticoagulant?
+= 3 months
+- 2 weeks
+- 1 year
+- For life
+: Clots with a clear, temporary cause need 3 months.
+
+im3 A 70-year-old has a new temple headache, jaw pain on chewing and a brief loss of vision. What do you do first?
+= Start high-dose prednisone now
+- Refer for a biopsy before any drug
+- Prescribe sumatriptan
+- Order a brain MRI for next week
+: Giant cell arteritis can blind within hours. The biopsy stays useful for a week or two after steroids start.
+
+im2 A woman's fingers turn white, then blue, then red in the cold. Warm gloves have not been enough. Which drug helps?
+= Nifedipine
+- Propranolol
+- Sumatriptan
+- Pseudoephedrine
+: Calcium channel blockers relax the vessels. The others can make it worse.
+
+im2 A leg is suddenly cold, pale, painful and without a pulse. What do you do?
+= Send to the emergency department now
+- Order an ankle-brachial index for this week
+- Start cilostazol
+- Apply a warm pack and recheck
+: Acute limb ischemia. Muscle dies within about 6 hours.
+
+ev3 A 74-year-old woman has a 5.1 cm abdominal aortic aneurysm. It was 4.4 cm a year ago. What is best?
+= Refer to vascular surgery now
+- Repeat the ultrasound in 3 years
+- Start warfarin
+- Reassure her until it reaches 6 cm
+: Over 5.0 cm in a woman, and growth of more than 0.5 cm in 6 months or fast growth, call for referral.

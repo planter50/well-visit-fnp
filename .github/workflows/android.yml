@@ -1,0 +1,83 @@
+name: Android test build
+on:
+  push:
+    branches: [main]
+    paths: ['app/**', 'js/**', 'css/**', 'data/**', 'fonts/**', 'icons/**', '*.html', '.github/workflows/android.yml']
+  workflow_dispatch:
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+permissions: { contents: read }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 21 }
+      - run: node tests/validate.mjs
+      - run: npm ci
+        working-directory: app
+      - run: npm run sync
+        working-directory: app
+      - run: ./gradlew assembleDebug --no-daemon -PbuildNumber=${{ github.run_number }}
+        working-directory: app/android
+      - name: Check the APK
+        run: |
+          cp app/android/app/build/outputs/apk/debug/app-debug.apk well-visit-fnp-test.apk
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          $BT/apksigner verify --print-certs well-visit-fnp-test.apk
+          $BT/aapt2 dump badging well-visit-fnp-test.apk | grep -E "^package|sdkVersion|targetSdk|uses-permission|application-label:"
+          ls -la well-visit-fnp-test.apk; sha256sum well-visit-fnp-test.apk
+      - uses: actions/upload-artifact@v5
+        with: { name: apk, path: well-visit-fnp-test.apk }
+  device:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    strategy: { fail-fast: false, matrix: { api: [30, 34, 36] } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - uses: actions/download-artifact@v5
+        with: { name: apk }
+      - name: Allow hardware acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: node app/test/device.mjs shots-${{ matrix.api }}
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with: { name: 'shots-${{ matrix.api }}', path: 'shots-${{ matrix.api }}' }
+      - name: Small screenshots in the log
+        if: always() && matrix.api != 34
+        run: |
+          pip install -q pillow
+          cd shots-${{ matrix.api }} && python3 -c "
+          import glob,base64,io
+          from PIL import Image
+          for f in sorted(glob.glob('*.png')):
+              im=Image.open(f).convert('RGB'); im.thumbnail((300,700)); b=io.BytesIO(); im.save(b,'JPEG',quality=55); print('SHOT',f,base64.b64encode(b.getvalue()).decode())"
+  release:
+    needs: [build, device]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/download-artifact@v5
+        with: { name: apk }
+      - name: Update the test release
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          gh release view android-test >/dev/null 2>&1 || gh release create android-test --target main --prerelease --title "Android test app" --notes "Test build of the Well Visit Android app. Open this page on an Android phone, tap well-visit-fnp-test.apk and install it. Updated automatically when the site changes."
+          gh release upload android-test well-visit-fnp-test.apk --clobber

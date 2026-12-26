@@ -1,0 +1,473 @@
+@headache
+as2 Which headache needs emergency care?
+= One that reached its worst within a minute
+- One that comes every month before a period
+- One that feels like a tight band after work
+- One that follows skipped coffee
+: A thunderclap headache is a bleed until shown otherwise.
+
+im3 Which patient should NOT get sumatriptan?
+= A 52-year-old with a past heart attack
+- A 30-year-old with asthma
+- A 25-year-old who takes a progestin pill
+- A 40-year-old with hypothyroidism
+: Triptans narrow blood vessels. A gepant is a safer choice.
+
+pl2 A woman has 8 migraine days a month. She also has hypertension. Which preventive drug treats both?
+= Propranolol
+- Amitriptyline
+- Topiramate
+- Sumatriptan
+: Metoprolol and candesartan are other good matches.
+
+ev2 A man takes ibuprofen or sumatriptan on 20 days a month, and now he has a daily headache. What is the plan?
+= Stop the overused drugs and start prevention
+- Switch to a stronger painkiller for bad days
+- Take sumatriptan every morning
+- Order a yearly brain MRI
+: This is medication overuse headache.
+
+im2 What gives fast relief in a cluster headache?
+= High-flow oxygen by mask
+- Oral acetaminophen
+- A dark, quiet room
+- Oral propranolol
+: 100% oxygen at 12 to 15 liters a minute, or injected sumatriptan.
+
+pl3 A 22-year-old with migraine without aura takes valproate and plans a pregnancy. What do you advise?
+= Stop valproate and choose another option
+- Continue valproate with high-dose folic acid
+- Switch to topiramate
+- Double the dose before pregnancy
+: Valproate causes neural tube defects and lower IQ. Topiramate causes cleft lip.
+
+dx3 A 24-year-old woman with obesity has headaches, a whooshing sound in the ears and swollen optic discs. She takes minocycline for acne. What do you suspect?
+= Idiopathic intracranial hypertension
+- Tension headache
+- Temporal arteritis
+- Sinusitis
+: Tetracyclines can cause it. She needs imaging, then a lumbar puncture, to save her sight.
+
+im2 A 15-year-old was hit in the head at football and had a headache for an hour. He wants to go back in. What do you say?
+= No return to play today
+- Return after 15 minutes of rest
+- Return if he can count backward
+- Return with a softer helmet
+: No same-day return after a concussion. Step back in over days, without symptoms.
+
+im2 Sudden electric pains shoot through a woman's cheek when she brushes her teeth. Which drug is first choice?
+= Carbamazepine
+- Ibuprofen
+- Amoxicillin
+- Sumatriptan
+: This is trigeminal neuralgia. Check sodium and blood counts, and HLA-B*15:02 in people with Asian ancestry.
+
+pl2 Which finding calls for a brain MRI in a person with headache?
+= New headaches that wake her and a weak left hand
+- Migraine since age 15 that is the same now, with a normal exam
+- Headache relieved by sleep
+- A parent with migraine
+: Neurologic signs and a changing pattern are red flags.
+
+@neuro
+as1 What is the most important question when a stroke is suspected?
+= When was the person last known to be well?
+- Does stroke run in the family?
+- What did the person eat today?
+- Which hand does the person use to write and to eat?
+: Treatment depends on the clock.
+
+im1 Which bedside test must be done at once when a person has sudden confusion and weakness?
+= Glucose
+- Cholesterol
+- Urine culture
+- Hemoglobin A1C
+: Low sugar can look just like a stroke.
+
+im2 A 70-year-old had 20 minutes of slurred speech this morning and is well now. What do you do?
+= Send her for an urgent stroke workup today
+- Start aspirin and see her in a month
+- Reassure her, since it is over
+- Order a carotid ultrasound and see her next month
+: Risk of a stroke is highest in the next 48 hours.
+
+ev3 After a high-risk TIA, a patient was given aspirin and clopidogrel. How long should both be taken?
+= 21 days
+- 2 days
+- 1 year
+- For life
+: After that, one drug is enough. Longer use only adds bleeding.
+
+dx2 A man cannot close his right eye, raise the right eyebrow or smile on the right. The arms are normal. What helps if given within 72 hours?
+= Prednisone
+- Clopidogrel
+- Amoxicillin
+- Carbamazepine
+: This is Bell palsy. Tape the eye shut at night and use drops.
+
+im1 A woman has a tonic-clonic seizure in your waiting room. What do you do first?
+= Turn her on her side and time it
+- Hold her arms down
+- Put a spoon between her teeth to protect the tongue
+- Give her water
+: Call 911 if it passes 5 minutes, repeats, or is a first seizure.
+
+dx2 A teacher says that a 7-year-old stares and blinks for 10 seconds, many times a day. Which drug is first choice?
+= Ethosuximide
+- Carbamazepine
+- Methylphenidate
+- Phenytoin
+: These are absence seizures. Carbamazepine can make them worse.
+
+im2 A 2-year-old had a 3-minute seizure with a fever of 39.5 C and is now awake. What is needed?
+= Find the cause of the fever
+- EEG
+- Brain MRI
+- A daily seizure drug
+: Simple febrile seizures do not harm the brain and need no workup of their own.
+
+dx3 Two weeks after diarrhea, a man has tingling feet and leg weakness that is moving up. Reflexes are absent. What do you do?
+= Send him to the hospital now
+- Order physical therapy
+- Check B12 and see him in a month
+- Start prednisone at home
+: Guillain-Barre syndrome can stop breathing. Steroids do not help.
+
+dx2 A 29-year-old had painful loss of vision in one eye last year and now has numb legs that are worse in a hot bath. Which test is best?
+= MRI of the brain and spine
+- CT of the sinuses
+- Nerve conduction study
+- Lyme antibody
+: Attacks in different places and times suggest multiple sclerosis.
+
+dx3 Drooping lids and double vision get worse through the day and better after rest. What is this?
+= Myasthenia gravis
+- Bell palsy
+- Third nerve palsy
+- Multiple sclerosis
+: Check acetylcholine receptor antibodies and look for a thymoma.
+
+im2 A 60-year-old's legs feel restless every night until he gets up and walks. Ferritin is 40. What is a good first step?
+= Give iron
+- Give ropinirole
+- Give diphenhydramine
+- Order a spine MRI
+: Treat if ferritin is 75 or less. Antihistamines make it worse.
+
+@dementia
+dx2 Which feature points to delirium and not dementia?
+= It began over hours and comes and goes
+- Memory has faded over 3 years
+- She cannot name the president
+- She gets lost on roads that she has long known
+: Sudden, changing and inattentive is delirium.
+
+im3 An 85-year-old in a nursing home is suddenly agitated and has not passed urine for 12 hours. What do you do first?
+= Scan the bladder
+- Give haloperidol
+- Order a dementia screen
+- Apply restraints
+: Urinary retention is a common, easy cause to fix. Restraints make delirium worse.
+
+as2 A MoCA score is 21. The patient still manages work, money and driving. What fits best?
+= Mild cognitive impairment
+- Alzheimer dementia
+- Normal aging
+- Delirium
+: Testing is abnormal but daily life is intact. Look for causes and recheck in 6 to 12 months.
+
+pl2 Which blood tests belong in the first workup of memory loss?
+= B12 and TSH
+- PSA and CEA
+- ANA and ESR
+- Lipase and amylase
+: Add a blood count and metabolic panel. These causes can be treated.
+
+im2 A man with new Alzheimer disease starts donepezil. Which side effect should you ask about?
+= Slow heart rate and fainting
+- High potassium
+- Cough
+- Weight gain
+: Also nausea, weight loss and vivid dreams.
+
+im3 A person with Lewy body dementia sees children in the room but is not upset by them. What is best?
+= Reassure and watch, with no drug
+- Give haloperidol
+- Give lorazepam each night
+- Give diphenhydramine
+: Antipsychotics can cause severe stiffness and death in this disease.
+
+im2 A woman with dementia becomes agitated every evening. What do you try first?
+= Look for pain, needs and triggers
+- Start risperidone
+- Start a benzodiazepine
+- Move her to a locked unit for the night
+: Use light, routine and activity. Antipsychotics carry a boxed warning for death in dementia.
+
+ev3 A patient on lecanemab has a new headache and confusion. What is the main concern?
+= Brain swelling or bleeding
+- Low blood sugar
+- Kidney stones
+- Serotonin syndrome
+: These are amyloid-related imaging abnormalities. She needs an MRI now.
+
+dx2 A 68-year-old has a hand tremor at rest, small handwriting and a slow, shuffling walk. Which drug works best?
+= Carbidopa-levodopa
+- Propranolol
+- Donepezil
+- Primidone
+: This is Parkinson disease. Propranolol and primidone treat essential tremor.
+
+im3 A patient with Parkinson disease has nausea. Which drug must you avoid?
+= Metoclopramide
+- Ondansetron
+- Ginger
+- Trimethobenzamide
+: It blocks dopamine and worsens the disease.
+
+pl2 When should a person with early dementia choose a health care proxy?
+= Now, while she still has capacity
+- When she can no longer speak
+- After a court names a guardian
+- Only if she enters a nursing home
+: Planning early protects her wishes.
+
+@mood
+as2 Before you prescribe an antidepressant, what must you always ask about?
+= Past episodes of mania
+- Past broken bones
+- Seasonal allergies
+- Shoe size changes
+: An antidepressant alone can trigger mania in bipolar disorder.
+
+ev2 A patient has taken sertraline 50 mg for 5 weeks with a small benefit and no side effects. What next?
+= Raise the dose
+- Stop it as a failure
+- Add a benzodiazepine
+- Wait 6 more months
+: Reach a full dose before you call it a failure.
+
+ev2 A woman recovered from her first depression 2 months ago on escitalopram and wants to stop. What do you advise?
+= Continue for at least 6 months after recovery
+- Stop today
+- Take it every other day for a year, and then stop
+- Continue for life
+: Stopping early doubles the risk of relapse. Taper when the time comes.
+
+as3 A patient says, "I do not see the point of going on." What do you do next?
+= Ask directly if he is thinking of suicide
+- Change the subject to something hopeful in his life
+- Tell him that others have it worse
+- Give him a 3-month supply of medicine
+: A direct question is safe and opens the door to help.
+
+im2 Which antidepressant is a good choice for a person who wants to avoid sexual side effects and weight gain?
+= Bupropion
+- Paroxetine
+- Mirtazapine
+- Amitriptyline
+: Not with seizures or an eating disorder.
+
+im3 A 74-year-old starts citalopram. What is the largest safe daily dose at this age?
+= 20 mg
+- 10 mg
+- 40 mg
+- 60 mg
+: Over 60, higher doses can lengthen the QT interval. Check sodium too.
+
+dx3 A day after tramadol was added to sertraline, a woman is agitated and sweating, with brisk reflexes and jerking ankles. What is this?
+= Serotonin syndrome
+- Neuroleptic malignant syndrome
+- Panic attack
+- Opioid withdrawal
+: Clonus is the key. Stop both drugs and send her to the emergency department.
+
+ev2 Which tests do you follow in a patient on lithium?
+= Level, creatinine, TSH and calcium
+- Level, lipids and A1C
+- Liver tests and platelets
+- Blood count only
+: Lithium can harm the kidneys and the thyroid.
+
+im3 Which mood stabilizer is most dangerous in early pregnancy?
+= Valproate
+- Lamotrigine
+- Lithium
+- Quetiapine
+: Neural tube defects and lower IQ. Avoid it in anyone who could become pregnant.
+
+ev2 A patient starts olanzapine. Choose the TWO baseline checks that matter most.
+= Weight and waist
+= Glucose or A1C
+- Hearing
+- Bone density
+- Lung function
+: Add lipids and blood pressure. Repeat at 3 months, then yearly.
+
+as2 Six weeks after birth, a mother scores 15 on the Edinburgh scale. What does this mean?
+= Likely depression that needs a full assessment
+- Normal baby blues
+- Postpartum psychosis
+- A false alarm that comes from weeks of poor sleep
+: Baby blues end within 2 weeks. Ask about thoughts of harm to herself or the baby.
+
+dx2 Four days of high energy, less need for sleep and fast speech, noticed by friends, with work still going well. What is this?
+= Hypomania
+- Mania
+- Normal happiness
+- Generalized anxiety
+: Mania lasts 7 days or more or causes serious trouble, psychosis or a hospital stay.
+
+@behavior
+pl2 What is the best long-term treatment for generalized anxiety disorder?
+= An SSRI with cognitive behavioral therapy
+- Alprazolam three times a day, for as long as needed
+- Diphenhydramine at night
+- Propranolol every day
+: Benzodiazepines help fast but lead to dependence, falls and memory trouble.
+
+dx2 Before you diagnose an anxiety disorder in a 30-year-old with palpitations and weight loss, which test do you order?
+= TSH
+- ANA
+- Ferritin
+- Uric acid
+: Hyperthyroidism looks like anxiety. Ask about caffeine, stimulants and alcohol.
+
+dx2 A veteran has had nightmares, avoids crowds and startles easily for 6 months since a blast. Which treatment is first choice?
+= Trauma-focused therapy
+- Lorazepam
+- A sleep study
+- Waiting for 1 year
+: Sertraline, paroxetine and venlafaxine also help. Avoid benzodiazepines.
+
+dx2 What is needed to diagnose ADHD in a child?
+= Symptoms in two or more settings before age 12
+- A brain MRI
+- A clear improvement within a day of taking a stimulant
+- Poor grades in one class
+: Use rating scales from home and school. Response to a drug proves nothing.
+
+as2 Which history matters most before a stimulant is started?
+= Sudden death of a young relative
+- Seasonal allergies
+- A cousin with asthma
+- Broken arm last year
+: It may point to an inherited heart problem. Get an ECG and refer first.
+
+ev2 A 9-year-old on methylphenidate has dropped from the 50th to the 20th percentile for weight. What do you do first?
+= Give breakfast before the dose and review the plan
+- Add a drug that raises appetite, and keep the same dose
+- Double the dose
+- Ignore it, since school is better
+: High-calorie meals when the drug has worn off, breaks, a lower dose or another drug can help.
+
+pl2 When do you use the M-CHAT-R/F?
+= At 18 and 24 months
+- At 6 and 9 months
+- At 4 and 5 years
+- Only if parents are worried
+: Screen every child, since early help changes outcomes.
+
+im2 A 58-year-old has had trouble sleeping for a year. What is first-line treatment?
+= Cognitive behavioral therapy for insomnia
+- Zolpidem every night for at least a year
+- Diphenhydramine
+- A glass of wine
+: It works as well as drugs in the short term, and better in the long term.
+
+dx2 A man with a neck size of 18 inches snores, wakes unrefreshed and needs three drugs for his pressure. Which test do you order?
+= Sleep study
+- Echocardiogram
+- Morning cortisol
+- Lung CT
+: Sleep apnea is a common cause of resistant hypertension.
+
+dx3 A 17-year-old with normal weight has swollen cheeks, worn tooth enamel and a potassium of 2.9. What is the first concern?
+= A dangerous heart rhythm
+- Tooth decay
+- Vitamin D deficiency
+- Early diabetes
+: Low potassium from repeated vomiting needs an ECG and treatment today, along with kind, team-based care.
+
+im2 Which side effect must you teach about when you prescribe buspirone?
+= It takes 2 to 4 weeks to work
+- It causes strong dependence
+- It must be taken only when anxious
+- It often causes seizures
+: It is taken daily and has little risk of misuse.
+
+@substance
+as2 What counts as one standard drink?
+= 5 ounces of wine
+- 12 ounces of wine
+- 5 ounces of whiskey
+- 24 ounces of beer
+: Also 12 ounces of regular beer or 1.5 ounces of spirits.
+
+dx3 A man admitted for a broken leg becomes confused, feverish and shaky on day 3. He sees insects. What is the cause?
+= Alcohol withdrawal delirium
+- Opioid withdrawal
+- Schizophrenia
+- Fat in the blood
+: It comes 48 to 96 hours after the last drink and can be fatal.
+
+im2 Which drug treats dangerous alcohol withdrawal?
+= A benzodiazepine
+- Haloperidol alone
+- Naltrexone
+- Clonidine alone
+: It prevents seizures and delirium. Give thiamine as well.
+
+im3 A malnourished man who drinks heavily is confused and walks unsteadily, and his eyes jerk. What do you give before glucose?
+= Thiamine
+- Folic acid
+- Naloxone
+- Vitamin K
+: Glucose without thiamine can make Wernicke encephalopathy worse.
+
+im2 Which drug helps a person with alcohol use disorder who also takes methadone?
+= Acamprosate
+- Oral naltrexone
+- Naltrexone injection
+- Buprenorphine
+: Naltrexone would block methadone and cause withdrawal. Check the kidneys before acamprosate.
+
+im1 You find a person who will not wake, with tiny pupils and 4 breaths a minute. What do you give?
+= Naloxone
+- Flumazenil
+- Epinephrine
+- Glucose by mouth
+: Call 911, support breathing and repeat in 2 to 3 minutes.
+
+pl2 A pregnant woman uses heroin every day. What is the safest plan?
+= Buprenorphine or methadone through pregnancy
+- Sudden stop with support
+- Naltrexone injection today
+- A taper to zero opioids within the first week
+: Withdrawal and relapse are more dangerous to mother and baby than treatment.
+
+pl2 Who should be offered naloxone to keep at home?
+= A person on oxycodone and a benzodiazepine
+- A person on ibuprofen for a week
+- A person on sertraline
+- A person on gabapentin alone at a low dose
+: Also anyone at 50 morphine milligram equivalents or more, or with past overdose.
+
+as2 Large pupils, yawning, goose bumps and diarrhea in a person who uses opioids mean what?
+= Withdrawal
+- Overdose
+- Cannabis use
+- Serotonin syndrome
+: Overdose has the opposite signs: tiny pupils and slow breathing.
+
+im3 A patient has taken oxycodone 60 mg a day for 5 years and now wants to come off it. What is the best plan?
+= Lower the dose by about 10% a month
+- Stop it tomorrow
+- Cut the dose by half every day for a week
+- Switch to alprazolam
+: Sudden stops lead to withdrawal, severe pain, overdose and suicide.
+
+as2 Match each quote with the stage of change.
+[Precontemplation] "Vaping is safe, so I am fine" | "My family worries too much"
+[Preparation] "I set my quit date for Friday" | "I threw out my vapes and called the quit line"
+: Give information and an open door to the first, and practical help to the second.

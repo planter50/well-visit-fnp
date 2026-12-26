@@ -1,0 +1,454 @@
+@metabolic
+dx2 Which set of findings meets the definition of metabolic syndrome?
+= Waist 42 inches, triglycerides 190, HDL 34 in a man
+- Waist 38 inches, LDL 170, A1C 5.5% in a man
+- BMI 31, LDL 160, pressure 124/78 in a woman
+- Triglycerides 160 and glucose 94 in a woman
+: Any 3 of 5: waist, triglycerides, HDL, pressure and fasting glucose. LDL is not on the list.
+
+pl2 At which BMI can you offer weight-loss medicine to an adult with hypertension?
+= 27
+- 23
+- 25
+- 35
+: 30 without other illness, or 27 with a related condition.
+
+im3 A woman with obesity wants phentermine-topiramate. What must be true first?
+= A negative pregnancy test and birth control in use
+- A normal kidney ultrasound within the last month
+- A colonoscopy in the last year
+- An A1C under 6%
+: Topiramate raises the risk of cleft lip and palate.
+
+im2 Which weight-loss drug must be avoided in a patient who takes oxycodone?
+= Naltrexone-bupropion
+- Orlistat
+- Semaglutide
+- Phentermine-topiramate
+: Naltrexone blocks opioids and would bring on withdrawal.
+
+ev2 Two years after gastric bypass, a patient has numb feet and a hemoglobin of 10. Which level do you check?
+= Vitamin B12
+- Uric acid
+- Vitamin K
+- Amylase
+: Iron, B12, folate, calcium, vitamin D and thiamine need lifelong checks.
+
+dx2 A woman has a round face, wide purple stretch marks and easy bruising. What do you ask about first?
+= Use of steroid medicines
+- Family history of cancer
+- Recent travel
+- Diet and exercise
+: Steroids by mouth, by injection, inhaled or in creams are the usual cause.
+
+dx3 A patient with fatigue, darker skin creases and craving for salt has a sodium of 128 and potassium of 5.8. What is the best next test?
+= Early morning cortisol
+- 24-hour urine cortisol
+- TSH
+- Prolactin
+: This pattern is primary adrenal insufficiency. Confirm it with an ACTH stimulation test.
+
+im3 A person with Addison disease has a fever of 39 C. What do you advise about hydrocortisone?
+= Double or triple the dose until well
+- Stop it completely until the fever ends
+- Keep the usual dose
+- Switch to ibuprofen
+: Illness needs more cortisol. If vomiting, inject and go to the emergency department.
+
+dx2 A 32-year-old has milky discharge from both breasts and no periods. Pregnancy test and TSH are normal. Which test is next?
+= Prolactin
+- Estradiol
+- Mammogram
+- Cortisol
+: Review medicines such as risperidone and metoclopramide too.
+
+pl2 A 9-year-old has a BMI at the 97th percentile. What is recommended?
+= A family program with 26 or more contact hours
+- A 1,000-calorie diet
+- Watchful waiting until the child reaches puberty
+- Bariatric surgery
+: Intensive behavior treatment for the whole family has the best evidence.
+
+@anemia
+dx2 MCV is 72, ferritin is 8 and RDW is 18 in a woman with heavy periods. What is this?
+= Iron deficiency
+- Thalassemia trait
+- Anemia of chronic disease
+- Lead poisoning
+: Low ferritin settles it.
+
+im2 How do you tell a patient to take iron for the best effect with the least upset?
+= One tablet every other day with orange juice
+- Three tablets a day, each with a glass of milk
+- One tablet with an antacid
+- Two tablets with coffee
+: Daily high doses raise hepcidin, which blocks absorption. Milk, tea and calcium also block it.
+
+ev2 Hemoglobin is normal after 2 months of iron. What now?
+= Continue iron for about 3 more months
+- Stop iron today
+- Continue iron for life
+- Switch to B12
+: Stores are still empty when hemoglobin becomes normal.
+
+ev2 What is the first sign that iron treatment is working?
+= More reticulocytes in about a week
+- Normal ferritin in 3 days
+- Higher hemoglobin in 24 hours
+- Lower MCV in 2 weeks
+: Hemoglobin follows, by 1 to 2 g/dL within 2 to 4 weeks.
+
+dx3 A vegan of 20 years has numb feet, a smooth tongue and an MCV of 118. B12 is borderline. Which test confirms a deficiency?
+= Methylmalonic acid
+- Ferritin
+- Hemoglobin electrophoresis
+- Coombs test
+: It is high in B12 deficiency and normal in folate deficiency.
+
+im3 Why is it a mistake to give folic acid alone to a person with large red cells?
+= Nerve damage from low B12 can go on unseen
+- It leads to iron overload in the liver and heart
+- It lowers platelets
+- It turns urine dark
+: The anemia improves and hides the problem.
+
+im3 A 6-year-old with sickle cell disease has a temperature of 38.9 C and looks well. What do you do?
+= Send him for blood culture and antibiotics now
+- Give acetaminophen and see him again tomorrow morning
+- Start amoxicillin at home
+- Give extra fluids and watch
+: A poorly working spleen leaves him open to sepsis within hours.
+
+pl2 Which drug lowers the number of pain crises in sickle cell disease?
+= Hydroxyurea
+- Folic acid
+- Aspirin
+- Iron
+: It raises fetal hemoglobin. Watch blood counts.
+
+dx2 A well 4-year-old has tiny red spots and bruises 2 weeks after a cold. Platelets are 14, and all other counts are normal. What is most likely?
+= Immune thrombocytopenia
+- Acute leukemia
+- Hemophilia
+- Child abuse
+: Only platelets are low and the child is well. Leukemia lowers more than one line.
+
+dx3 A 68-year-old has back pain, anemia, creatinine of 1.9 and calcium of 11.2. Which test do you order?
+= Serum protein electrophoresis
+- Rheumatoid factor
+- Parathyroid scan
+- Bone density
+: These are the CRAB features of multiple myeloma.
+
+pl2 A finger-stick lead level in a 1-year-old is 6 mcg/dL. What is next?
+= Confirm with a venous sample
+- Start chelation today
+- Repeat in 1 year
+- Order an X-ray of the wrist
+: The reference value is 3.5. Find the source and check iron and diet.
+
+dx2 A 15-year-old has had very heavy periods since the first one, and bleeds a lot at the dentist. Which condition should you test for?
+= Von Willebrand disease
+- Hemophilia A
+- Vitamin K deficiency
+- Factor V Leiden
+: It is the most common inherited bleeding disorder. Factor V Leiden causes clots.
+
+@immune
+im1 A woman has hives, wheezing and dizziness 5 minutes after a vaccine. What do you give first?
+= Epinephrine in the outer thigh
+- Diphenhydramine by mouth
+- Methylprednisolone IV
+- Albuterol only
+: Delay in giving epinephrine is linked to death.
+
+ev2 Ten minutes after one dose of epinephrine, the patient still has low blood pressure. What next?
+= A second dose of epinephrine
+- Wait another 30 minutes
+- An antihistamine
+- Stand her up to improve breathing
+: Repeat every 5 to 15 minutes. Keep her lying down, because standing can stop the heart.
+
+pl2 A patient says that she had a mild rash with penicillin at age 5. What is the best approach?
+= Refer for testing or a supervised dose
+- Avoid all beta-lactams for life
+- Give clindamycin for every infection
+- Give IV penicillin today and watch at home
+: Most people lose the allergy. The label leads to worse drugs and more C. difficile.
+
+dx2 A man had unprotected sex 12 days ago and now has fever, rash and sore throat. The HIV antigen/antibody test is negative. What do you add?
+= HIV RNA test
+- CD4 count
+- Western blot
+- Repeat test in 1 year
+: RNA appears first, about 10 days after infection.
+
+im2 Which test must be negative before you start HIV prevention pills?
+= HIV test
+- Tuberculosis test
+- Hepatitis A antibody
+- G6PD
+: Also check creatinine, hepatitis B and STIs.
+
+pl2 A patient wants HIV prevention but cannot remember a daily pill. Which option needs the fewest visits?
+= Lenacapavir every 6 months
+- Cabotegravir every 2 months
+- A pill before and after sex every time
+- Testing every month without a drug
+: It is a shot under the skin twice a year, with pills on the first 2 days.
+
+im2 A patient with HIV has a CD4 count of 140. Which drug prevents Pneumocystis pneumonia?
+= Trimethoprim-sulfamethoxazole
+- Azithromycin
+- Fluconazole
+- Isoniazid
+: Start under 200, and stop once the count stays above 200 on treatment.
+
+dx2 Which blood test is most specific for lupus?
+= Anti-Smith antibody
+- ANA
+- Rheumatoid factor
+- ESR
+: ANA is sensitive and nearly always positive, but many healthy people have it too.
+
+ev2 A woman takes hydroxychloroquine for lupus. Which check protects her from its worst side effect?
+= Eye exams
+- Hearing tests
+- Bone density
+- Colonoscopy
+: At baseline and yearly after 5 years, or sooner with higher risk.
+
+pl3 A man lost his spleen in a crash. Choose the TWO vaccines that matter most for him.
+= Pneumococcal
+= Meningococcal
+- Rotavirus
+- Typhoid
+- Rabies
+: Add Hib and yearly flu. Any fever is an emergency.
+
+@back
+im2 A 35-year-old has had low back pain for 4 days after moving furniture. The exam is normal. What do you advise?
+= Stay active and take an NSAID
+- Rest in bed for a week
+- Get an MRI
+- Start oxycodone
+: Most people recover within 4 to 6 weeks.
+
+dx3 A man with back pain has numb inner thighs, cannot pass urine and has weak legs. What is the next step?
+= Emergency MRI and surgery consult
+- X-ray this week
+- Physical therapy
+- A urinary catheter and care at home
+: This is cauda equina syndrome. Delay means lasting loss of bladder control.
+
+pl2 Which patient with back pain needs imaging at the first visit?
+= A 58-year-old with a history of prostate cancer
+- A 30-year-old with pain after a workout
+- A 40-year-old with pain into the thigh for 1 week
+- A 25-year-old with muscle spasm
+: Past cancer is a red flag for spread to the spine.
+
+as2 A patient cannot walk on his heels and has numbness on the top of the foot. Which root is it?
+= L5
+- L4
+- S1
+- S2
+: L5 lifts the foot and big toe. S1 pushes off the toes.
+
+dx2 A 26-year-old man has had back stiffness for a year, worst in the morning and better with exercise. What do you suspect?
+= Ankylosing spondylitis
+- A muscle strain
+- Spinal stenosis
+- A herniated disc
+: Look for iritis and heel pain. MRI of the sacroiliac joints finds it early.
+
+dx2 A 77-year-old has sudden midline back pain after lifting a grocery bag. She has lost 2 inches in height. What is most likely?
+= Vertebral compression fracture
+- Kidney infection
+- Muscle strain
+- Spinal infection
+: Start treatment for osteoporosis whatever the T-score.
+
+dx3 A person who injects drugs has back pain, fever and a tender spine. Which test is best?
+= MRI of the spine
+- Plain X-ray
+- Bone density scan
+- Nerve conduction study
+: Suspect infection of the disc or an epidural abscess. X-rays stay normal for weeks.
+
+im2 Which drug has good evidence for chronic low back pain when NSAIDs are not enough?
+= Duloxetine
+- Gabapentin
+- Prednisone
+- Carisoprodol
+: Gabapentin and steroids do not help non-specific back pain.
+
+as2 A 12-year-old girl bends forward, and one side of her upper back is higher. What are you looking for?
+= Scoliosis
+- Kyphosis
+- Leg length difference
+- Hip dysplasia
+: This is the Adams test. Refer for a curve of 20 degrees or more, or while she is still growing fast.
+
+ev2 A patient with a herniated disc has had 6 weeks of care, but the foot is getting weaker. What do you do?
+= Order an MRI and refer
+- Continue the same exercises
+- Add a muscle relaxant
+- Advise bed rest
+: Growing weakness needs surgical review.
+
+@injury
+as2 A soccer player felt a pop when she turned, and the knee swelled within an hour. Which test is most useful?
+= Lachman
+- McMurray
+- Valgus stress
+- Patellar grind
+: Fast swelling is blood in the joint. The ACL is the likely injury.
+
+dx2 A 50-year-old twisted his knee, and it swelled slowly overnight. Now it locks. What is torn?
+= Meniscus
+- ACL
+- Patellar tendon
+- Quadriceps
+: Locking and pain along the joint line are classic.
+
+pl2 A patient rolled her ankle. She walked 5 steps at the scene and in your office, and the bones are not tender. What imaging is needed?
+= None
+- X-ray of the ankle
+- MRI
+- Ultrasound
+: The Ottawa rules are negative, so a fracture is very unlikely.
+
+im2 A fall on an outstretched hand leaves pain in the hollow at the base of the thumb. X-rays are normal. What do you do?
+= Splint the thumb and repeat films in 10 to 14 days
+- Wrap it with an elastic bandage and let him go back to work
+- Inject a steroid
+- Order a uric acid level
+: A missed scaphoid fracture can lose its blood supply.
+
+dx2 A basketball player felt a kick to the back of the ankle, but nobody was there. Squeezing the calf does not move the foot. What is this?
+= Achilles tendon rupture
+- Calf cramp
+- Ankle sprain
+- Deep vein thrombosis
+: This is a positive Thompson test. Splint with the toes down and refer.
+
+im1 What is the first-line treatment for carpal tunnel syndrome?
+= A night splint that keeps the wrist straight
+- Surgery within a week
+- Opioids at bedtime
+- Exercises that flex the wrist again and again
+: Add a steroid injection if it does not help. Operate for weakness or muscle loss.
+
+dx3 A 13-year-old with obesity has had knee pain for 3 weeks. The knee is normal, but the hip turns outward when flexed. What do you do?
+= Stop weight bearing and get hip films today
+- Prescribe knee exercises
+- Refer for a weight program only
+- Give an NSAID and recheck the knee in a month
+: A slipped capital femoral epiphysis can lose its blood supply. Pain is often felt at the knee.
+
+dx3 A man has severe leg pain an hour after a shin fracture was put in a cast. Moving his toes makes it far worse. What is this?
+= Compartment syndrome
+- Normal fracture pain
+- Deep vein thrombosis
+- Cast allergy
+: Pain with passive stretch is the early sign. Loss of pulse comes too late.
+
+im2 A toddler will not use her arm after being lifted by one hand. There is no swelling. What is the treatment?
+= Turn the forearm palm down in one firm motion
+- A cast for 4 weeks
+- X-rays of both arms
+- A sling for now, and an orthopedics visit next week
+: This is nursemaid's elbow. Hyperpronation works in most cases, and she will use the arm within minutes.
+
+im2 What is the best first treatment for plantar fasciitis?
+= Stretching and supportive shoes
+- Surgery
+- A walking cast for 6 to 8 weeks
+- Oral steroids
+: Pain is worst with the first steps in the morning. Most people get better within a year.
+
+im2 Which pain treatment is recommended first for an acute ankle sprain?
+= Topical diclofenac
+- Tramadol
+- Gabapentin
+- Oral prednisone
+: Topical NSAIDs relieve pain with few side effects.
+
+@joints
+dx2 Which finding fits rheumatoid arthritis better than osteoarthritis?
+= Morning stiffness that lasts over an hour
+- Bony lumps at the end joints of the fingers
+- Pain that is worse late in the day
+- Pain in one knee after years of work
+: Rheumatoid arthritis affects the same small joints on both sides and spares the end joints.
+
+im3 A patient with rheumatoid arthritis will start methotrexate. How often is it taken?
+= Once a week
+- Once a day
+- Twice a day
+- Once a month
+: Daily use by mistake has caused deaths. Add folic acid.
+
+ev2 Which tests do you follow in a patient on methotrexate?
+= CBC, liver tests and creatinine
+- TSH and free T4
+- Troponin and BNP
+- Ferritin and B12
+: It can harm the marrow, liver and lungs, and it leaves through the kidneys.
+
+im2 A 70-year-old with knee osteoarthritis and stomach ulcers wants pain relief. What is the best first drug?
+= Diclofenac gel
+- Naproxen
+- Oxycodone
+- Prednisone
+: Topical NSAIDs work well for the knee with little reaching the blood.
+
+im2 A man has his first gout flare. He has kidney disease with an eGFR of 28. Which treatment is safest?
+= Prednisone for 5 days
+- Indomethacin
+- Full-dose colchicine
+- Allopurinol alone
+: NSAIDs harm weak kidneys, and colchicine builds up.
+
+im3 How should allopurinol be started in a patient with kidney disease?
+= 100 mg a day or less, and raise slowly
+- 300 mg a day from the start, for every patient
+- 800 mg a day for a week
+- Only during a flare
+: A low start lowers the risk of a severe skin reaction. Raise it until uric acid is under 6.
+
+dx3 A 60-year-old has one hot, swollen knee and a fever. Uric acid is high. What is next?
+= Joint fluid for cells, crystals and culture
+- Colchicine today, and a recheck of the knee in a week
+- Allopurinol today
+- A knee MRI
+: Septic arthritis must be ruled out. It can also exist together with gout.
+
+dx2 A 73-year-old cannot lift her arms to comb her hair in the morning. Strength is normal, and ESR is 68. What helps within days?
+= Prednisone 15 mg a day
+- Naproxen
+- Methotrexate
+- Physical therapy only
+: This is polymyalgia rheumatica. Ask about headache, jaw pain and vision.
+
+im1 What must a patient do after swallowing alendronate?
+= Stay upright for 30 minutes without food
+- Lie down for 30 minutes
+- Eat breakfast right away
+- Take it with milk and a calcium tablet
+: This prevents burns of the esophagus and helps absorption.
+
+pl2 A woman has a T-score of -1.9 at the hip. FRAX shows a 4% hip fracture risk over 10 years. What do you advise?
+= Start treatment for osteoporosis
+- Repeat the scan in 10 years
+- No action, since it is not osteoporosis
+- Calcium only
+: Treat low bone mass when the 10-year risk is 3% or more for hip, or 20% for major fractures.
+
+ev3 A patient wants to stop denosumab after 3 years. What do you tell her?
+= She must start another bone drug right after it
+- She can stop with no follow-up
+- She should take it every month instead
+- Bone stays strong for 10 years after the last dose
+: Stopping without a follow-on drug leads to rapid bone loss and spine fractures.

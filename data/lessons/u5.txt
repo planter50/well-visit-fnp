@@ -1,0 +1,257 @@
+# uti | Urinary tract
+> Treat symptoms, not bacteria in the urine. Pregnancy is the big exception.
+## Read the urine
+[widget:ua]
+**Leukocyte esterase** means white cells. **Nitrite** means gram-negative bacteria such as *E. coli*, and it needs about 4 hours in the bladder. **Many squamous cells** mean a dirty sample.
+## Cystitis
+Burning, frequency, urgency, no fever, no flank pain. In a healthy woman with classic symptoms and **no vaginal discharge**, you may treat without a culture.
+| Drug | Adult dose | Note |
+| **Nitrofurantoin** | 100 mg twice a day, **5 days** | Not for the kidney. Avoid at CrCl under 30 |
+| **TMP-SMX DS** | Twice a day, **3 days** | If local resistance is under 20%. Raises potassium |
+| **Fosfomycin** | 3 g **once** | |
+Keep **fluoroquinolones** as a last choice for simple cystitis.
+**Send a culture** in men, pregnancy, children, repeat infection, pyelonephritis, or when treatment fails.
+~ The 2025 IDSA guideline now calls a UTI **uncomplicated** when it is confined to the bladder, and **complicated** when it goes beyond it: fever, flank pain, a catheter or bacteria in the blood. Being male or having diabetes no longer makes it complicated by itself. Older books define it the other way.
+## Pyelonephritis
+**Fever, flank pain, vomiting, CVA tenderness.** White cell **casts**. Culture first, then **ciprofloxacin or levofloxacin** for 5 to 7 days, often after one dose of **ceftriaxone**. Hospital for vomiting, sepsis, **pregnancy** or a blockage.
+## Bacteria without symptoms
+[sort] Treat or leave alone?
+Treat: Pregnant woman at 12 weeks | Man about to have prostate surgery
+Leave alone: Nursing home resident with cloudy urine and no symptoms | Woman with diabetes and no symptoms | Person with a long-term catheter and no fever
+: New confusion alone in an older adult is not enough. Look for other causes, check hydration, and watch.
+In **pregnancy**, screen with a urine culture at the first visit. Use **cephalexin or amoxicillin-clavulanate**. Avoid nitrofurantoin and TMP-SMX in the first trimester if you have another choice, and at term. Confirm a cure.
+## Recurrent infection
+Two in 6 months or three in a year. After menopause, **vaginal estrogen** works well. Others: post-sex or daily antibiotic, methenamine, more water, cranberry.
+## Children
+Fever with no source under 2: think UTI, above all in girls and uncircumcised boys. Collect by **catheter**. A bag sample cannot prove infection. After the first febrile UTI from 2 to 24 months, get a **kidney ultrasound**.
+## Leaking
+| Type | Clue | First step |
+| **Stress** | Cough, laugh, lift | **Pelvic floor exercises** |
+| **Urge** | Sudden need | **Bladder training**, then mirabegron or an antimuscarinic |
+| **Overflow** | Dribbling, full bladder | Find the block. Check post-void residual |
+| **Functional** | Cannot get there in time | Help with moving and clothing |
+!! Antimuscarinics (oxybutynin) cause **confusion** in older adults. Beta-3 agonists are safer for the brain.
+?q An 84-year-old in assisted living has cloudy, smelly urine and a positive culture. She feels well and has no fever. What is best?
+= No antibiotic
+* Nitrofurantoin for 5 days
+* Ciprofloxacin for 7 days
+* Repeat the culture every week
+: This is asymptomatic bacteriuria. Treatment brings resistance and C. difficile, with no benefit.
+
+# kidney | Kidney disease and stones
+> Two numbers run the show: eGFR and the urine albumin-to-creatinine ratio.
+## Chronic kidney disease
+Kidney damage or eGFR under 60 for **more than 3 months**. Diabetes and hypertension cause most of it.
+[widget:ckd]
+- **ACE inhibitor or ARB** at the highest dose tolerated if there is albumin in the urine
+- **SGLT2 inhibitor** with or without diabetes, usually when eGFR is **20 or more**
+- **Statin**, blood pressure under 130/80
+- With type 2 diabetes: add a **GLP-1 receptor agonist** and **finerenone** when indicated
+- Avoid **NSAIDs**, and check contrast and drug doses
+**Refer** when eGFR is **under 30**, albumin ratio is over 300, eGFR drops quickly, potassium stays high, or the cause is unclear.
+**Late problems:** anemia (low erythropoietin), high phosphate, low vitamin D, high parathyroid hormone, acidosis.
+## Acute kidney injury
+Creatinine up by **0.3 in 48 hours** or by half in a week.
+[sort] Where is the problem?
+Before the kidney: Vomiting and diarrhea | Heart failure | BUN to creatinine ratio over 20
+In the kidney: Muddy brown casts | Red cell casts
+After the kidney: Enlarged prostate | Stone in a single kidney
+: Hold ACE inhibitors, ARBs, diuretics, metformin, SGLT2 inhibitors and NSAIDs when someone is vomiting or dehydrated.
+## Blood or protein in urine
+[cards]
+Cola-colored urine 1 to 3 weeks after a sore throat :: **Post-streptococcal glomerulonephritis.** Red cell casts, swelling, high pressure, low C3.
+Swelling, foamy urine, low albumin, high lipids :: **Nephrotic syndrome.** More than 3.5 g of protein a day. In a child, minimal change disease: steroids.
+Painless blood in the urine of a smoker :: **Bladder cancer** until shown otherwise. Cystoscopy and CT urogram.
+Blood on a dipstick, no red cells on the slide :: **Myoglobin** from muscle breakdown.
+Blood in the urine with a cold, at the same time :: **IgA nephropathy.**
+**Microscopic hematuria** is 3 or more red cells per high-power field. Being on a blood thinner does not explain it away.
+## Stones
+Sudden waves of flank pain into the groin, cannot sit still. **CT without contrast**, or **ultrasound** in pregnancy and children.
+- **Calcium oxalate** is most common: more water, **normal dietary calcium**, less salt and animal protein.
+- Under **5 mm** most pass. **5 to 10 mm:** tamsulosin may help.
+- **Stone with fever** is an emergency.
+## Potassium
+Over **6.5**, or with ECG changes (**tall peaked T waves**, wide QRS), needs the emergency department. Rule out a hemolyzed sample if it does not fit.
+?q A 60-year-old with diabetes has an eGFR of 48 and an albumin ratio of 220. He takes metformin and maximum losartan. What adds the most kidney protection?
+= Empagliflozin
+* Glipizide
+* Amlodipine
+* Lisinopril with the losartan
+: SGLT2 inhibitors slow kidney decline. An ACE inhibitor on top of an ARB brings high potassium and kidney injury.
+
+# malegu | Male genitourinary
+> A young man with sudden testicular pain has 6 hours. Everything else can wait.
+## Scrotal pain and lumps
+[sort] Torsion or epididymitis?
+Torsion: Sudden pain with vomiting | High testis | No cremasteric reflex
+Epididymitis: Slow start | Burning urine | Pain eases when lifted
+
+!! **Torsion:** straight to surgery. **Do not wait for an ultrasound** if the picture is clear. Best within **6 hours**.
+[cards]
+Epididymitis under 35 :: Chlamydia and gonorrhea. **Ceftriaxone 500 mg IM once plus doxycycline for 10 days.** Treat partners.
+Epididymitis at 35 or older, with no STI risk :: Gut bacteria. **Levofloxacin for 10 days.** Add ceftriaxone if there is anal sex.
+Hydrocele :: Smooth, **lets light through**. Normal in babies until about age 1.
+Varicocele :: "Bag of worms", usually **left**, bigger when standing. New on the right only: look for a kidney or abdominal mass.
+Testicular cancer :: **Painless hard lump**, 15 to 35, risk with undescended testis. Ultrasound now.
+Undescended testis :: Refer by **6 months**.
+Paraphimosis :: Foreskin stuck behind the head. Emergency.
+## Prostate
+**BPH:** weak stream, hesitancy, night urination, dribbling. Smooth, rubbery, enlarged. Score with the **AUA symptom index**.
+| Drug | Works in | Note |
+| **Alpha blocker** (tamsulosin) | Days | Dizziness. Tell the eye surgeon before cataract surgery |
+| **5-alpha reductase inhibitor** (finasteride) | **6 months** | Large prostates. **Halves the PSA**, so double the reading |
+| **Tadalafil daily** | Weeks | Helps BPH and erections. Not with nitrates |
+**Avoid** decongestants, antihistamines and anticholinergics: they can stop the flow completely.
+- **Acute prostatitis:** fever, chills, **very tender, boggy** prostate. **Do not massage it.** Fluoroquinolone or TMP-SMX for 2 to 4 weeks.
+- **Chronic prostatitis:** repeat infections with the same germ. 4 to 6 weeks.
+- **Prostate cancer:** hard, uneven nodule. Often no symptoms. Refer for a high PSA or an abnormal exam. New **back pain** may be spread to bone.
+## Erections and testosterone
+**Erectile dysfunction can be the first sign of heart disease.** Check glucose, lipids, pressure and morning testosterone. PDE5 inhibitors are first. **Never with nitrates.** An erection over **4 hours** is an emergency.
+**Low testosterone:** symptoms **plus two early morning** low values. Watch **hematocrit** (stop above 54%) and PSA. It lowers sperm count.
+?q A 15-year-old has had severe left testicular pain for 2 hours and is vomiting. The testis sits high, and there is no cremasteric reflex. What do you do?
+= Send him for emergency surgical care now
+* Order an ultrasound for tomorrow
+* Give ceftriaxone and doxycycline
+* Advise ice and a scrotal support
+: This is torsion. Every hour lowers the chance of saving the testis.
+
+# dm | Diabetes: find it and follow it
+> Know the cutoffs cold. Then know what every diabetes visit includes.
+## Diagnose
+| Test | Prediabetes | Diabetes |
+| **A1C** | 5.7 to 6.4% | **6.5% or more** |
+| **Fasting glucose** | 100 to 125 | **126 or more** |
+| **2-hour glucose tolerance** | 140 to 199 | **200 or more** |
+| **Random with symptoms** | | **200 or more** |
+[widget:a1c]
+Without clear symptoms, you need **two abnormal results**, from the same sample or on two days. A1C misleads with **anemia, sickle cell disease, recent blood loss or transfusion, pregnancy and dialysis**.
+**Screen** adults from **35** every 3 years, and earlier with overweight plus a risk factor. Screen children from **10 or puberty** with overweight and a risk factor.
+[sort] Type 1 or type 2?
+Type 1: Fast onset, weight loss, ketones | GAD antibodies positive
+Type 2: Dark velvety skin folds (acanthosis nigricans) | Slow onset, overweight
+: An adult who looks like type 2 but soon needs insulin may have **slow autoimmune diabetes**. Check GAD antibodies.
+## Every visit and every year
+[checklist] Diabetes follow-up
+* A1C every 3 months, or every 6 months when at goal
+* Blood pressure at each visit, goal under 130/80
+* Urine albumin ratio and eGFR once a year
+* Dilated eye exam: at diagnosis in type 2, within 5 years in type 1, then every 1 to 2 years
+* Foot exam with a **10 g monofilament** once a year, and a look at the feet each visit
+* Statin, tobacco, dental care, mood and sleep
+Vaccines: flu, pneumococcal, hepatitis B, COVID-19, zoster, and RSV by age and risk
+Self-management education at diagnosis and each year
+## Goals
+- **A1C under 7%** for most adults. **Under 8%** with frailty, many illnesses or severe low sugars.
+- Before meals **80 to 130**, and under **180** one to two hours after starting a meal.
+- On a sensor: **over 70% of time** from 70 to 180, and **under 4%** below 70.
+## Low blood sugar
+Shaky, sweaty, hungry, confused. **Beta blockers hide most signs except sweating.**
+[order] Glucose of 58 in an awake patient
+Give 15 g of fast sugar (4 ounces of juice)
+Wait 15 minutes and recheck
+Repeat if still under 70
+Eat a snack or meal once normal
+Look for the cause and adjust treatment
+: Cannot swallow or will not wake: **glucagon**, and call 911.
+## High blood sugar emergencies
+| | DKA | Hyperosmolar state |
+| **Who** | Type 1, and SGLT2 users | Older, type 2 |
+| **Glucose** | 200 or more, or known diabetes | Often **over 600** |
+| **Ketones and acid** | **Yes**, fruity breath, deep breathing | Little or none |
+| **Mind** | Often awake | **Confused** |
+**Sick days:** never stop **basal insulin**. Check glucose and ketones often, and drink. Stop SGLT2 inhibitors.
+?q A well 48-year-old has an A1C of 6.7% and a fasting glucose of 131 from the same blood draw. What do you conclude?
+= She has diabetes
+* She has prediabetes
+* She must have a glucose tolerance test first
+* The tests must be repeated in 3 months
+: Two different tests above the cutoff in one sample confirm it.
+
+# dmmeds | Diabetes drugs
+> Pick the drug for the heart, the kidneys and the weight, and not only for the A1C.
+## Choose by the patient
+[widget:dmchoice]
+| If the person has | Use |
+| **Heart failure** | **SGLT2 inhibitor** |
+| **Heart attack, stroke or high risk** | **GLP-1 receptor agonist and/or SGLT2 inhibitor** |
+| **Kidney disease** | **SGLT2 inhibitor** and/or **GLP-1 receptor agonist** |
+| **Obesity** | **Tirzepatide or semaglutide** |
+| **Fatty liver with scarring** | **GLP-1 receptor agonist** or tirzepatide |
+| **Cost is the limit** | Metformin, sulfonylurea, pioglitazone, human insulin |
+These choices do not depend on the A1C or on metformin.
+## Learn each class
+[cards]
+Metformin :: Lowers liver glucose output. No low sugars. Upset stomach, **low B12**. **Stop at eGFR under 30**, and do not start at 30 to 44. Rare lactic acidosis.
+SGLT2 inhibitors (-gliflozin) :: Glucose leaves in urine. **Yeast infections**, low volume, and **ketoacidosis with near-normal glucose**. Stop 3 to 4 days before surgery.
+GLP-1 receptor agonists (-tide) :: More insulin, slower stomach, less hunger. Nausea. Avoid with **medullary thyroid cancer or MEN2**. Caution with past pancreatitis and active retinopathy.
+Tirzepatide :: Acts on GIP and GLP-1 receptors. Strongest weight loss of the group. Oral birth control may work less well for 4 weeks after each dose change.
+DPP-4 inhibitors (-gliptin) :: Mild and weight neutral. Do **not** combine with a GLP-1 drug. Saxagliptin raises heart failure risk.
+Sulfonylureas (glipizide) :: Cheap. **Low sugars** and weight gain. Avoid glyburide in older adults.
+Pioglitazone :: Insulin sensitizer. **Not in heart failure.** Fluid, fractures, weight gain, bladder cancer concern.
+[sort] Weight up or down?
+Weight down: Semaglutide | Empagliflozin | Tirzepatide
+Weight up: Glipizide | Pioglitazone | Insulin
+
+## Insulin
+| Type | Starts | Peaks | Lasts |
+| **Rapid** (lispro, aspart) | 15 minutes | 1 to 2 hours | 3 to 5 hours |
+| **Regular** | 30 minutes | 2 to 4 hours | 6 to 8 hours |
+| **NPH** | 2 hours | 4 to 12 hours | 12 to 18 hours |
+| **Long** (glargine, degludec) | 2 to 4 hours | Nearly flat | 24 hours or more |
+[widget:insulin]
+**Try a GLP-1 receptor agonist before insulin** in most people with type 2. Start insulin first if there is **weight loss, ketones, A1C over 10% or glucose of 300 or more**.
+**Start basal insulin** at **10 units, or 0.1 to 0.2 units/kg**, a day. Add **2 units every 3 days** until the fasting glucose is at goal. If the dose passes about **0.5 units/kg**, add a GLP-1 drug or mealtime insulin and do not keep raising it.
+**High in the morning?** Check at **3 a.m.** Low then means too much night insulin. Normal or high then is the **dawn phenomenon**.
+~ Rotate injection sites. Lumps from repeated shots make insulin absorb unevenly.
+!! In **pregnancy**, insulin is first choice. Stop GLP-1 drugs, SGLT2 inhibitors, statins and ACE inhibitors before or as soon as pregnancy is planned or found.
+?q A 63-year-old with type 2 diabetes and HFrEF takes metformin. A1C is 6.9%. What do you add?
+= Dapagliflozin
+* Nothing, because A1C is under 7%
+* Pioglitazone
+* Saxagliptin
+: An SGLT2 inhibitor treats the heart failure at any A1C. Pioglitazone and saxagliptin can make heart failure worse.
+
+# thyroid | Thyroid and parathyroid
+> Start with TSH. It moves opposite to the thyroid.
+## Read the labs
+[widget:thyroid]
+| | TSH | Free T4 |
+| **Primary hypothyroidism** | High | Low |
+| **Subclinical hypothyroidism** | High | Normal |
+| **Hyperthyroidism** | Low | High |
+| **Subclinical hyperthyroidism** | Low | Normal |
+| **Pituitary problem** | Low or normal | Low |
+**Biotin** supplements can distort the tests. Stop them for at least 2 days first.
+[sort] Too little or too much?
+Hypothyroid: Cold, tired, weight gain | Constipation | Slow reflexes | Heavy periods
+Hyperthyroid: Heat intolerance, weight loss | Tremor | Fast heart, atrial fibrillation | Lid lag
+: In **older adults** hyperthyroidism may show only as weight loss, low mood or atrial fibrillation.
+## Hypothyroidism
+**Hashimoto** disease is the main cause: **TPO antibodies**. Treat with **levothyroxine**.
+- About **1.6 mcg/kg** a day in healthy adults. Start at **25 to 50 mcg** if older, and 12.5 to 25 with heart disease.
+- Take on an **empty stomach**, 30 to 60 minutes before breakfast, **4 hours** from calcium or iron.
+- Recheck TSH in **6 to 8 weeks**, then yearly.
+- **Subclinical:** treat if TSH is **over 10**, in pregnancy, or with symptoms and a clear reason.
+- **Pregnancy:** needs rise by about **25 to 30%**. Raise the dose as soon as the test is positive, and check every 4 weeks.
+!! Too much levothyroxine causes **atrial fibrillation and bone loss**.
+## Hyperthyroidism
+**Graves disease:** goiter, bulging eyes, thick shins, TSH receptor antibodies. Take the edge off with a **beta blocker** and refer.
+- **Methimazole** for most. **Propylthiouracil** in the **first trimester** and in thyroid storm.
+- Both can wipe out white cells: **fever or sore throat means a CBC now**.
+- **Radioactive iodine** never in pregnancy or breastfeeding.
+- **Painful** thyroid after a virus: subacute thyroiditis. NSAIDs.
+- **Thyroid storm:** high fever, racing heart, confusion. Call 911.
+## Nodules
+TSH and **ultrasound** first. If TSH is **low**, do an uptake scan, as hot nodules are rarely cancer. If normal or high, **fine-needle aspiration** by size and ultrasound pattern. Worry about a hard, fixed or fast-growing nodule, a hoarse voice, neck nodes, childhood radiation, or age under 20.
+## Calcium
+[cards]
+High calcium, high or normal PTH :: **Primary hyperparathyroidism.** "Stones, bones, groans and psychiatric overtones."
+High calcium, low PTH :: **Cancer**, too much vitamin D, sarcoidosis.
+Low calcium :: Tingling around the mouth, cramps, **Chvostek and Trousseau** signs. Often after thyroid surgery. Check magnesium.
+Thiazides :: Raise blood calcium.
+?q A 74-year-old with coronary disease has a TSH of 18 and a low free T4. How do you start?
+= Levothyroxine 12.5 to 25 mcg a day
+* Levothyroxine 1.6 mcg/kg a day
+* Methimazole 10 mg a day
+* No treatment until TSH is over 20
+: A full dose raises oxygen demand and can bring on angina. Start low and raise it every 6 to 8 weeks.

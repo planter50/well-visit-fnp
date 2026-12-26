@@ -1,1 +1,51 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Well Visit</title><body style="font:18px/1.5 sans-serif;margin:3rem auto;max-width:36rem;padding:0 1rem"><h1>Well Visit</h1><p>A free study site for the FNP-BC exam. It is being built now and will be here soon.</p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Well Visit | Free FNP-BC family nurse practitioner study guide</title>
+<meta name="description" content="Free interactive study guide for the ANCC Family Nurse Practitioner exam (FNP-BC): 54 lessons, endless practice questions, heart and lung sounds, clinic visits and a full-length practice exam.">
+<meta name="theme-color" content="#7a1147">
+<meta property="og:title" content="Well Visit: free FNP-BC study guide">
+<meta property="og:description" content="54 lessons, endless practice questions, heart and lung sounds, clinic visits and a full-length practice exam. No sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://planter50.github.io/well-visit-fnp/">
+<meta property="og:image" content="https://planter50.github.io/well-visit-fnp/icons/share.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" onclick="event.preventDefault();document.querySelector('#main h1')?.focus()">Skip to content</a>
+<header class="top">
+  <div class="topin">
+    <a class="brand" href="#/"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 3V26H28" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 21C13 13 19 9.500 27 8" fill="none" stroke="#9cc9ff" stroke-width="2" stroke-linecap="round"/><path d="M8 22C13 18 17 11 24.500 4.500" fill="none" stroke="#fff" stroke-width="2.800" stroke-linecap="round"/><circle cx="24.500" cy="4.500" r="3" fill="#ffc93c"/></svg>Well Visit</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/learn" data-nav="learn">Lessons</a><a href="#/practice" data-nav="practice">Practice</a><a href="#/cards" data-nav="cards">Flashcards</a><a href="#/cases" data-nav="cases">Visits</a><a href="#/drills" data-nav="drills">Skills lab</a><a href="#/exam" data-nav="exam">Exam</a><a href="#/ref" data-nav="ref">Reference</a><a href="#/plan" data-nav="plan">Plan</a><a href="#/progress" data-nav="progress">Progress</a><a class="keep" href="#/search" data-nav="search">Search</a>
+    </nav>
+  </div>
+</header>
+<main id="main"><p class="loading">Loading the study files...</p><noscript><p>Well Visit needs JavaScript to run its quizzes and lessons. Turn it on and reload the page.</p></noscript></main>
+<footer class="foot"><div>
+  <p><strong>Study aid only.</strong> Well Visit is for people studying for the exam. It is not medical advice and must not be used to treat a real patient. Check doses and guidelines at the source. It is not affiliated with or endorsed by ANCC or the American Nurses Association, and it contains no real exam questions.</p>
+  <p><a href="#/ref/resources">Sources and free resources</a> &nbsp; <a href="https://github.com/planter50/well-visit-fnp">Code on GitHub</a> &nbsp; <a href="privacy.html">Privacy</a> &nbsp; <a href="https://github.com/planter50/well-visit-fnp/issues/new">Report a mistake</a></p>
+</div></footer>
+<nav class="tabs" aria-label="Quick links">
+  <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>Home</a>
+  <a href="#/learn" data-nav="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-2-6-2-9-1v14c3-1 7-1 9 1 2-2 6-2 9-1V5c-3-1-7-1-9 1zm0 0v14"/></svg>Lessons</a>
+  <a href="#/practice" data-nav="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l2 2 3-4M4 13l2 2 3-4M4 20l2 2 3-4M13 6h8M13 13h8M13 20h8"/></svg>Practice</a>
+  <a href="#/exam" data-nav="exam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Exam</a>
+  <a href="#/more" data-nav="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</a>
+</nav>
+<div id="toast" aria-hidden="true"></div><div id="live" class="sr" aria-live="polite"></div>
+<script>
+// Plain old JavaScript on purpose: tells people with a very old browser what to do.
+if (!Array.prototype.at || !window.CSS || !CSS.supports('aspect-ratio', '1')) {
+  document.getElementById('main').innerHTML = '<div class="page"><h1>Your browser needs an update</h1><p>Well Visit cannot run in this version. On Android, update <strong>Android System WebView</strong> and <strong>Chrome</strong> in the Play Store. On other devices, update your browser or your system software. Then open Well Visit again.</p></div>';
+}
+</script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

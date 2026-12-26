@@ -1,0 +1,260 @@
+# gyn | Breast and gynecology
+> Any new breast lump gets a workup. Any bleeding after menopause gets a workup.
+## Breast
+[order] A new breast lump
+History and clinical exam
+Ultrasound under 30, or diagnostic mammogram with ultrasound at 30 and older
+Core needle biopsy if solid or suspicious
+Match the exam, the picture and the biopsy
+: This is the **triple test**. A normal mammogram does **not** clear a lump you can feel.
+[sort] Worry or probably benign?
+Worry: Hard, fixed, irregular | Bloody discharge from one duct | Orange-peel skin | Scaly nipple that does not heal
+Probably benign: Rubbery, mobile lump in a 20-year-old | Tender lumps before each period | Milky discharge from both sides
+: Bilateral milky discharge calls for a pregnancy test, **prolactin and TSH**.
+**Mastitis:** hot, red wedge and fever while breastfeeding. **Keep feeding.** NSAIDs and ice, then **dicloxacillin or cephalexin** if not better in a day. If it does not clear, think of an abscess or **inflammatory breast cancer**.
+## After an abnormal cervical test
+| Result | Usual next step |
+| **HPV positive, type 16 or 18** | **Colposcopy** |
+| **HPV positive, other type, normal Pap** | Repeat HPV test in 1 year |
+| **ASC-US, HPV negative** | Repeat HPV or both tests in 3 years |
+| **ASC-US, HPV positive** | Colposcopy, unless a recent HPV test was negative |
+| **Ages 21 to 24, ASC-US or LSIL** | Repeat Pap in **1 year** |
+| **HSIL** | Colposcopy, or treat right away at 25 and older if not pregnant |
+| **Atypical glandular cells** | Colposcopy **and** endocervical sampling. Add endometrial biopsy at 35 and older |
+The ASCCP uses a **risk calculator** that includes past results. Use it for real patients.
+## Abnormal bleeding
+**Pregnancy test first.** Then CBC, TSH, and think **PALM-COEIN** (structure, then other causes).
+!! **Endometrial biopsy** at **45 or older** with abnormal bleeding, or younger with obesity, PCOS or failed treatment.
+[cards]
+Polycystic ovary syndrome :: **Two of three:** irregular ovulation, high androgens, many follicles on ultrasound (or high AMH in adults). Screen glucose, lipids and pressure. Combined pills for cycles, metformin for glucose, **letrozole** to conceive.
+Endometriosis :: Painful periods, **pain with deep sex**, infertility. NSAIDs and hormones first.
+Fibroids :: Heavy periods, bulky uneven uterus. More common in Black women.
+Primary dysmenorrhea :: Cramps from the first years, normal exam. **NSAID a day before** bleeding, or pills.
+Ovarian torsion :: Sudden one-sided pain with vomiting. Emergency.
+Ovarian cancer :: Bloating, early fullness, urinary urgency that lasts. A **palpable ovary after menopause** is never normal.
+PMDD :: Severe mood symptoms in the week before a period. SSRI daily or for 2 weeks a cycle.
+Lichen sclerosus :: White, thin, itchy vulvar skin. **Clobetasol.** Watch for cancer.
+**No period by 15**, or missing for 3 months: pregnancy test, FSH, TSH, prolactin. Ask about exercise, eating and stress.
+?q A 26-year-old has a firm, mobile, 2 cm breast lump. What is the first imaging test?
+= Breast ultrasound
+* Screening mammogram
+* Breast MRI
+* None until she is 40
+: Dense tissue under 30 hides lumps on a mammogram. Ultrasound shows whether it is solid or a cyst.
+
+# contra | Contraception
+> Match the method to the medical history first, and then to what the person wants.
+## How well it works
+| Tier | Typical failure in a year | Methods |
+| **Best** | Under 1% | **Implant, IUD, sterilization** |
+| **Good** | 4 to 7% | Injection, pill, patch, ring |
+| **Less** | 13% or more | Condoms, diaphragm, withdrawal, fertility awareness |
+**Condoms** are the only method that also protects from STIs.
+## Who can use estrogen?
+[widget:mec]
+[sort] Combined pill: safe or not?
+Do not use (category 4): Migraine with aura | Smokes 20 a day at age 36 | Past pulmonary embolism | Pressure of 165/100
+Usually fine: Obesity with no other risk | Tension headaches | Smokes 5 a day at age 24
+: Also category 4: under 21 days after birth, breast cancer, stroke, coronary disease, lupus with antiphospholipid antibodies, severe cirrhosis.
+**Warning signs on estrogen, ACHES:** **a**bdominal pain, **c**hest pain, **h**eadache, **e**ye problems, **s**evere leg pain.
+## Each method
+[cards]
+Copper IUD :: Up to 10 years or more. No hormones. **Heavier periods.** Not in Wilson disease. Best emergency contraception.
+Hormonal IUD :: Up to 8 years with the 52 mg device. **Lighter periods.** Treats heavy bleeding.
+Implant :: 3 to 5 years. Irregular bleeding is the main reason for removal.
+Injection (DMPA) :: Every **13 weeks**. Weight gain, bone loss, and **slow return of fertility** (about 10 months).
+Progestin-only pill :: Good in breastfeeding, over 35 and smoking, or migraine with aura. Norethindrone must be within **3 hours**. One type (norgestrel) is sold over the counter.
+Patch and ring :: Same limits as the combined pill. Clot risk may be higher with the patch.
+**Start any day** if pregnancy is reasonably ruled out. Use backup for **7 days** (2 days for norethindrone or norgestrel pills).
+## Missed combined pills
+[sort] What should she do?
+One pill late or missed: Take it now and go on | No backup needed
+Two or more missed: Take the latest one now | Use condoms for 7 days
+: If two or more were missed in the **last hormone week**, skip the placebo week and start a new pack.
+## Emergency contraception
+| Method | Within | Note |
+| **Copper IUD** | 5 days | Most effective, at any weight |
+| **Ulipristal** | **5 days** | Better than levonorgestrel at higher weight. Wait **5 days** to start hormones |
+| **Levonorgestrel** | 3 days | Over the counter, any age |
+**Rifampin and some seizure drugs** make pills, patches, rings and implants fail. IUDs and the injection still work.
+~ Offer pain relief for IUD placement. Since 2024 the CDC suggests lidocaine as a gel, spray or block.
+?q A 37-year-old smokes a pack a day and wants birth control. Which method is the safest hormonal choice?
+= A hormonal IUD
+* A combined pill
+* The vaginal ring
+* The patch
+: At 35 or older with 15 or more cigarettes a day, estrogen is category 4.
+
+# sti | STIs and vaginitis
+> Know the first-line drug, what to do for partners and which ones to report.
+## Vaginal discharge
+[widget:wetprep]
+| | Discharge | pH | Microscope | Treat |
+| **Bacterial vaginosis** | Thin, gray, **fishy** | **Over 4.5** | **Clue cells** | Metronidazole 500 mg twice a day, 7 days |
+| **Trichomonas** | Yellow-green, frothy, **strawberry cervix** | **Over 4.5** | **Moving** parasites | Women: metronidazole 500 mg twice a day, **7 days**. Men: 2 g once |
+| **Candida** | Thick, white, **itch** | **Normal**, 4 to 4.5 | Hyphae on KOH | Fluconazole 150 mg once. **Topical for 7 days in pregnancy** |
+**Partners:** treat for **trichomonas**. Not needed for candida. For repeated bacterial vaginosis, treating a male partner is a newer option.
+## First-line treatment (CDC)
+| Infection | Treatment |
+| **Gonorrhea** | **Ceftriaxone 500 mg IM once** (1 g at 150 kg or more) |
+| **Chlamydia** | **Doxycycline 100 mg twice a day, 7 days.** In **pregnancy: azithromycin 1 g** |
+| **Syphilis**, early (under 1 year) | **Benzathine penicillin G 2.4 million units IM once** |
+| **Syphilis**, late or unknown | The same dose **weekly for 3 weeks** |
+| **Herpes**, first episode | Valacyclovir 1 g twice a day, 7 to 10 days |
+| **Pelvic inflammatory disease** | **Ceftriaxone + doxycycline + metronidazole, 14 days** |
+| **Chancroid** | Azithromycin 1 g |
+If chlamydia is not ruled out with gonorrhea, add doxycycline. **Retest at 3 months**, because reinfection is common. Throat gonorrhea needs a **test of cure** at 7 to 14 days. In pregnancy, test chlamydia for cure at about 4 weeks.
+## Syphilis
+[sort] Which stage?
+Primary: **Painless** ulcer (chancre)
+Secondary: Rash on the **palms and soles** | Moist flat warts (condylomata lata) | Patchy hair loss
+Latent: Positive blood test, no signs
+Tertiary: Aorta damage | Gummas
+: Eyes, ears and nerves can be affected at **any** stage, and need IV penicillin.
+**RPR or VDRL** falls with treatment: a **fourfold drop** (1:32 to 1:8) means success. **Treponemal** tests usually stay positive for life. In **pregnancy, only penicillin** will do: desensitize if allergic. Fever within 24 hours of the first dose is the **Jarisch-Herxheimer reaction**, not an allergy.
+[cards]
+Painful genital ulcer :: **Herpes** (grouped, shallow) or **chancroid** (deep, pus).
+Painless genital ulcer :: **Syphilis**, or lymphogranuloma venereum.
+Cervical motion tenderness :: **Pelvic inflammatory disease.** Treat on suspicion. It scars tubes and raises ectopic risk.
+Right upper pain with PID :: Fitz-Hugh-Curtis syndrome.
+Genital warts :: HPV **6 and 11**. Imiquimod, podofilox or freezing. No podofilox or imiquimod in pregnancy.
+Hot joint, tendon pain, skin pustules :: Disseminated gonorrhea.
+## Prevent and report
+- **Report in every state:** chlamydia, gonorrhea, syphilis, HIV, chancroid.
+- **Expedited partner therapy** is legal in most states.
+- **Doxy-PEP:** doxycycline 200 mg within 72 hours after sex, for men who have sex with men and transgender women with a recent bacterial STI.
+- No sex for **7 days** after treatment, and until partners are treated.
+?q A 22-year-old at 10 weeks of pregnancy has chlamydia. What do you give?
+= Azithromycin 1 g once
+* Doxycycline for 7 days
+* Levofloxacin for 7 days
+* Ceftriaxone 500 mg once
+: Doxycycline and quinolones are avoided in pregnancy. Test for cure in about 4 weeks.
+
+# preg | Pregnancy and after
+> Know the calendar, the danger signs and the drugs to stop.
+## The due date
+[widget:edd]
+**Naegele rule:** first day of the last period, **minus 3 months, plus 7 days**. First-trimester ultrasound is the most accurate.
+[sort] Which sign of pregnancy?
+Presumptive (she notices): No period | Nausea
+Probable (you find): Positive hCG | Soft cervix (Goodell), blue cervix (Chadwick)
+Positive (proves it): Heartbeat | Fetus on ultrasound
+
+## The calendar
+| Weeks | What happens |
+| **First visit** | Blood type and antibody, CBC, rubella, **HIV, syphilis, hepatitis B and C**, urine culture, STI tests |
+| **10 and later** | Cell-free DNA screening |
+| **12 to 28 (best before 16)** | **Aspirin 81 mg** if at high risk of preeclampsia |
+| **18 to 22** | Anatomy ultrasound |
+| **24 to 28** | **Glucose test.** Repeat CBC, syphilis test |
+| **27 to 36** | **Tdap** |
+| **28** | **Rh immune globulin** if Rh negative |
+| **32 to 36** | RSV vaccine from September to January |
+| **36 to 37** | **Group B strep** swab |
+**Fundal height:** at the pubic bone at **12**, the navel at **20**, then about 1 cm per week. More than 3 cm off needs an ultrasound.
+**Folic acid 0.4 to 0.8 mg** from a month before. **4 mg** after a baby with a neural tube defect.
+[widget:pregtime]
+## Danger signs
+!! **Preeclampsia:** **140/90 or more after 20 weeks**, with protein in the urine **or** low platelets, kidney or liver trouble, headache or vision change. At **160/110**, treat within 30 to 60 minutes. It can also start **up to 6 weeks after birth**.
+[sort] Bleeding in pregnancy
+Placenta previa: Painless, bright red, third trimester. **No vaginal exam**
+Placental abruption: Painful, hard uterus, trauma, cocaine or hypertension
+Ectopic pregnancy: One-sided pain at 6 to 8 weeks, empty uterus on ultrasound
+Molar pregnancy: Very high hCG, uterus too large, snowstorm on ultrasound
+
+In early normal pregnancy, **hCG** rises by at least about **half in 48 hours**.
+## Medicines
+[sort] Safe or stop?
+Usually safe: Acetaminophen for fever | Penicillins and cephalosporins | Labetalol | Insulin | Levothyroxine
+Stop or avoid: Lisinopril | Warfarin | Isotretinoin | Ibuprofen after 20 weeks | Doxycycline
+
+**Nausea:** small meals, **vitamin B6 with doxylamine**. **Rubella and varicella** vaccines wait until after birth.
+## After birth
+- Contact within **3 weeks**, and a full visit by **12 weeks**. See people with severe hypertension within 72 hours.
+- **Bleeding** that soaks a pad an hour, fever, chest pain, severe headache or thoughts of harm: emergency care.
+- **Gestational diabetes:** glucose tolerance test at **4 to 12 weeks**, then every 1 to 3 years.
+- **Breastfeeding only** for about 6 months, then with foods.
+?q Her last period began on August 10. By the Naegele rule, when is she due?
+= May 17
+* May 3
+* June 17
+* April 17
+: August minus 3 months is May. 10 plus 7 is 17.
+
+# meno | Menopause
+> A diagnosis you make by history. Treat the symptoms, and work up any bleeding.
+## Make the diagnosis
+**12 months without a period**, at a median age of **51**. Over 45 with typical symptoms, you do **not** need an FSH. Under **40**, it is primary ovarian insufficiency: test FSH twice, and offer hormones until about 51.
+**Perimenopause** can last years. Pregnancy is still possible, so keep up **contraception** until menopause is sure.
+## Hot flashes
+[sort] Hormone therapy: good choice or not?
+Good choice: Age 53 with severe hot flashes, 2 years after her last period, healthy
+Avoid: Past breast cancer | Past blood clot or stroke | Unexplained vaginal bleeding | Active liver disease
+: Benefit is best **under 60 or within 10 years** of the last period.
+- **With a uterus:** estrogen **plus a progestogen**, to prevent endometrial cancer. **Without:** estrogen alone.
+- **Patches** carry less clot risk than pills.
+- It also protects bone. It is not given to prevent heart disease or dementia.
+~ In November 2025 the FDA began removing most of the boxed warning on menopausal hormones (heart disease, breast cancer and dementia). The warning about **endometrial cancer with estrogen alone** stays. Older questions may still use the old warning.
+| Without hormones | Note |
+| **Fezolinetant** | Blocks NK3. **Liver tests** before and during |
+| **Elinzanetant** | Blocks NK1 and NK3. Sleepiness |
+| **Paroxetine 7.5 mg, venlafaxine, escitalopram** | **No paroxetine with tamoxifen** |
+| **Gabapentin at night** | Helps sleep |
+## Dryness and urinary symptoms
+**Genitourinary syndrome of menopause:** dryness, painful sex, urgency, repeat UTIs. Moisturizers and lubricants, then **low-dose vaginal estrogen**. It does not need a progestogen.
+## Bleeding after menopause
+!! **Any bleeding after menopause is endometrial cancer until shown otherwise.** Do a **transvaginal ultrasound** or **endometrial biopsy**. A lining of **4 mm or less** is reassuring for a first episode. Thicker, or bleeding again: biopsy. A thin lining may miss cancer in Black women, so keep a low bar for biopsy.
+Risk rises with **obesity**, estrogen alone, tamoxifen, PCOS, Lynch syndrome and never having been pregnant.
+## Check at this age
+Bone density by 65 or earlier with risk, mammogram, lipids, glucose, colon screening, mood, sleep, and sexual health.
+?q A 54-year-old with a uterus wants treatment for severe hot flashes. She is healthy and had her last period 18 months ago. What is best?
+= Estradiol patch with oral micronized progesterone
+* Estradiol patch alone
+* Vaginal estrogen cream alone
+* Tamoxifen
+: With a uterus she needs a progestogen. Vaginal estrogen does not treat hot flashes.
+
+# teen | Teens
+> Time alone with the patient, clear rules about privacy, and a few numbers about puberty.
+## Start the visit
+Explain **confidentiality** at the start, with parent and teen in the room. Then see the teen **alone**. You must break confidence for **danger to self or others, or abuse**.
+**HEEADSSS:** home, education, eating, activities, drugs, sexuality, suicide and mood, safety. Begin with the easy topics.
+In most states, minors can consent on their own to **STI care, birth control, pregnancy care**, and some mental health and substance use care. Rules differ, so **know your state**.
+[sort] Keep private or act?
+Keep private: Asks for birth control | Tried alcohol once at a party
+Act and tell: Plans to end his life | An uncle touches her sexually
+: Laws about what a parent may see in an online portal differ too.
+## Puberty
+[widget:tanner]
+[order] Usual order in girls
+Breast buds
+Pubic hair
+Growth spurt
+First period
+: The first period comes about **2 to 2.5 years after breast buds**. In boys, **testicular growth** is first.
+- **Early:** before **8** in girls or **9** in boys. **Late:** no breast buds by **13**, or no testicular growth by **14**.
+- **Gynecomastia** in a boy at mid-puberty is common, tender, and clears in 6 to 24 months. Look further if it is large, hard or before puberty.
+## At every yearly visit
+[checklist] Teen well visit
+* Time alone, HEEADSSS, depression screen from 12
+* Blood pressure and BMI
+* Vaccines: Tdap, HPV, MenACWY, MenB talk, flu
+* Chlamydia and gonorrhea tests if sexually active
+* HIV at least once from 15
+Lipids once at 9 to 11 and again at 17 to 21
+Screen for tobacco, vaping, alcohol and drugs
+Seat belt, helmet, phone and driving, sunscreen, firearm storage
+No Pap test before 21
+
+**Injuries** are the leading cause of death in teens, from cars and firearms.
+## Sports clearance
+Stop and refer for: **chest pain or fainting with exercise**, sudden death under 50 in the family, a murmur louder on standing, Marfan features, or one of a pair of organs missing (talk about protection).
+**Relative energy deficiency in sport:** low energy intake, missing periods, stress fractures.
+**One testicle, one kidney, controlled asthma or epilepsy** do not rule out most sports. **Mono with a large spleen, fever or recent concussion** does.
+?q A 15-year-old asks you for STI testing and begs you not to tell her mother. She reports no abuse. In most states, what can you do?
+= Test and treat her with her own consent
+* Call her mother before any test
+* Refuse until a parent signs
+* Test her and then inform her mother
+: Every state lets minors consent to STI care, though age limits differ. Encourage her to talk with a trusted adult.

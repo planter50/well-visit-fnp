@@ -1,0 +1,10 @@
+{
+  "appId": "io.github.planter50.wellvisitfnp",
+  "appName": "Well Visit",
+  "webDir": "www",
+  "backgroundColor": "#7a1147",
+  "plugins": {
+    "SystemBars": { "insetsHandling": "css", "style": "DARK", "initialViewportFitValueHint": "cover" },
+    "LocalNotifications": { "smallIcon": "ic_stat_wellvisit", "iconColor": "#a8135d" }
+  }
+}

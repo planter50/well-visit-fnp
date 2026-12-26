@@ -1,0 +1,256 @@
+# headache | Headache
+> Three common types, one list of red flags, and a few drugs that must not be mixed with the wrong patient.
+## Which headache?
+[sort] Match the pattern
+Migraine: One side, throbbing, nausea, light hurts, 4 to 72 hours
+Tension: Both sides, tight band, no nausea, can keep working
+Cluster: Around one eye, tearing, pacing the room, 15 minutes to 3 hours
+Medication overuse: Daily headache with triptans 10 or more days a month
+
+**Aura** builds over 5 to 60 minutes: zigzag lights, blind spots, tingling. A stroke is sudden and takes function away.
+## Red flags
+[widget:snoop]
+!! **Thunderclap headache**, the worst of a life at its peak in under a minute: **subarachnoid hemorrhage**. Call 911. CT first, then lumbar puncture or CT angiography if needed.
+Routine imaging is not needed for a typical migraine with a normal exam.
+## Treat the attack
+- **Mild:** NSAID or acetaminophen with caffeine
+- **Moderate to severe:** a **triptan** early. Add an antiemetic
+- **Gepants** (ubrogepant, rimegepant) do not narrow blood vessels
+- Limit triptans to **under 10 days a month** and simple painkillers to under 15
+!! **No triptans** with coronary disease, stroke, uncontrolled hypertension, or basilar or hemiplegic migraine. Not within 24 hours of an ergot.
+## Prevent it
+For **4 or more** headache days a month, or attacks that disable.
+[cards]
+Propranolol, metoprolol :: Good with hypertension or anxiety. Not in asthma.
+Topiramate :: Weight loss, tingling, **kidney stones**, word-finding trouble. **Birth defects.**
+Amitriptyline :: Good with poor sleep. Dry mouth, weight gain. Avoid in older adults.
+Candesartan :: A choice for people who cannot take beta blockers. Not in pregnancy.
+CGRP antibodies and gepants :: Now a first-line choice, says the American Headache Society. Constipation with erenumab.
+Valproate :: Never in someone who could become pregnant.
+**Cluster:** **100% oxygen** at 12 to 15 L/min by non-rebreather mask, or injected sumatriptan. **Verapamil** prevents it.
+!! **Migraine with aura and combined hormonal birth control** raise the risk of stroke. Use a progestin-only method or an IUD.
+## Others to know
+- **Idiopathic intracranial hypertension:** young woman with obesity, blurred vision, whooshing, **papilledema**. Also from tetracyclines and isotretinoin.
+- **Trigeminal neuralgia:** electric jabs in the face set off by touch. **Carbamazepine.**
+- **Concussion:** no same-day return to play. Brief rest for 24 to 48 hours, then light activity. Worse headache, repeated vomiting or drowsiness goes to the emergency department.
+?q A 27-year-old has migraines with zigzag lights and wants the pill. She does not smoke. What do you recommend?
+= A progestin implant or an IUD
+* A combined pill with low-dose estrogen
+* The vaginal ring
+* The patch
+: Aura is a category 4 condition for any method with estrogen. The pill, patch and ring all contain it.
+
+# neuro | Stroke, nerves and seizures
+> Time matters for the brain. Pattern matters for the nerves.
+## Stroke
+**BE FAST:** **b**alance, **e**yes, **f**ace, **a**rm, **s**peech, **t**ime. Note when the person was **last known well**. Check **glucose**. Call 911.
+- **Clot-dissolving drug** within **4.5 hours**. Clot removal for some up to **24 hours**.
+- **TIA is an emergency**, because stroke risk is highest in the next 2 days. After a high-risk TIA or minor stroke: **aspirin and clopidogrel for 21 days**, then one drug.
+- **Prevent:** pressure under 130/80, high-intensity statin, quit smoking, anticoagulant for **atrial fibrillation**, surgery for a carotid narrowed **70% or more** with symptoms.
+[widget:brain]
+## Bell palsy or stroke?
+[sort] Look at the forehead
+Bell palsy: Cannot wrinkle the forehead on that side | Hard to close the eye
+Stroke: Forehead still moves | Weak arm on the same side
+: Bell palsy is a peripheral nerve problem. Give **prednisone within 72 hours**, protect the eye with drops and tape. Think of **Lyme disease** in tick areas.
+## Seizures
+- **Generalized tonic-clonic:** time it, turn on the side, nothing in the mouth. Over **5 minutes** is an emergency.
+- **Absence:** a child stares for seconds many times a day. **Ethosuximide.**
+- **After a first seizure:** glucose, sodium, drug screen, pregnancy test, EEG and brain imaging. Follow **state driving rules**.
+- **Febrile seizure:** 6 months to 5 years. Simple means under 15 minutes, once in 24 hours, whole body. Find the source of the fever. No EEG or daily drug.
+Carbamazepine, phenytoin and topiramate make birth control pills **less effective**. **Lamotrigine** levels fall with estrogen.
+## Nerves and weakness
+[cards]
+Guillain-Barre syndrome :: Weakness that **climbs** from the legs after an infection. **No reflexes.** Hospital, because breathing can fail.
+Multiple sclerosis :: Young woman, **optic neuritis**, numbness, attacks at different times and places. Worse with heat. MRI.
+Myasthenia gravis :: Drooping lids and double vision, **worse as the day goes on**.
+Diabetic neuropathy :: Numb, burning **stocking and glove**. Duloxetine, pregabalin, gabapentin.
+Essential tremor :: Shakes with **action**, runs in families, better with alcohol. **Propranolol** or primidone.
+Restless legs syndrome :: Urge to move at night. Check **ferritin**, and treat if 75 or less. Gabapentin is now preferred over dopamine drugs.
+Subdural hematoma :: Older adult or drinker, headache and confusion days to weeks after a small fall.
+## Meningitis
+Fever, stiff neck, headache, confusion. In infants: fussy, poor feeding, **bulging soft spot**. Send to the hospital **now**. Close contacts of meningococcal disease get **rifampin, ciprofloxacin or ceftriaxone**. Report it.
+?q A 40-year-old woke with a droopy left face. He cannot raise the left eyebrow or close the left eye. Arms and speech are normal. What do you do?
+= Start prednisone and protect the eye
+* Call 911 for a stroke
+* Start aspirin and clopidogrel
+* Order carotid ultrasound and wait
+: When the forehead is weak too, the nerve itself is at fault. This is Bell palsy, and steroids help if started within 72 hours.
+
+# dementia | Memory and movement
+> Delirium is fast. Dementia is slow. Depression can look like either.
+## The three Ds
+| | Delirium | Dementia | Depression |
+| **Start** | **Hours to days** | Months to years | Weeks |
+| **Course** | **Comes and goes** | Steady decline | Steady, worse in the morning |
+| **Attention** | **Poor** | Good early | May be poor |
+| **Effort** | Varies | **Tries**, hides mistakes | **"I don't know"** |
+!! **Delirium is an emergency.** Look for infection, drugs (anticholinergics, benzodiazepines, opioids), **urinary retention**, constipation, pain, low oxygen and low sugar. Tool: the **CAM**.
+## Work up memory loss
+Talk with **someone who knows the patient**. Screen with the **Mini-Cog** (3 words and a clock) or **MoCA** (under 26 is abnormal). Check **B12, TSH, CBC, metabolic panel**, and hearing, mood and medicines. Get brain imaging once.
+**Mild cognitive impairment:** a real change on testing, but **daily life is intact**.
+[sort] Which dementia?
+Alzheimer: Short-term memory first, slow
+Vascular: Step by step, after strokes
+Lewy body: **Visual hallucinations**, stiffness, good and bad days
+Frontotemporal: Personality and behavior change before 65
+Normal pressure hydrocephalus: Wet, wobbly and wacky
+: In Lewy body dementia, antipsychotics such as **haloperidol can be dangerous**.
+## Treat
+- **Cholinesterase inhibitors** (donepezil): modest help. Slow heart, nausea, weight loss, vivid dreams.
+- **Memantine** for moderate to severe.
+- **Lecanemab and donanemab** clear amyloid in **early** Alzheimer disease. They need proof of amyloid and MRI checks for swelling and bleeding (ARIA). Risk is higher with two copies of **APOE4**.
+- **Agitation:** first look for pain, infection, constipation, noise and boredom. Antipsychotics carry a **boxed warning** for death in dementia.
+**Plan early** while the person has capacity: health care proxy, driving, finances, wandering, caregiver strain.
+## Parkinson disease
+**TRAP:** **t**remor at **rest** (pill rolling), **r**igidity, **a**kinesia (slow), **p**ostural instability. Shuffling, small handwriting, masked face, lost sense of smell. **Carbidopa-levodopa** works best.
+- Never give **metoclopramide or haloperidol**, which block dopamine.
+- High-protein meals lower levodopa absorption. Never stop it suddenly.
+[sort] Which tremor?
+Parkinson: At rest | Starts on one side
+Essential: With action | Both hands, and the head may shake
+
+?q An 81-year-old became confused yesterday. She drifts off while you talk and was clear this morning. She started oxybutynin 3 days ago. What is this?
+= Delirium from the new drug
+* Early Alzheimer disease
+* Depression
+* Normal aging
+: A sudden start, changing alertness and poor attention define delirium. Stop the anticholinergic and look for other causes.
+
+# mood | Depression and bipolar disorder
+> Ask about mania before every antidepressant. Ask about suicide directly.
+## Depression
+**Five or more symptoms for 2 weeks**, with **low mood or loss of interest**: sleep, interest, guilt, energy, concentration, appetite, movement, suicidal thoughts.
+[widget:phq]
+Rule out **hypothyroidism, anemia, substance use, medicines** and **bipolar disorder**.
+**Treat:** therapy, medicine or both. Both together work best for moderate to severe.
+- **SSRIs** first. Some help by 2 weeks, full effect in **4 to 8 weeks**. See the patient in **1 to 2 weeks** if young or at risk.
+- Continue **6 to 12 months** after feeling well. Longer after repeat episodes.
+- No answer after 4 to 8 weeks at a good dose: check adherence, raise the dose, switch or add.
+| Drug | Good for | Watch |
+| **Sertraline** | Pregnancy, breastfeeding, heart disease | Diarrhea |
+| **Escitalopram** | Older adults, few interactions | QT |
+| **Citalopram** | | **QT.** Limit to 20 mg over age 60 |
+| **Fluoxetine** | **Children**, missed doses | Long half-life |
+| **Paroxetine** | Hot flashes | Weight, withdrawal. **Avoid in pregnancy** |
+| **Bupropion** | Smoking, no sexual side effects, no weight gain | **Seizures, eating disorders** |
+| **Mirtazapine** | Poor sleep and appetite | Weight gain |
+| **Duloxetine, venlafaxine** | Pain | Blood pressure |
+!! **Boxed warning:** antidepressants may raise suicidal thoughts up to age **24**. SSRIs in older adults can cause **low sodium**.
+**Postpartum depression:** use the **Edinburgh scale**. Psychosis after birth is an emergency. SSRIs and **zuranolone** are choices.
+## Safety
+[order] When someone may be suicidal
+Ask directly about suicidal thoughts
+Ask about intent, plan and past attempts
+Keep a person at high risk with you
+Make a safety plan and lock up firearms and medicines at home
+Get emergency care, or follow up within days
+: Asking does **not** plant the idea. People in the US can call or text **988** at any time.
+## Bipolar disorder
+[sort] Mania or hypomania?
+Mania: 7 days or more, or a hospital stay | Psychosis | Work and family life fall apart
+Hypomania: 4 days or more | Others notice, but the person still functions
+
+**An antidepressant alone can trigger mania.** Refer to psychiatry.
+[cards]
+Lithium :: Level **0.6 to 1.2**. Check **TSH, creatinine and calcium**. Toxic with dehydration, NSAIDs, thiazides and ACE inhibitors: coarse tremor, vomiting, confusion.
+Valproate :: Liver, weight, low platelets. **Never in someone who could become pregnant.**
+Lamotrigine :: For bipolar depression. Raise slowly, because of **Stevens-Johnson** rash.
+Second-generation antipsychotics :: Weight, glucose and lipids at baseline, 3 months, then yearly.
+## Two drug emergencies
+| | Serotonin syndrome | Neuroleptic malignant syndrome |
+| **Start** | Within **24 hours** | Days to weeks |
+| **Muscles** | **Clonus, jerky**, brisk reflexes | **"Lead pipe" stiffness** |
+| **Cause** | SSRI with another serotonin drug | Antipsychotic |
+?q A 23-year-old with depression says that he once went a week on 2 hours of sleep, spent his savings and felt unstoppable. What is the concern with sertraline alone?
+= It could trigger mania
+* It could cause seizures
+* It would raise his weight quickly
+* It could cause lithium toxicity
+: The story fits a past manic episode. He needs a psychiatric evaluation and a mood stabilizer.
+
+# behavior | Anxiety, ADHD, autism and sleep
+> Screen, name it, then start with the treatment that lasts.
+## Anxiety
+[cards]
+Generalized anxiety disorder :: Worry about many things on most days for **6 months**. GAD-7 of 10 or more. SSRI or SNRI plus **cognitive behavioral therapy**. Buspirone takes 2 to 4 weeks.
+Panic disorder :: Sudden peaks within minutes, then fear of the next one. Rule out heart, thyroid and drugs.
+Social anxiety :: Fear of being judged. Propranolol helps a single performance.
+Obsessive-compulsive disorder :: Unwanted thoughts and rituals. Exposure therapy, and higher SSRI doses.
+PTSD :: Over **1 month** after trauma: reliving, avoiding, on edge, low mood. Trauma-focused therapy, sertraline, paroxetine or venlafaxine. Avoid benzodiazepines.
+Adjustment disorder :: Starts within 3 months of a stress.
+**Check first:** TSH, caffeine, stimulants, alcohol, albuterol. **Benzodiazepines** only for a short time. Risk of falls and dependence.
+## ADHD
+Six or more symptoms (**five at 17 or older**) for 6 months, **before age 12**, in **two or more settings**. Use rating scales from **home and school** (Vanderbilt).
+| Age | First treatment |
+| **4 to 5** | **Parent training** in behavior management. Methylphenidate if not enough |
+| **6 to 17** | **Medicine and behavior therapy** |
+| **Adults** | Stimulant or atomoxetine |
+**Before a stimulant:** ask about heart disease, fainting, and sudden death in the family. **Check:** weight, height, pressure, pulse, sleep, appetite, tics, sharing of pills. **Atomoxetine** is not a stimulant, and has a boxed warning for suicidal thoughts in children. **Guanfacine** must not be stopped suddenly.
+## Autism
+Screen with the **M-CHAT-R/F at 18 and 24 months**. No babble or pointing by 12 months, no single words by 16, no two-word phrases by 24, or **any loss of skills**: refer now to early intervention and audiology. Vaccines do not cause autism.
+## Sleep
+- **Insomnia:** **cognitive behavioral therapy for insomnia (CBT-I)** first. Same wake time, bed only for sleep. No diphenhydramine in older adults. **Zolpidem** has a boxed warning for sleepwalking and driving.
+- **Sleep apnea:** snoring, pauses, sleepy by day, thick neck, stubborn hypertension. **STOP-BANG**, then a sleep study. **CPAP.** Tirzepatide is approved for adults with obesity and moderate to severe disease. In children, large **tonsils** are the main cause.
+## Eating disorders
+[sort] What might you find?
+Bulimia: Worn tooth enamel | Swollen cheeks | Low potassium
+Anorexia: Fine body hair | Slow heart | Feels cold, no periods
+: Never prescribe **bupropion**. Fainting, a very slow heart, low potassium or thoughts of suicide need the hospital. Care is a team: medical, nutrition and therapy.
+[widget:screens]
+?q A 5-year-old has newly diagnosed ADHD with trouble at home and in preschool. What is first?
+= Parent training in behavior management
+* Extended-release amphetamine
+* Atomoxetine
+* Wait until he is 8
+: At 4 and 5, behavior training comes first. Methylphenidate is next if problems stay moderate to severe.
+
+# substance | Substance use
+> Ask everyone, without judgment. Know the timeline of withdrawal and which medicines save lives.
+## Screen
+**SBIRT:** screening, brief intervention, referral to treatment.
+[widget:auditc]
+**One drink** is 12 ounces of beer, 5 of wine or 1.5 of spirits. **CAGE:** cut down, annoyed, guilty, eye-opener. Two or more is a concern. For teens, use **CRAFFT**.
+## Stages of change
+[order] Put the stages in order
+Precontemplation: "I do not have a problem"
+Contemplation: "Maybe I should quit"
+Preparation: "I will quit on Monday"
+Action: Quit 3 weeks ago
+Maintenance: Over 6 months
+: Match your words to the stage. For someone in precontemplation, offer facts and keep the door open.
+## Alcohol
+[sort] When does it happen after the last drink?
+6 to 24 hours: Tremor, sweats, anxiety
+12 to 48 hours: Seizures
+48 to 96 hours: Delirium tremens (confusion, fever, racing heart)
+
+!! **Withdrawal from alcohol or benzodiazepines can kill.** Treat with **benzodiazepines**. Past seizures or delirium tremens means the hospital. Give **thiamine before glucose** to prevent Wernicke encephalopathy (confusion, eye movement problems, unsteady walk).
+| To stay sober | Note |
+| **Naltrexone** | Cuts craving. **Not with opioids** or acute hepatitis |
+| **Acamprosate** | Good with liver disease. **Not with kidney failure** |
+| **Disulfiram** | Makes drinking feel awful. Needs strong motivation |
+## Opioids
+**Overdose:** **pinpoint pupils, slow breathing, will not wake.** **Naloxone**, call 911, support breathing, repeat in 2 to 3 minutes.
+**Withdrawal** is miserable but rarely deadly: **wide pupils**, yawning, goose bumps, cramps, diarrhea.
+[cards]
+Buprenorphine :: Office prescription with a standard DEA registration. Start when withdrawal is **clear**, or it will bring withdrawal on. Safe in pregnancy.
+Methadone :: Only from a licensed clinic for addiction. **Long QT.** Safe in pregnancy.
+Extended-release naltrexone :: Must be opioid-free for **7 to 10 days**.
+Naloxone :: Offer to anyone on opioids, above all at **50 morphine mg equivalents** a day or with a benzodiazepine.
+**Medicine for opioid use disorder cuts deaths by about half.** It is treatment and not "trading one drug for another."
+## What did they take?
+[sort] Pupils
+Small: Heroin and fentanyl
+Large: Cocaine and amphetamine | Alcohol or opioid **withdrawal** | LSD
+Red eyes, normal size: Cannabis
+
+**Cocaine and chest pain:** give benzodiazepines, and avoid beta blockers at first. **Heavy cannabis use** can cause repeated vomiting eased by hot showers.
+## Prescribing opioids for pain
+Try non-opioids first. If needed: **lowest dose, immediate release, few days**. Check the monitoring program, set goals, offer naloxone. **Never stop suddenly** after long use.
+?q A patient with opioid use disorder asks to start buprenorphine. She used fentanyl 3 hours ago and feels fine. What is best?
+= Wait until she has clear withdrawal, then start
+* Give a full dose right now
+* Tell her that only a methadone clinic can treat her
+* Start oral naltrexone today
+: Buprenorphine pushes other opioids off the receptor. Too early, it brings on sudden withdrawal.

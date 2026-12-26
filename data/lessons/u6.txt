@@ -1,0 +1,247 @@
+# metabolic | Obesity, adrenal and pituitary
+> Obesity is a chronic disease with real treatments. Adrenal problems are rare, but the exam loves them.
+## Weight by the numbers
+[widget:bmi]
+| Group | Adult BMI | Ages 2 to 19 |
+| **Underweight** | Under 18.5 | Under 5th percentile |
+| **Healthy** | 18.5 to 24.9 | 5th to under 85th |
+| **Overweight** | 25 to 29.9 | 85th to under 95th |
+| **Obesity** | 30 (class 1), 35 (class 2), 40 (class 3) | 95th or more |
+In many people of **Asian** ancestry, risk starts at a BMI of **23**. BMI misses body fat and muscle, so add **waist size**.
+**Metabolic syndrome** is any **3 of 5**: waist over 40 inches (men) or 35 (women), triglycerides 150 or more, HDL under 40 (men) or 50 (women), pressure 130/85 or more, fasting glucose 100 or more.
+## Treat it
+Losing **5 to 7%** of weight already helps glucose and pressure. Start with intensive behavior programs. Medicine is for a BMI of **30 or more, or 27 with a related condition**.
+[cards]
+Tirzepatide and semaglutide :: Largest effect. Raise the dose slowly. Weight tends to return after stopping.
+Phentermine-topiramate :: Causes **birth defects** (cleft lip). Pregnancy test and birth control. Not in glaucoma or overactive thyroid.
+Naltrexone-bupropion :: Not with **seizures**, uncontrolled hypertension or **opioids**.
+Orlistat :: Oily stools. Take a multivitamin at bedtime.
+Surgery :: BMI of 35 or more, or 30 to 34.9 with metabolic disease. Lifelong **B12, iron, calcium and vitamin D**.
+Children 6 and older with obesity: refer to a program with **26 or more contact hours**. Medicine is an option from **12**. Speak about health, never blame.
+## Adrenal glands
+[sort] Too much or too little cortisol?
+Cushing syndrome (too much): Round face and wide purple stretch marks | Easy bruising | High glucose and pressure
+Addison disease (too little): Dark skin creases and gums | Low sodium, high potassium | Dizzy on standing, craves salt
+
+- **Cushing:** most cases come from **steroid medicine**. Test with late-night salivary cortisol, 24-hour urine cortisol, or a 1 mg overnight dexamethasone test.
+- **Addison:** low **morning cortisol**, then an ACTH stimulation test. Hydrocortisone plus fludrocortisone.
+!! **Adrenal crisis:** low pressure, vomiting, confusion. Give **hydrocortisone 100 mg** at once. People on daily steroids need **extra doses when ill**, and must never stop suddenly after **3 weeks** or more.
+## Pituitary
+- **Prolactinoma:** milky discharge, no periods, low sex drive. First rule out **pregnancy, hypothyroidism and drugs** such as risperidone. Cabergoline shrinks it. Loss of **side vision** means pressure on the optic chiasm.
+- **Acromegaly:** ring and shoe size grow. Check IGF-1.
+?q A man on prednisone 20 mg a day for 4 months has a stomach virus and cannot keep his pills down. He is dizzy, with a pressure of 84/50. What is the danger?
+= Adrenal crisis
+* Cushing syndrome from the steroid
+* Hyperosmolar hyperglycemia
+* Thyroid storm
+: His own glands have been switched off. Without steroid he cannot answer the stress. He needs hydrocortisone and an ambulance.
+
+# anemia | Anemia and blood
+> Start with the MCV. Then ask why.
+## Sort by cell size
+[widget:cbc]
+[sort] Which size?
+Small (MCV under 80): Iron deficiency | Thalassemia | Lead poisoning
+Normal (80 to 100): Acute bleeding | Kidney disease | Early chronic disease
+Large (over 100): B12 deficiency | Folate deficiency | Alcohol
+
+| | Ferritin | TIBC | RDW | Clue |
+| **Iron deficiency** | **Low** | **High** | **High** | Craves ice, spoon nails |
+| **Chronic disease** | Normal or high | **Low** | Normal | Long inflammation |
+| **Thalassemia trait** | Normal | Normal | Normal | MCV very low, red cell count normal or **high** |
+The **Mentzer index** is MCV divided by red cell count. Under 13 suggests thalassemia. Over 13 suggests iron deficiency. Confirm beta thalassemia with **hemoglobin electrophoresis**.
+## Iron deficiency
+**Find the bleeding.** Men and women after menopause need a look at the **upper and lower bowel**.
+- One iron tablet a day or **every other day**, with vitamin C. Not with milk, tea, calcium or antacids.
+- Reticulocytes rise in about **1 week**, and hemoglobin by 1 to 2 g/dL in **2 to 4 weeks**.
+- Go on for about **3 months after** hemoglobin is normal, to refill stores.
+- **Toddlers:** more than 24 ounces of cow's milk a day is a common cause.
+## Large cells
+**B12:** numbness, poor balance, memory trouble, smooth red tongue. Causes are **pernicious anemia**, vegan diet, **metformin**, PPIs and stomach surgery. **Methylmalonic acid is high** in B12 deficiency only.
+!! Never treat with **folate alone** before you check B12. The blood improves while **nerve damage goes on**.
+## Sickle cell disease
+Autosomal recessive. **Hydroxyurea** lowers crises. **Penicillin** every day until age 5, full vaccines, and yearly **transcranial Doppler** from 2 to 16.
+!! Emergency in sickle cell disease: **fever of 38.5 C or more**, chest pain or low oxygen, stroke signs, a suddenly large spleen, or an erection over 4 hours.
+## Other blood problems
+[cards]
+ITP :: Low platelets only, after a virus. Tiny red spots in a well child. Usually clears without treatment.
+Von Willebrand disease :: Most common inherited bleeding disorder. Heavy periods since the first one, nosebleeds.
+G6PD deficiency :: Red cells burst after **sulfa drugs, dapsone, nitrofurantoin, fava beans**.
+Acute leukemia in a child :: Pale, bruised, fever, **bone pain**, low counts. Same-day referral.
+Hodgkin lymphoma :: Painless neck node, night sweats, weight loss, itch. Reed-Sternberg cells.
+Multiple myeloma :: **CRAB**: high **c**alcium, **r**enal failure, **a**nemia, **b**one pain. Over 60. Protein electrophoresis.
+Polycythemia vera :: High hemoglobin, itch after a hot shower, JAK2. Phlebotomy and aspirin.
+Lead poisoning :: CDC reference is **3.5 mcg/dL**. Old paint. Confirm a finger-stick with a vein sample. Chelate at 45 or more.
+?q A 25-year-old of Greek ancestry has hemoglobin 11.4, MCV 64, a red cell count of 5.9 and normal ferritin. What is most likely?
+= Beta thalassemia trait
+* Iron deficiency
+* Anemia of chronic disease
+* B12 deficiency
+: Very small cells, a high red cell count and normal iron. The Mentzer index is 10.8. More iron would not help.
+
+# immune | Allergy, HIV and autoimmune disease
+> Anaphylaxis is one drug. HIV is now a chronic disease and a preventable one.
+## Anaphylaxis
+Skin signs plus trouble breathing, low pressure or bad vomiting, within minutes to hours. Skin signs are missing in some people.
+[order] Anaphylaxis in the clinic
+Epinephrine into the outer thigh muscle
+Call 911 and lay the patient flat with legs raised
+Oxygen and IV fluids
+Repeat epinephrine every 5 to 15 minutes if needed
+Antihistamine and steroid only as extras
+Observe, then send home with two auto-injectors and a plan
+: Dose is **0.01 mg/kg** of 1 mg/mL, up to 0.5 mg in adults and 0.3 mg in children. Auto-injector: 0.15 mg from 15 to 30 kg, and 0.3 mg above that.
+!! **Epinephrine first.** Antihistamines do not treat swelling of the airway or shock.
+**Penicillin allergy:** about 9 of 10 people with the label can take it. A rash years ago is low risk: refer for testing or a supervised dose. Cross-reaction with modern cephalosporins is under 2%.
+## HIV
+**Acute infection** feels like mono: fever, rash, sore throat, 2 to 4 weeks after exposure. Test with the **fourth-generation antigen/antibody test**, and add an **HIV RNA** test if you suspect it is early.
+- **Treat everyone**, ideally the same day. An **undetectable viral load means no sexual transmission** (U=U).
+- **CD4 under 200:** prevent *Pneumocystis* with **TMP-SMX**. No live vaccines.
+| Prevention | How |
+| **PrEP, daily pill** | Tenofovir with emtricitabine. Check HIV every 3 months, kidneys, hepatitis B, STIs |
+| **PrEP, injection** | **Cabotegravir every 2 months**, or **lenacapavir every 6 months** |
+| **PEP** | Start within **72 hours**, for **28 days** |
+Always rule out HIV **before** PrEP. Two drugs alone in someone already infected leads to resistance.
+## Autoimmune disease
+[cards]
+Lupus :: Butterfly rash that **spares the nose folds**, joint pain, mouth ulcers, kidney disease. **ANA** is sensitive. **Anti-dsDNA and anti-Smith** are specific. **Hydroxychloroquine** for all, with eye exams.
+Sjogren syndrome :: Dry eyes and mouth. Anti-SSA (Ro). Higher lymphoma risk.
+Scleroderma :: Tight skin, Raynaud, reflux. Anti-centromere.
+Drug-induced lupus :: Hydralazine, procainamide, isoniazid. Anti-histone.
+Sarcoidosis :: Black adults more often, cough, large hilar nodes, high calcium, red eye.
+! A positive ANA with no symptoms means little. About 1 in 5 healthy people have a low positive.
+[sort] Which allergy type?
+Type I (minutes, IgE): Peanut anaphylaxis | Hay fever
+Type IV (days, T cells): Poison ivy | Tuberculosis skin test
+
+## No spleen
+Vaccinate against **pneumococcus, meningococcus (ACWY and B), Hib and flu**. **Any fever is an emergency.**
+?q A 28-year-old was exposed to HIV 20 hours ago. His rapid HIV test is negative. What is best?
+= Start three-drug prevention today for 28 days
+* Test again in 3 months and give nothing now
+* Start daily two-drug PrEP only
+* Wait for the source person's result
+: Post-exposure treatment works best early and only within 72 hours. Never wait for the source result.
+
+# back | Neck and back
+> Most back pain gets better on its own. Your job is to find the few that will not.
+## Red flags
+[sort] Order imaging now or wait?
+Image now: Numb saddle area and cannot pass urine | Fever and injection drug use | Past breast cancer with new back pain | Foot drop getting worse
+Wait: Sore after lifting boxes 3 days ago | Pain down the leg with normal strength for 1 week
+: MRI is the best test for nerve pressure, infection and cancer. X-ray first for a suspected fracture.
+!! **Cauda equina syndrome:** saddle numbness, **urinary retention**, loss of bowel control, weakness in both legs. Surgery today.
+## Simple low back pain
+Stay **active**, heat, **NSAIDs**, exercise, massage. No bed rest. No imaging for **6 weeks** without red flags. No opioids as a first choice. For lasting pain add exercise therapy, and consider **duloxetine**.
+## Which nerve root?
+[widget:roots]
+**Straight leg raise** positive between 30 and 70 degrees suggests a **disc** at L5 or S1. Pain when you lift the **other** leg is more specific. **Spurling test** (press down on the turned, extended neck) points to a neck root.
+## Patterns
+| | Clue |
+| **Spinal stenosis** | Over 60, leg pain with walking, **better bending forward** or on a shopping cart |
+| **Ankylosing spondylitis** | Under 40, **morning stiffness over 30 minutes**, better with exercise, HLA-B27, iritis |
+| **Compression fracture** | Older woman or steroid use, sudden midline pain, loss of height |
+| **Vertebral infection** | Fever, night pain, tender bone, high ESR |
+| **Spondylolysis** | Teen gymnast or football lineman, worse bending back |
+| **Kidney stone** | Cannot sit still |
+[sort] Nerve or blood vessel?
+Spinal stenosis: Better sitting or bending forward | Good pulses
+Peripheral artery disease: Better just standing still | Weak pulses
+
+## Scoliosis
+**Adams forward bend test.** Refer a curve of **20 degrees or more**, or a child who is still growing with a curve that changes. A scoliometer reading of 7 or more needs an X-ray.
+?q A 68-year-old has aching in both legs after 5 minutes of walking. It eases when he sits or leans on a cart. Pulses are strong. What is most likely?
+= Lumbar spinal stenosis
+* Peripheral artery disease
+* A herniated disc
+* Diabetic neuropathy
+: Bending forward opens the canal. In artery disease, simply standing still helps and pulses are weak.
+
+# injury | Joint injuries
+> Learn one test for each structure, and which hurt joints need a film.
+## Tests for each joint
+[widget:orthotests]
+## Shoulder and elbow
+- **Rotator cuff:** pain lifting the arm overhead, painful arc from 60 to 120 degrees, night pain. A **drop arm** suggests a full tear.
+- **Frozen shoulder:** loses **active and passive** motion. More common with **diabetes** and thyroid disease.
+- **Tennis elbow:** outer elbow, worse with wrist **extension**. **Golfer's elbow:** inner, worse with **flexion**.
+- **Nursemaid's elbow:** a toddler pulled by the hand, arm held still. Reduce it by hyperpronation. No X-ray if the story fits.
+## Hand and wrist
+[cards]
+Carpal tunnel syndrome :: Numb **thumb to half of the ring finger**, worse at night. Phalen, Tinel. Night splint in a **neutral** position.
+De Quervain tendinopathy :: Pain at the thumb side of the wrist. **Finkelstein.** New parents.
+Scaphoid fracture :: Fall on an outstretched hand, tender **snuffbox**. X-ray may be normal. **Splint the thumb anyway** and repeat the film in 10 to 14 days.
+Mallet finger :: Cannot straighten the fingertip. Splint straight for 6 to 8 weeks without a break.
+Ulnar nerve :: Numb little finger. Elbow.
+## Knee
+| Structure | Injury | Test |
+| **ACL** | **Pop**, swelling within hours, after a pivot | **Lachman** |
+| **Meniscus** | Twist, slow swelling, **locking** | **McMurray, Thessaly**, joint line pain |
+| **MCL** | Hit from the outside | Valgus stress |
+| **PCL** | Dashboard | Posterior drawer |
+| **Patellofemoral pain** | Ache on stairs and after sitting | Quadriceps strengthening |
+**Osgood-Schlatter:** a sore bump below the knee in a growing athlete.
+## Ankle and foot
+**Ottawa ankle rules:** X-ray if there is pain near the bone **and** tenderness at the **back edge or tip of either malleolus**, or the patient **cannot take 4 steps**. For the foot: the base of the **fifth metatarsal** or the **navicular**.
+- Sprains are usually the **anterior talofibular ligament** (rolled inward).
+- **Achilles rupture:** a "kick" at the back of the ankle. **Thompson test:** squeezing the calf does not move the foot.
+- **Plantar fasciitis:** heel pain with the **first steps** in the morning. Stretching.
+## Care
+Protect, optimal loading, ice, compression, elevation. **Topical NSAIDs** first for minor injuries.
+!! **Compartment syndrome:** pain far out of proportion, worse when you stretch the muscle, tense limb. Surgery now. A pulse may still be present.
+## Children with a limp
+[sort] Which hip problem?
+Perthes disease: Boy of 4 to 8, slow painless limp
+Slipped capital femoral epiphysis: Teen with obesity, hip or **knee** pain, leg turned out
+Septic arthritis: Fever, refuses to bear weight, high CRP
+Transient synovitis: Mild pain after a cold, looks well
+
+!! **Knee pain in a teen? Examine the hip.** A slipped epiphysis means no weight on that leg and same-day orthopedics.
+?q A 20-year-old fell on his hand yesterday. The snuffbox is tender and the X-ray is normal. What is best?
+= Thumb spica splint and repeat imaging in 10 to 14 days
+* Reassure him and return to sports
+* An elastic wrap for 3 days
+* A steroid injection
+: The first film can miss a scaphoid fracture, and the bone has a poor blood supply. Protect it until you know.
+
+# joints | Arthritis, gout and bone
+> Morning stiffness, which joints, and one lab will separate most of these.
+## Osteoarthritis or rheumatoid?
+[sort] Which arthritis?
+Osteoarthritis: Stiff under 30 minutes | Worse with use | Heberden nodes at the end joints
+Rheumatoid arthritis: Stiff over 1 hour | Same joints on both sides | Knuckles and middle joints, spares the end joints
+
+| | Osteoarthritis | Rheumatoid arthritis |
+| **Labs** | Normal | **Anti-CCP** (specific), rheumatoid factor, high ESR and CRP |
+| **X-ray** | Narrow space, bone spurs | Erosions, thin bone |
+| **Treat** | Exercise, weight loss, **topical NSAID**, then oral NSAID or duloxetine, injection | **Refer early.** **Methotrexate** with folic acid |
+**Methotrexate:** once a **week**, never daily. Check CBC, liver and kidneys. No alcohol. Never in pregnancy.
+## Gout
+Sudden hot, red, swollen **big toe**. Needle-shaped crystals, **negative** birefringence. Uric acid can be normal during a flare.
+- **Flare:** NSAID, **colchicine** (1.2 mg, then 0.6 mg an hour later) or prednisone. Colchicine clashes with clarithromycin and needs a lower dose in kidney disease.
+- **Prevent:** **allopurinol**, starting at **100 mg or less**, for 2 or more flares a year, tophi or joint damage. Goal uric acid **under 6**. Cover the first **3 to 6 months** with low-dose colchicine.
+- **Do not stop allopurinol during a flare.**
+- Losartan lowers uric acid. Thiazides raise it.
+**Pseudogout:** knee, rhomboid crystals, positive birefringence.
+!! **One hot, swollen joint with fever is septic arthritis** until the fluid says otherwise. Send for a tap today.
+## Over 50 with aching shoulders and hips
+**Polymyalgia rheumatica:** stiff for over 45 minutes, high ESR or CRP, normal strength. Improves quickly on **prednisone 12.5 to 25 mg**. Ask about **headache, jaw pain and vision**, because it goes with giant cell arteritis.
+**Fibromyalgia:** pain all over for 3 months, poor sleep, normal labs. Exercise, sleep, duloxetine, pregabalin or amitriptyline.
+## Osteoporosis
+[widget:tscore]
+Treat with a hip or spine fracture, a **T-score of -2.5 or lower**, or a T-score of -1 to -2.5 with a 10-year FRAX risk of **20% major or 3% hip**.
+[checklist] Take alendronate safely
+* First thing in the morning with a full glass of **plain water**
+* Nothing else to eat, drink or swallow for 30 minutes
+* Stay **upright** for 30 minutes
+* Stop and call for trouble swallowing or chest pain
+Dental work first if a tooth must come out
+Calcium 1,200 mg and vitamin D 800 IU a day from food first
+
+Avoid oral bisphosphonates with esophageal disease or a CrCl under 35. Review after **5 years** (3 for IV). **Denosumab** every 6 months must not be stopped without a follow-on drug, because fractures rebound.
+?q A man on allopurinol 200 mg has a gout flare. What do you advise?
+= Keep taking allopurinol and treat the flare
+* Stop allopurinol until the flare is over
+* Double the allopurinol today
+* Switch to a thiazide
+: Changing the uric acid level suddenly makes a flare worse and longer. Adjust the dose later.

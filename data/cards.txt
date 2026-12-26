@@ -1,0 +1,226 @@
+history | Five Ps of a sexual history | Partners, practices, protection from STIs, past STIs, pregnancy intention
+history | ADLs or IADLs: which fail first? | IADLs: money, medicines, shopping, phone, transport
+history | Early heart disease in a relative | Father or brother before 55, mother or sister before 65
+exam | Lowest acceptable systolic pressure, ages 1 to 10 | 70 + (2 x age)
+exam | Dull percussion with fremitus up | Pneumonia (consolidation)
+exam | Dull percussion with fremitus down | Pleural effusion
+exam | Hyperresonance with no breath sounds on one side | Pneumothorax
+exam | Cranial nerve for facial movement | VII
+exam | Tongue points toward which side in a CN XII problem? | The weak side
+screen | Breast screening (USPSTF) | Mammogram every 2 years, ages 40 to 74
+screen | Cervical screening, ages 21 to 29 | Pap test every 3 years
+screen | Cervical screening, ages 30 to 65 | HPV test every 5 years (preferred), both every 5, or Pap every 3
+screen | Colorectal screening starts at | 45. At 40, or 10 years before a close relative's diagnosis, with family history
+screen | Lung screening | Ages 50 to 80, 20 pack-years, smoking now or quit within 15 years. Yearly low-dose CT
+screen | Aortic aneurysm screening | One ultrasound, men 65 to 75 who ever smoked
+screen | Osteoporosis screening | Women 65 and older, or younger after menopause with risk
+screen | USPSTF grade D | Do not offer it
+vaccines | HPV doses if started before 15 | Two, 6 to 12 months apart
+vaccines | HPV doses if started at 15 or older | Three: 0, 1 to 2, and 6 months
+vaccines | Tdap in pregnancy | Every pregnancy, 27 to 36 weeks
+vaccines | Zoster vaccine | Two doses from 50, or from 19 if immunocompromised
+vaccines | Pneumococcal vaccine for adults | Everyone 50 and older. One PCV20 or PCV21
+vaccines | RSV vaccine for older adults | One dose at 75, or 50 to 74 at higher risk
+vaccines | Live vaccines | MMR, varicella, nasal flu, rotavirus. Not in pregnancy or severe immune suppression
+vaccines | Spacing of two live vaccines | Same day or at least 28 days apart
+vaccines | Vaccines at 11 to 12 | Tdap, HPV, MenACWY
+labs | Sensitivity | True positives / all with the disease. Negative rules out (SnNout)
+labs | Specificity | True negatives / all without the disease. Positive rules in (SpPin)
+labs | Number needed to treat | 1 / absolute risk reduction
+labs | Confidence interval for a relative risk that includes 1 | Not statistically significant
+labs | Type II error | Misses a real effect, often from a small sample
+labs | Case-control study gives | An odds ratio
+pharm | Time to steady state | 4 to 5 half-lives
+pharm | Common CYP3A4 inhibitors | Clarithromycin, azoles, grapefruit, ritonavir
+pharm | Common CYP inducers | Rifampin, carbamazepine, phenytoin, St. John's wort
+pharm | Test before abacavir | HLA-B*57:01
+pharm | Refills on schedule II drugs | None
+pharm | Refills on schedule III and IV drugs | Up to 5 in 6 months
+pharm | No codeine or tramadol under | 12 years
+htn | Stage 1 hypertension | 130 to 139 or 80 to 89
+htn | Stage 2 hypertension | 140 or more, or 90 or more. Start two drugs
+htn | PREVENT risk that calls for medicine in stage 1 | 7.5% or more over 10 years
+htn | Acceptable creatinine rise on an ACE inhibitor | Up to 30%
+htn | Hypertension with low potassium | Primary aldosteronism. Aldosterone to renin ratio
+htn | Blood pressure drugs in pregnancy | Labetalol, nifedipine ER, methyldopa
+lipid | LDL goal with 10-year risk of 10% or more | Under 70
+lipid | LDL goal with very high risk heart disease | Under 55
+lipid | High-intensity statins | Atorvastatin 40 to 80, rosuvastatin 20 to 40
+lipid | Triglycerides of 500 or more: main danger | Pancreatitis
+lipid | Next drug when a statin is not enough | Ezetimibe
+cad | CHA2DS2-VASc cutoff to anticoagulate | 2 or more in men, 3 or more in women
+cad | Anticoagulant for a mechanical valve | Warfarin
+cad | ST elevation in most leads, better leaning forward | Pericarditis
+cad | Normal PR interval | 0.12 to 0.20 seconds
+hf | Four pillars of HFrEF | ARNI (or ACE inhibitor, ARB), beta blocker, mineralocorticoid antagonist, SGLT2 inhibitor
+hf | Beta blockers proven in heart failure | Carvedilol, metoprolol succinate, bisoprolol
+hf | Gap between an ACE inhibitor and an ARNI | 36 hours
+hf | Weight gain to report | 2 to 3 lb in a day or 5 lb in a week
+murmur | Systolic, right 2nd space, to the neck | Aortic stenosis
+murmur | Holosystolic at the apex, to the armpit | Mitral regurgitation
+murmur | Louder with standing and Valsalva | Hypertrophic cardiomyopathy
+murmur | Fixed split S2 | Atrial septal defect
+murmur | Dental prophylaxis | Amoxicillin 2 g, only for the highest-risk hearts
+vasc | ABI that shows artery disease | 0.90 or less
+vasc | ABI over 1.40 | Stiff vessels. Use a toe-brachial index
+vasc | Wells DVT score of 2 or more | Straight to ultrasound
+vasc | Jaw pain on chewing, over 50, new headache | Giant cell arteritis. Steroids now
+asthma | Preferred reliever at 12 and older (GINA) | Low-dose ICS-formoterol
+asthma | Peak flow yellow zone | 50 to 79% of personal best
+asthma | Never use alone in asthma | A long-acting beta agonist
+asthma | Boxed warning on montelukast | Serious mood and behavior changes
+copd | Spirometry for COPD | FEV1/FVC under 0.70 after a bronchodilator
+copd | GOLD group E | One or more moderate or severe flares in a year
+copd | Eosinophils that favor an inhaled steroid | 300 or more
+copd | Long-term oxygen | Resting saturation of 88% or less, 15 or more hours a day
+copd | Bupropion is unsafe with | Seizures or an eating disorder
+pneum | Pneumonia in a healthy adult outpatient | Amoxicillin 1 g three times a day, or doxycycline
+pneum | TB skin test cutoff for HIV or recent contact | 5 mm
+pneum | TB skin test cutoff for health workers | 10 mm
+pneum | Add to isoniazid | Vitamin B6
+pneum | Oseltamivir works best within | 48 hours
+eyes | Halos, vomiting, fixed mid-size pupil | Acute angle-closure glaucoma
+eyes | Dendritic ulcer | Herpes simplex. No steroid drops
+eyes | Flashes, floaters, curtain | Retinal detachment
+eyes | Contact lens wearer with red eye | Cover Pseudomonas with a quinolone. Same-day eye exam
+ears | Best sign of acute otitis media | A bulging eardrum
+ears | First drug for acute otitis media | Amoxicillin 80 to 90 mg/kg/day
+ears | Weber louder in the bad ear | Conductive loss
+ears | Vertigo for seconds on rolling over | BPPV. Dix-Hallpike, then Epley
+throat | Strep treatment | Penicillin or amoxicillin for 10 days
+throat | Mono and sports | No contact for at least 3 to 4 weeks
+throat | Bacterial sinusitis | 10 days with no improvement, severe start, or double sickening
+rash | Honey-colored crust | Impetigo. Mupirocin
+rash | Drug for cat, dog and human bites | Amoxicillin-clavulanate
+rash | Erythema migrans | Lyme disease. Doxycycline for 10 days
+rash | Rash from wrists and ankles inward | Rocky Mountain spotted fever. Doxycycline at any age
+rash | Burrows and night itch | Scabies. Permethrin 5%, repeat in 1 week
+rash | Shingles antiviral window | 72 hours
+derm | Silvery scale on outer elbows | Psoriasis
+derm | Herald patch | Pityriasis rosea. Think of syphilis
+derm | Program for isotretinoin | iPLEDGE, two forms of contraception
+lesions | Biopsy for suspected melanoma | Excision with narrow margins
+lesions | Pearly bump with fine vessels | Basal cell carcinoma
+lesions | Stitches out: face | 3 to 5 days
+lesions | Stitches out: over a joint | 10 to 14 days
+lesions | Dirty wound, last tetanus 7 years ago | Give a booster (5-year rule)
+gerd | H. pylori first line | Bismuth, tetracycline, metronidazole and PPI for 14 days
+gerd | Test of cure for H. pylori | 4 weeks or more after treatment, off PPI for 2 weeks
+gerd | Celiac test | tTG-IgA while eating gluten
+gerd | C. difficile first line | Fidaxomicin, or oral vancomycin
+abdomen | First test for low belly pain in a woman of childbearing age | Pregnancy test
+abdomen | Murphy sign | Acute cholecystitis. Ultrasound
+abdomen | Pain out of proportion with atrial fibrillation | Ischemic bowel
+liver | HBsAg | Infected now
+liver | Anti-HBs alone | Immune from vaccine
+liver | AST at least twice ALT | Alcohol
+liver | FIB-4 of 1.3 or more | Elastography (use 2.0 after 65)
+uti | Simple cystitis | Nitrofurantoin 5 days, TMP-SMX 3 days, or fosfomycin once
+uti | Treat bacteria without symptoms in | Pregnancy, and before some urologic surgery
+kidney | Kidney disease stage G3b | eGFR 30 to 44
+kidney | Refer to nephrology | eGFR under 30, albumin ratio over 300, or fast decline
+kidney | BUN to creatinine over 20 | Problem before the kidney (dehydration)
+kidney | Red cell casts | Glomerulonephritis
+malegu | Testicular torsion window | 6 hours
+malegu | PSA on finasteride | Double it
+malegu | Undescended testis: refer by | 6 months
+dm | A1C for diabetes | 6.5% or more
+dm | Fasting glucose for diabetes | 126 or more
+dm | Prediabetes A1C | 5.7 to 6.4%
+dm | Rule of 15 | 15 g fast sugar, recheck in 15 minutes
+dm | Yearly diabetes checks | Urine albumin ratio, eGFR, eyes, feet, lipids
+dmmeds | Diabetes drug for heart failure | SGLT2 inhibitor
+dmmeds | Stop metformin at eGFR under | 30
+dmmeds | GLP-1 drugs are unsafe with | Medullary thyroid cancer or MEN2
+dmmeds | Starting basal insulin | 10 units, or 0.1 to 0.2 units/kg
+thyroid | High TSH, low T4 | Primary hypothyroidism
+thyroid | Recheck TSH after a dose change | 6 to 8 weeks
+thyroid | Fever on methimazole | White cell count now
+thyroid | Antithyroid drug in the first trimester | Propylthiouracil
+metabolic | Metabolic syndrome | 3 of 5: waist, triglycerides, HDL, pressure, glucose
+metabolic | Low sodium, high potassium, dark skin | Addison disease
+metabolic | Child obesity by percentile | 95th or higher
+anemia | Low ferritin, high TIBC, high RDW | Iron deficiency
+anemia | Mentzer index under 13 | Thalassemia
+anemia | High methylmalonic acid | B12 deficiency
+anemia | Lead reference value | 3.5 mcg/dL
+immune | Epinephrine dose in anaphylaxis | 0.01 mg/kg in the outer thigh, up to 0.5 mg
+immune | HIV post-exposure drugs | Within 72 hours, for 28 days
+immune | CD4 count to prevent Pneumocystis | Under 200. TMP-SMX
+immune | Specific antibodies for lupus | Anti-Smith and anti-dsDNA
+back | Saddle numbness and urinary retention | Cauda equina syndrome. Surgery now
+back | Weak big toe lift | L5
+back | Lost ankle reflex | S1
+back | Lost triceps reflex | C7
+injury | Best test for the ACL | Lachman
+injury | Snuffbox pain | Scaphoid. Splint and repeat the film
+injury | Teen with obesity and knee pain | Examine the hip: slipped epiphysis
+joints | Specific blood test for rheumatoid arthritis | Anti-CCP
+joints | Uric acid goal | Under 6
+joints | Osteoporosis T-score | -2.5 or lower
+joints | FRAX treatment line | 20% major or 3% hip
+headache | Birth control in migraine with aura | No estrogen
+headache | Triptans are unsafe with | Coronary disease, stroke, uncontrolled hypertension
+headache | Cluster headache relief | High-flow oxygen
+neuro | Stroke clot drug window | 4.5 hours from last known well
+neuro | Bell palsy treatment | Prednisone within 72 hours, protect the eye
+neuro | Climbing weakness, no reflexes | Guillain-Barre syndrome
+dementia | Sudden, changing, poor attention | Delirium
+dementia | Visual hallucinations and stiffness | Lewy body dementia
+dementia | MoCA cutoff | Under 26
+mood | PHQ-9 moderate | 10 to 14
+mood | SSRI trial length | 4 to 8 weeks at a good dose
+mood | Crisis line in the US | Call or text 988
+mood | Lithium level | 0.6 to 1.2
+behavior | ADHD first step at ages 4 to 5 | Parent training
+behavior | Autism screening ages | 18 and 24 months
+behavior | Insomnia first line | CBT-I
+substance | Delirium tremens timing | 48 to 96 hours after the last drink
+substance | Pinpoint pupils, slow breathing | Opioid overdose. Naloxone
+substance | Give before glucose in heavy drinkers | Thiamine
+gyn | Breast lump under 30: first image | Ultrasound
+gyn | HPV 16 or 18 positive | Colposcopy
+gyn | Endometrial biopsy at | 45 or older with abnormal bleeding
+contra | Smoker 35 or older, 15 or more a day | No estrogen
+contra | Best emergency contraception | Copper IUD within 5 days
+contra | Injection interval | 13 weeks
+sti | Gonorrhea | Ceftriaxone 500 mg IM
+sti | Chlamydia | Doxycycline 7 days. Pregnancy: azithromycin 1 g
+sti | Early syphilis | Benzathine penicillin 2.4 million units once
+sti | Clue cells, pH over 4.5 | Bacterial vaginosis
+sti | Retest after chlamydia or gonorrhea | 3 months
+preg | Naegele rule | Last period - 3 months + 7 days
+preg | Fundus at the navel | 20 weeks
+preg | Glucose test | 24 to 28 weeks
+preg | Group B strep swab | 36 to 37 weeks
+preg | Painless late bleeding | Placenta previa. No vaginal exam
+preg | Preeclampsia pressure | 140/90 or more after 20 weeks
+meno | Best window for hormone therapy | Under 60 or within 10 years of menopause
+meno | Estrogen with a uterus needs | A progestogen
+meno | Bleeding after menopause | Ultrasound or endometrial biopsy
+teen | Early puberty | Before 8 in girls, before 9 in boys
+teen | First sign of puberty in boys | Testicular growth
+teen | Break confidentiality for | Danger to self or others, or abuse
+infant | Birth weight doubles and triples | 5 to 6 months, 12 months
+infant | Jaundice in the first 24 hours | Never normal
+infant | Fever under 60 days | 38 C needs same-day hospital-level workup
+infant | Projectile vomiting at 3 to 6 weeks | Pyloric stenosis
+growth | Growth chart under 2 years | WHO
+growth | Two-word phrases by | 24 months
+growth | Copies a circle | 3 years
+growth | Blood pressure checks from | 3 years
+pedill | Croup | Dexamethasone 0.6 mg/kg once
+pedill | Ibuprofen from | 6 months
+pedill | Rash as the fever ends | Roseola
+pedill | Slapped cheeks | Fifth disease (parvovirus B19)
+older | Timed Up and Go cutoff | 12 seconds or more
+older | Orthostatic drop | 20 systolic or 10 diastolic within 3 minutes
+older | Hospice | Life expectancy of about 6 months or less
+older | Stage 2 pressure injury | Shallow open sore or blister
+legal | Four parts of malpractice | Duty, breach, causation, damages
+legal | Capacity or competence: who decides? | Clinician decides capacity, a court decides competence
+legal | Tail coverage is for | Leaving a claims-made policy
+practice | Medicare pays NPs | 85% of the physician rate
+practice | OARS | Open questions, affirm, reflect, summarize
+practice | LACE | Licensure, accreditation, certification, education
+practice | Teach-back checks | Your teaching, not the patient
